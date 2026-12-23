@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.22)
 project(LocalPlayerTest CXX)
 set(CMAKE_CXX_STANDARD 20)
+# fmt 11.2.0 calls malloc/free without including them; newer NDK clang rejects that.
+string(APPEND CMAKE_CXX_FLAGS " -include stdlib.h")
 include(FetchContent)
 FetchContent_Declare(preloader
     GIT_REPOSITORY https://github.com/LiteLDev/preloader-android.git
