@@ -18,3 +18,12 @@ Output for BuildID `c49cfa3e…` (appears to be 1.26.70) is in `offsets/c49cfa3e
 ## Limits
 - `Actor`/`LocalPlayer` slot numbers are specific to the build above. Other builds need remapping.
 - Not mapped: member fields, non-virtual functions, `Mob`, `Player`, `Level`.
+
+## Testing on a device
+1. Actions → **Build LocalPlayer test mod** → open the latest run and download the artifact.
+2. Unzip it and import `LocalPlayerTest.mcmod` in LeviLauncher, then start the matching game build.
+3. Enter a world, hit something, open the inventory. Results are shown on screen in yellow.
+4. Read `adb logcat -s LPTest`, or `data/localplayer_test.log` in the mod's folder.
+
+Independent check: the `NormalTick` signature from
+[BedrockTools](https://github.com/QYCottage/BedrockTools) matches this build once, at our slot 25 address.
