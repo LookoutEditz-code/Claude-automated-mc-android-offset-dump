@@ -1,0 +1,1134 @@
+[
+ {
+  "slot": 0,
+  "address": "0xf2b10a0"
+ },
+ {
+  "slot": 1,
+  "address": "0xfbfd474"
+ },
+ {
+  "slot": 2,
+  "address": "0xa4d1844"
+ },
+ {
+  "slot": 3,
+  "address": "0xfbfcf64"
+ },
+ {
+  "slot": 4,
+  "address": "0xf564680"
+ },
+ {
+  "slot": 5,
+  "address": "0xfc1adb4"
+ },
+ {
+  "slot": 6,
+  "address": "0xf2b8c48"
+ },
+ {
+  "slot": 7,
+  "address": "0xf2a9944"
+ },
+ {
+  "slot": 8,
+  "address": "0xa4d1b6c"
+ },
+ {
+  "slot": 9,
+  "address": "0xa4d1fd4"
+ },
+ {
+  "slot": 10,
+  "address": "0xa4d5cc8"
+ },
+ {
+  "slot": 11,
+  "address": "0xf581a10"
+ },
+ {
+  "slot": 12,
+  "address": "0xfc11730"
+ },
+ {
+  "slot": 13,
+  "address": "0xf56ac98"
+ },
+ {
+  "slot": 14,
+  "address": "0xf2b87fc"
+ },
+ {
+  "slot": 15,
+  "address": "0xf2b88d0"
+ },
+ {
+  "slot": 16,
+  "address": "0xf2b8900"
+ },
+ {
+  "slot": 17,
+  "address": "0xf2b22e8"
+ },
+ {
+  "slot": 18,
+  "address": "0xfc14f34"
+ },
+ {
+  "slot": 19,
+  "address": "0xfc05298"
+ },
+ {
+  "slot": 20,
+  "address": "0xf2b7074"
+ },
+ {
+  "slot": 21,
+  "address": "0xf58ea44"
+ },
+ {
+  "slot": 22,
+  "address": "0xa4d5cec"
+ },
+ {
+  "slot": 23,
+  "address": "0xf577b9c"
+ },
+ {
+  "slot": 24,
+  "address": "0xfc173ec"
+ },
+ {
+  "slot": 25,
+  "address": "0xa4d327c",
+  "name": "normalTick",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 26,
+  "address": "0xf2aa654",
+  "name": "baseTick",
+  "declaredIn": "Actor",
+  "evidence": "header order"
+ },
+ {
+  "slot": 27,
+  "address": "0xfc14f64",
+  "name": "passengerTick",
+  "declaredIn": "Actor",
+  "evidence": "header order"
+ },
+ {
+  "slot": 28,
+  "address": "0xa4dbae8",
+  "name": "startRiding",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 29,
+  "address": "0xf2b0b8c",
+  "name": "addPassenger",
+  "declaredIn": "Actor",
+  "evidence": "header order"
+ },
+ {
+  "slot": 30,
+  "address": "0xf56fdfc",
+  "name": "getExitTip",
+  "evidence": "string"
+ },
+ {
+  "slot": 31,
+  "address": "0xf5703e4"
+ },
+ {
+  "slot": 32,
+  "address": "0xf5813c0"
+ },
+ {
+  "slot": 33,
+  "address": "0xf58153c"
+ },
+ {
+  "slot": 34,
+  "address": "0xfc197a8"
+ },
+ {
+  "slot": 35,
+  "address": "0xfc0b0e4"
+ },
+ {
+  "slot": 36,
+  "address": "0xa4e1d70"
+ },
+ {
+  "slot": 37,
+  "address": "0xfc1b0f8"
+ },
+ {
+  "slot": 38,
+  "address": "0xf56ae14"
+ },
+ {
+  "slot": 39,
+  "address": "0xf573fc4"
+ },
+ {
+  "slot": 40,
+  "address": "0xfc05580"
+ },
+ {
+  "slot": 41,
+  "address": "0xfc12424"
+ },
+ {
+  "slot": 42,
+  "address": "0xfbfeb18"
+ },
+ {
+  "slot": 43,
+  "address": "0xfbfebbc"
+ },
+ {
+  "slot": 44,
+  "address": "0xa4d5ecc"
+ },
+ {
+  "slot": 45,
+  "address": "0xfc04e0c"
+ },
+ {
+  "slot": 46,
+  "address": "0xfc0501c"
+ },
+ {
+  "slot": 47,
+  "address": "0xf2b0348"
+ },
+ {
+  "slot": 48,
+  "address": "0xf58131c"
+ },
+ {
+  "slot": 49,
+  "address": "0xf2b8498"
+ },
+ {
+  "slot": 50,
+  "address": "0xf5773e4"
+ },
+ {
+  "slot": 51,
+  "address": "0xf2b7158"
+ },
+ {
+  "slot": 52,
+  "address": "0xf5688d8"
+ },
+ {
+  "slot": 53,
+  "address": "0xfc0c2ac"
+ },
+ {
+  "slot": 54,
+  "address": "0xf568a74"
+ },
+ {
+  "slot": 55,
+  "address": "0xf568fdc"
+ },
+ {
+  "slot": 56,
+  "address": "0xf569094"
+ },
+ {
+  "slot": 57,
+  "address": "0xf574b50"
+ },
+ {
+  "slot": 58,
+  "address": "0xf574b54"
+ },
+ {
+  "slot": 59,
+  "address": "0xf57505c"
+ },
+ {
+  "slot": 60,
+  "address": "0xf2b8bd8"
+ },
+ {
+  "slot": 61,
+  "address": "0xf575250"
+ },
+ {
+  "slot": 62,
+  "address": "0xf577174"
+ },
+ {
+  "slot": 63,
+  "address": "0xf577250"
+ },
+ {
+  "slot": 64,
+  "address": "0xfc169a4"
+ },
+ {
+  "slot": 65,
+  "address": "0xf2b7544"
+ },
+ {
+  "slot": 66,
+  "address": "0xf2ab374"
+ },
+ {
+  "slot": 67,
+  "address": "0xf5749e8"
+ },
+ {
+  "slot": 68,
+  "address": "0xfc04290"
+ },
+ {
+  "slot": 69,
+  "address": "0xa4dce1c"
+ },
+ {
+  "slot": 70,
+  "address": "0xfc1ae90"
+ },
+ {
+  "slot": 71,
+  "address": "0xf580c8c"
+ },
+ {
+  "slot": 72,
+  "address": "0xa4db8e8"
+ },
+ {
+  "slot": 73,
+  "address": "0xf2b48f8"
+ },
+ {
+  "slot": 74,
+  "address": "0xf2b49b8"
+ },
+ {
+  "slot": 75,
+  "address": "0xf2b4a9c"
+ },
+ {
+  "slot": 76,
+  "address": "0xf2b3e04"
+ },
+ {
+  "slot": 77,
+  "address": "0xfc11354"
+ },
+ {
+  "slot": 78,
+  "address": "0xfc1134c"
+ },
+ {
+  "slot": 79,
+  "address": "0xa4db80c"
+ },
+ {
+  "slot": 80,
+  "address": "0xfc17d54"
+ },
+ {
+  "slot": 81,
+  "address": "0xfc17e08"
+ },
+ {
+  "slot": 82,
+  "address": "0xf57c88c"
+ },
+ {
+  "slot": 83,
+  "address": "0xf580b70"
+ },
+ {
+  "slot": 84,
+  "address": "0xf581a08"
+ },
+ {
+  "slot": 85,
+  "address": "0xf583b44"
+ },
+ {
+  "slot": 86,
+  "address": "0xa4d7f80"
+ },
+ {
+  "slot": 87,
+  "address": "0xfbfeab8"
+ },
+ {
+  "slot": 88,
+  "address": "0xa4dac1c"
+ },
+ {
+  "slot": 89,
+  "address": "0xa4dac20",
+  "name": "changeDimension",
+  "evidence": "BedrockTools signature"
+ },
+ {
+  "slot": 90,
+  "address": "0xa4db5d0"
+ },
+ {
+  "slot": 91,
+  "address": "0xfc1b6c8"
+ },
+ {
+  "slot": 92,
+  "address": "0xfc00a94"
+ },
+ {
+  "slot": 93,
+  "address": "0xfc19b40"
+ },
+ {
+  "slot": 94,
+  "address": "0xf582f8c"
+ },
+ {
+  "slot": 95,
+  "address": "0xfc188fc"
+ },
+ {
+  "slot": 96,
+  "address": "0xf2b7030"
+ },
+ {
+  "slot": 97,
+  "address": "0xa4e1d74"
+ },
+ {
+  "slot": 98,
+  "address": "0xf5833d8"
+ },
+ {
+  "slot": 99,
+  "address": "0xfc182fc"
+ },
+ {
+  "slot": 100,
+  "address": "0xfc18328"
+ },
+ {
+  "slot": 101,
+  "address": "0xf2b8144"
+ },
+ {
+  "slot": 102,
+  "address": "0xfc07018"
+ },
+ {
+  "slot": 103,
+  "address": "0xf2b4b6c"
+ },
+ {
+  "slot": 104,
+  "address": "0xf589c48"
+ },
+ {
+  "slot": 105,
+  "address": "0xf589ec4"
+ },
+ {
+  "slot": 106,
+  "address": "0xa4dca18"
+ },
+ {
+  "slot": 107,
+  "address": "0xfc1b114"
+ },
+ {
+  "slot": 108,
+  "address": "0xfc1adc0"
+ },
+ {
+  "slot": 109,
+  "address": "0xf58b154"
+ },
+ {
+  "slot": 110,
+  "address": "0xa4d5d64",
+  "name": "swing",
+  "evidence": "BedrockTools signature"
+ },
+ {
+  "slot": 111,
+  "address": "0xfc0493c"
+ },
+ {
+  "slot": 112,
+  "address": "0xf58b34c"
+ },
+ {
+  "slot": 113,
+  "address": "0xfbfdc6c"
+ },
+ {
+  "slot": 114,
+  "address": "0xf58c1cc"
+ },
+ {
+  "slot": 115,
+  "address": "0xfc06f28"
+ },
+ {
+  "slot": 116,
+  "address": "0xfc10da4"
+ },
+ {
+  "slot": 117,
+  "address": "0xf58d1f4"
+ },
+ {
+  "slot": 118,
+  "address": "0xf569c84"
+ },
+ {
+  "slot": 119,
+  "address": "0xa4e1d78"
+ },
+ {
+  "slot": 120,
+  "address": "0xf2b8c3c"
+ },
+ {
+  "slot": 121,
+  "address": "0xf2aca94"
+ },
+ {
+  "slot": 122,
+  "address": "0xa4db718"
+ },
+ {
+  "slot": 123,
+  "address": "0xfc112a0"
+ },
+ {
+  "slot": 124,
+  "address": "0xa4dd5bc"
+ },
+ {
+  "slot": 125,
+  "address": "0xf584350"
+ },
+ {
+  "slot": 126,
+  "address": "0xfc1b4f0"
+ },
+ {
+  "slot": 127,
+  "address": "0xfc1b548"
+ },
+ {
+  "slot": 128,
+  "address": "0xfc1b598"
+ },
+ {
+  "slot": 129,
+  "address": "0xfc1b5c0"
+ },
+ {
+  "slot": 130,
+  "address": "0xfc1b630"
+ },
+ {
+  "slot": 131,
+  "address": "0xf583cc4"
+ },
+ {
+  "slot": 132,
+  "address": "0xf569870"
+ },
+ {
+  "slot": 133,
+  "address": "0xf569b3c"
+ },
+ {
+  "slot": 134,
+  "address": "0xf569c78"
+ },
+ {
+  "slot": 135,
+  "address": "0xf569c80"
+ },
+ {
+  "slot": 136,
+  "address": "0xfc18010"
+ },
+ {
+  "slot": 137,
+  "address": "0xfc18024"
+ },
+ {
+  "slot": 138,
+  "address": "0xa4d5458"
+ },
+ {
+  "slot": 139,
+  "address": "0xa4d541c",
+  "name": "readAdditionalSaveData",
+  "evidence": "string"
+ },
+ {
+  "slot": 140,
+  "address": "0xa4d5368",
+  "name": "addAdditionalSaveData",
+  "evidence": "string"
+ },
+ {
+  "slot": 141,
+  "address": "0xf570640"
+ },
+ {
+  "slot": 142,
+  "address": "0xf2ac5d0"
+ },
+ {
+  "slot": 143,
+  "address": "0xa4d5fec"
+ },
+ {
+  "slot": 144,
+  "address": "0xfbfe050"
+ },
+ {
+  "slot": 145,
+  "address": "0xfc11768"
+ },
+ {
+  "slot": 146,
+  "address": "0xf2abfd8"
+ },
+ {
+  "slot": 147,
+  "address": "0xfc11548"
+ },
+ {
+  "slot": 148,
+  "address": "0xa4d4558"
+ },
+ {
+  "slot": 149,
+  "address": "0xf2b7668"
+ },
+ {
+  "slot": 150,
+  "address": "0xfc04d04"
+ },
+ {
+  "slot": 151,
+  "address": "0xfc04d14"
+ },
+ {
+  "slot": 152,
+  "address": "0xfc04d88"
+ },
+ {
+  "slot": 153,
+  "address": "0xf2b0f18"
+ },
+ {
+  "slot": 154,
+  "address": "0xf2b7324"
+ },
+ {
+  "slot": 155,
+  "address": "0xf2b732c"
+ },
+ {
+  "slot": 156,
+  "address": "0xf2b3540"
+ },
+ {
+  "slot": 157,
+  "address": "0xf2b4294"
+ },
+ {
+  "slot": 158,
+  "address": "0xf2b4720"
+ },
+ {
+  "slot": 159,
+  "address": "0xf2b4784"
+ },
+ {
+  "slot": 160,
+  "address": "0xf2b47b8"
+ },
+ {
+  "slot": 161,
+  "address": "0xfc06904"
+ },
+ {
+  "slot": 162,
+  "address": "0xfc06b18"
+ },
+ {
+  "slot": 163,
+  "address": "0xfc112fc"
+ },
+ {
+  "slot": 164,
+  "address": "0xfc11254"
+ },
+ {
+  "slot": 165,
+  "address": "0xfc1129c"
+ },
+ {
+  "slot": 166,
+  "address": "0xfc11ed8"
+ },
+ {
+  "slot": 167,
+  "address": "0xf2b2f90"
+ },
+ {
+  "slot": 168,
+  "address": "0xf2a9a48"
+ },
+ {
+  "slot": 169,
+  "address": "0xf2ae8d4"
+ },
+ {
+  "slot": 170,
+  "address": "0xa4db808"
+ },
+ {
+  "slot": 171,
+  "address": "0xf2b20cc"
+ },
+ {
+  "slot": 172,
+  "address": "0xfc19790"
+ },
+ {
+  "slot": 173,
+  "address": "0xfbfcf20"
+ },
+ {
+  "slot": 174,
+  "address": "0xf2b0634"
+ },
+ {
+  "slot": 175,
+  "address": "0xa4d623c",
+  "name": "prepareRegion",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 176,
+  "address": "0xa4d632c",
+  "name": "destroyRegion",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 177,
+  "address": "0xa4d6304",
+  "name": "suspendRegion",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 178,
+  "address": "0xa4db5e8",
+  "name": "_fireDimensionChanged",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 179,
+  "address": "0xfbfeafc",
+  "name": "changeDimensionWithCredits",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 180,
+  "address": "0xa4d226c",
+  "name": "tickWorld",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 181,
+  "address": "0xa4d3250",
+  "name": "frameUpdate",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 182,
+  "address": "0xa4d3260",
+  "name": "getTickingOffsets",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 183,
+  "address": "0xfc00d64",
+  "name": "moveView",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 184,
+  "address": "0xfc00eb8",
+  "name": "moveSpawnView",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 185,
+  "address": "0xa4db624",
+  "name": "checkMovementStats",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 186,
+  "address": "0xa4db654",
+  "name": "getCurrentStructureFeature",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 187,
+  "address": "0xa4db61c",
+  "name": "isAutoJumpEnabled",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 188,
+  "address": "0xa4d57cc",
+  "name": "respawn",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 189,
+  "address": "0xa4d58c4",
+  "name": "resetRot",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 190,
+  "address": "0xa4dc078",
+  "name": "isInTrialMode",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 191,
+  "address": "0xa4d639c",
+  "name": "openPortfolio",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 192,
+  "address": "0xa4d6540",
+  "name": "openBook",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 193,
+  "address": "0xa4d6778",
+  "name": "openTrading",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 194,
+  "address": "0xa4d6a34",
+  "name": "openChalkboard",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 195,
+  "address": "0xa4d6c00",
+  "name": "openNpcInteractScreen",
+  "evidence": "string"
+ },
+ {
+  "slot": 196,
+  "address": "0xa4d756c",
+  "name": "openInventory",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 197,
+  "address": "0xa4e1d7c"
+ },
+ {
+  "slot": 198,
+  "address": "0xa4d7854"
+ },
+ {
+  "slot": 199,
+  "address": "0xa4d79a0"
+ },
+ {
+  "slot": 200,
+  "address": "0xa4e1d80"
+ },
+ {
+  "slot": 201,
+  "address": "0xa4e1d84"
+ },
+ {
+  "slot": 202,
+  "address": "0xa4d7aec"
+ },
+ {
+  "slot": 203,
+  "address": "0xa4d7c50",
+  "name": "startSleepInBed",
+  "evidence": "string"
+ },
+ {
+  "slot": 204,
+  "address": "0xa4d7dec",
+  "name": "stopSleepInBed",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 205,
+  "address": "0xa4d7f40",
+  "name": "canStartSleepInBed",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 206,
+  "address": "0xfc12184",
+  "name": "openSign",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 207,
+  "address": "0xa4d8068",
+  "name": "playEmote",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 208,
+  "address": "0xa4d95e4",
+  "name": "isLoading",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 209,
+  "address": "0xfbfde54",
+  "name": "isPlayerInitialized",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 210,
+  "address": "0xa4dbf34",
+  "name": "stopLoading",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 211,
+  "address": "0xa4db4a8",
+  "name": "setPlayerGameType",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 212,
+  "address": "0xfc159fc",
+  "name": "initHUDContainerManager",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 213,
+  "address": "0xa4ddad0",
+  "name": "emitCriticalHitParticles",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 214,
+  "address": "0xa4dc058",
+  "name": "getEventing",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 215,
+  "address": "0xa4dc068",
+  "name": "getUserId",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 216,
+  "address": "0xa4dce14",
+  "name": "addExperience",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 217,
+  "address": "0xa4dce18",
+  "name": "addLevels",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 218,
+  "address": "0xa4d960c",
+  "name": "setContainerData",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 219,
+  "address": "0xa4d9610",
+  "name": "slotChanged",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 220,
+  "address": "0xa4d9748",
+  "name": "refreshContainer",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 221,
+  "address": "0xa4d483c",
+  "name": "deleteContainerManager",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 222,
+  "address": "0xa4dd280",
+  "name": "isActorRelevant",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 223,
+  "address": "0xa4db668",
+  "name": "isTeacher",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 224,
+  "address": "0xa4db670",
+  "name": "isExternalCommunicationAllowed",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 225,
+  "address": "0xfc18730",
+  "name": "onSuspension",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 226,
+  "address": "0xfc18734",
+  "name": "onLinkedSlotsChanged",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 227,
+  "address": "0xa4da4e0",
+  "name": "sendInventoryTransaction",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 228,
+  "address": "0xa4daaf4",
+  "name": "sendComplexInventoryTransaction",
+  "declaredIn": "Player",
+  "evidence": "header order"
+ },
+ {
+  "slot": 229,
+  "address": "0xa4dac0c",
+  "name": "sendNetworkPacket",
+  "evidence": "aligned"
+ },
+ {
+  "slot": 230,
+  "address": "0xa4dd288"
+ },
+ {
+  "slot": 231,
+  "address": "0xfc1b4e8"
+ },
+ {
+  "slot": 232,
+  "address": "0xfc1b2e4"
+ },
+ {
+  "slot": 233,
+  "address": "0xfc1b3b4"
+ },
+ {
+  "slot": 234,
+  "address": "0xfc1b4cc"
+ },
+ {
+  "slot": 235,
+  "address": "0xfc1b6a0"
+ },
+ {
+  "slot": 236,
+  "address": "0xa4dd8d4"
+ },
+ {
+  "slot": 237,
+  "address": "0xa4dd94c"
+ },
+ {
+  "slot": 238,
+  "address": "0xa4dda78"
+ },
+ {
+  "slot": 239,
+  "address": "0xa4e1d88"
+ },
+ {
+  "slot": 240,
+  "address": "0xa4dda88"
+ },
+ {
+  "slot": 241,
+  "address": "0xa4e1d8c"
+ },
+ {
+  "slot": 242,
+  "address": "0xfc0fdf0"
+ },
+ {
+  "slot": 243,
+  "address": "0xfbfe830"
+ },
+ {
+  "slot": 244,
+  "address": "0xa4dc094"
+ },
+ {
+  "slot": 245,
+  "address": "0xa4dd55c"
+ },
+ {
+  "slot": 246,
+  "address": "0xa4dd420"
+ }
+]

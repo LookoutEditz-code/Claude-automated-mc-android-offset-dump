@@ -27,3 +27,7 @@ Output for BuildID `c49cfa3e…` (appears to be 1.26.70) is in `offsets/c49cfa3e
 
 Independent check: the `NormalTick` signature from
 [BedrockTools](https://github.com/QYCottage/BedrockTools) matches this build once, at our slot 25 address.
+
+## Full LocalPlayer table
+`offsets/c49cfa3e/localplayer_vtable.json` lists all 247 slots; 59 are named.
+"header order" names sit between two anchors that line up with the LeviLamina headers. They are inferred, not tested.
