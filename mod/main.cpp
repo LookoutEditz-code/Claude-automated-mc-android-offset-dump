@@ -1,4 +1,4 @@
-// Log-only test of LocalPlayer offsets for BuildID c49cfa3e... It changes no game behaviour.
+// Counts calls to every LocalPlayer vtable slot for BuildID c49cfa3e... It changes no game behaviour.
 #include <android/log.h>
 #include <link.h>
 #include <atomic>
@@ -11,42 +11,129 @@
 #include <vector>
 #include "pl/Mod.hpp"
 #include "pl/ModMenu.hpp"
-#include "pl/memory/Hook.hpp"
+#include <sys/mman.h>
+#include <unistd.h>
+#include "pl/memory/Signature.hpp"
 
 namespace {
 constexpr char     BuildId[] = "c49cfa3e05869104c8915406b8865945b9d9c8a7";
 constexpr uintptr_t Vtable   = 0x13ba10b8;
 
-std::string logPath;
-constexpr char ModuleId[] = "localplayertest";
-std::mutex screenLock;
-std::vector<std::string> status;     // hook and error messages
-std::string live[3] = {"normalTick: not called", "swing: not called", "openInventory: not called"};
+struct Slot { uintptr_t addr; const char* name; };
+const Slot slots[] = {
+#include "slots.inc"
+};
+constexpr int Count = sizeof(slots) / sizeof(slots[0]);
+static_assert(Count == 247);
+}  // namespace
 
-void draw() {
-    std::lock_guard<std::mutex> guard(screenLock);
-    std::vector<pl::modmenu::DrawCommand> out;
-    auto add = [&](const std::string& text) {
-        pl::modmenu::DrawCommand cmd;
-        cmd.type = pl::modmenu::DrawCommandType::Text;
-        cmd.x = 40; cmd.y = 160 + 36.0f * out.size(); cmd.size = 30; cmd.color = 0xFFFFFF00; cmd.text = text;
-        out.push_back(std::move(cmd));
-    };
-    add("LocalPlayer offset test");
-    for (auto& line : status) add(line);
-    for (auto& line : live) add(line);
-    pl::modmenu::submitDrawCommands(ModuleId, out);
+// The stubs below read this array and call lpHit.
+extern "C" {
+__attribute__((visibility("hidden"))) uintptr_t lpOriginals[247];
+__attribute__((visibility("hidden"))) void lpHit(int slot, void* self);
+extern __attribute__((visibility("hidden"))) char lpStubs[];
 }
+
+// One 12-byte stub per slot. The common part saves x0-x8 and q0-q7, counts the call, restores
+// them and jumps to the original, so any signature (and stack arguments) passes through intact.
+asm(R"(
+    .text
+    .p2align 2
+    .hidden lpStubs
+    .global lpStubs
+lpStubs:
+    .set i, 0
+    .rept 247
+    hint #34
+    mov w17, #i
+    b lpCommon
+    .set i, i + 1
+    .endr
+lpCommon:
+    stp x29, x30, [sp, #-224]!
+    mov x29, sp
+    stp x0, x1, [sp, #16]
+    stp x2, x3, [sp, #32]
+    stp x4, x5, [sp, #48]
+    stp x6, x7, [sp, #64]
+    stp x8, x17, [sp, #80]
+    stp q0, q1, [sp, #96]
+    stp q2, q3, [sp, #128]
+    stp q4, q5, [sp, #160]
+    stp q6, q7, [sp, #192]
+    mov x1, x0
+    mov w0, w17
+    bl lpHit
+    ldp q0, q1, [sp, #96]
+    ldp q2, q3, [sp, #128]
+    ldp q4, q5, [sp, #160]
+    ldp q6, q7, [sp, #192]
+    ldp x8, x17, [sp, #80]
+    ldp x6, x7, [sp, #64]
+    ldp x4, x5, [sp, #48]
+    ldp x2, x3, [sp, #32]
+    ldp x0, x1, [sp, #16]
+    ldp x29, x30, [sp], #224
+    adrp x16, lpOriginals
+    add x16, x16, :lo12:lpOriginals
+    ldr x16, [x16, w17, uxtw #3]
+    br x16
+)");
+
+namespace {
+std::string logPath, resultPath, lastNew = "-";
+constexpr char ModuleId[] = "localplayertest";
+std::atomic<unsigned> hits[Count];
+std::atomic<bool> seen[Count];
+std::string status = "starting";
+
 void report(const char* fmt, ...) {
     char line[256]; va_list ap; va_start(ap, fmt); vsnprintf(line, sizeof line, fmt, ap); va_end(ap);
-    if (strncmp(line, "hook", 4) == 0 || strncmp(line, "FAIL", 4) == 0 || strncmp(line, "SKIP", 4) == 0) {
-        { std::lock_guard<std::mutex> guard(screenLock); status.emplace_back(line); }
-        draw();
-    }
     __android_log_print(ANDROID_LOG_INFO, "LPTest", "%s", line);
     if (FILE* f = fopen(logPath.c_str(), "a")) { fprintf(f, "%s\n", line); fclose(f); }
 }
 
+std::string label(int i) { return slots[i].name[0] ? slots[i].name : "slot " + std::to_string(i); }
+
+void draw() {
+    std::vector<pl::modmenu::DrawCommand> out;
+    auto add = [&](float x, float y, const std::string& text) {
+        pl::modmenu::DrawCommand cmd;
+        cmd.type = pl::modmenu::DrawCommandType::Text;
+        cmd.x = x; cmd.y = y; cmd.size = 22; cmd.color = 0xFFFFFF00; cmd.text = text;
+        out.push_back(std::move(cmd));
+    };
+    int all = 0, named = 0, namedTotal = 0, row = 0;
+    for (int i = 0; i < Count; ++i) {
+        bool isNamed = slots[i].name[0];
+        namedTotal += isNamed;
+        if (!hits[i]) continue;
+        ++all;
+        if (!isNamed) continue;
+        ++named;
+        add(40 + 380.0f * (row / 20), 220 + 26.0f * (row % 20), label(i) + ": " + std::to_string(hits[i].load()));
+        ++row;
+    }
+    add(40, 130, "LocalPlayer test: " + status);
+    add(40, 160, "slots called " + std::to_string(all) + "/247, named " + std::to_string(named) + "/" + std::to_string(namedTotal));
+    add(40, 190, "newest: " + lastNew);
+    pl::modmenu::submitDrawCommands(ModuleId, out);
+}
+
+// Runs on the game tick: log first-time calls, refresh the screen and save all counts.
+void tick(unsigned n) {
+    for (int i = 0; i < Count; ++i)
+        if (hits[i] && !seen[i].exchange(true)) {
+            lastNew = label(i);
+            report("first call: slot %d %s", i, slots[i].name);
+        }
+    draw();
+    if (n % 100) return;
+    if (FILE* f = fopen(resultPath.c_str(), "w")) {
+        for (int i = 0; i < Count; ++i) fprintf(f, "%d\t%s\t%u\n", i, slots[i].name, hits[i].load());
+        fclose(f);
+    }
+}
 struct Game { uintptr_t base = 0; std::string id; };
 int findGame(dl_phdr_info* info, size_t, void* out) {
     if (!info->dlpi_name || !strstr(info->dlpi_name, "libminecraftpe.so")) return 0;
@@ -68,40 +155,18 @@ int findGame(dl_phdr_info* info, size_t, void* out) {
 }
 
 uintptr_t base;
-// Forwards all integer argument registers; none of these functions take float arguments.
-using Fn = uint64_t (*)(uint64_t, uint64_t, uint64_t, uint64_t, uint64_t, uint64_t, uint64_t, uint64_t);
-#define ARGS uint64_t a, uint64_t b, uint64_t c, uint64_t d, uint64_t e, uint64_t f, uint64_t g, uint64_t h
-#define PASS a, b, c, d, e, f, g, h
 
-void update(int row, const char* name, unsigned n, uint64_t self) {
-    bool ok = self && *reinterpret_cast<uintptr_t*>(self) == base + Vtable;
-    char line[128];
-    snprintf(line, sizeof line, "%s: %u calls, isLocalPlayer=%s", name, n, ok ? "YES" : "NO");
-    { std::lock_guard<std::mutex> guard(screenLock); live[row] = line; }
-    draw();
+bool setSlots(bool patched) {
+    auto* table = reinterpret_cast<uintptr_t*>(base + Vtable);
+    uintptr_t page = sysconf(_SC_PAGESIZE);
+    uintptr_t from = reinterpret_cast<uintptr_t>(table) & ~(page - 1);
+    size_t len = reinterpret_cast<uintptr_t>(table + Count) - from;
+    if (mprotect(reinterpret_cast<void*>(from), len, PROT_READ | PROT_WRITE) != 0) return false;
+    for (int i = 0; i < Count; ++i)
+        __atomic_store_n(&table[i], patched ? reinterpret_cast<uintptr_t>(lpStubs) + 12 * i : lpOriginals[i], __ATOMIC_RELEASE);
+    mprotect(reinterpret_cast<void*>(from), len, PROT_READ);
+    return true;
 }
-
-#define HOOK(NAME, ROW, DRAW, EVERY)                                                      \
-    Fn NAME##Orig; std::atomic<unsigned> NAME##Count;                                      \
-    uint64_t NAME##Hook(ARGS) {                                                            \
-        unsigned n = ++NAME##Count;                                                        \
-        if (n == 1 || n % DRAW == 0) update(ROW, #NAME, n, a);                             \
-        if (n == 1 || n % EVERY == 0) {                                                    \
-            bool ok = a && *reinterpret_cast<uintptr_t*>(a) == base + Vtable;              \
-            report(#NAME " call %u this=%p isLocalPlayer=%s", n, (void*)a, ok ? "YES" : "NO"); \
-        }                                                                                  \
-        return NAME##Orig(PASS);                                                           \
-    }
-HOOK(normalTick, 0, 20, 200)
-HOOK(swing, 1, 1, 10)
-HOOK(openInventory, 2, 1, 1)
-
-struct Target { const char* name; int slot; uintptr_t addr; Fn detour; Fn* orig; };
-const Target targets[] = {
-    {"normalTick", 25, 0xa4d327c, normalTickHook, &normalTickOrig},
-    {"swing", 110, 0xa4d5d64, swingHook, &swingOrig},
-    {"openInventory", 196, 0xa4d756c, openInventoryHook, &openInventoryOrig},
-};
 
 class LocalPlayerTest {
 public:
@@ -110,23 +175,43 @@ public:
     bool enable(pl::mod::ModContext& ctx) {
         std::error_code ec; std::filesystem::create_directories(ctx.dataDir(), ec);
         logPath = (ctx.dataDir() / "localplayer_test.log").string();
+        resultPath = (ctx.dataDir() / "localplayer_results.txt").string();
         pl::modmenu::ModuleBuilder(ModuleId, "LocalPlayer Test").modId(ctx.id())
-            .description("Shows offset test results on screen").defaultEnabled(true).registerModule();
+            .description("Counts calls to every LocalPlayer virtual").defaultEnabled(true).registerModule();
         pl::modmenu::setModuleEnabled(ModuleId, true);
-        Game game; dl_iterate_phdr(findGame, &game);
-        if (!game.base) { report("FAIL libminecraftpe.so is not loaded"); return true; }
-        if (game.id != BuildId) { report("FAIL wrong game build %s, nothing hooked", game.id.c_str()); return true; }
-        base = game.base;
-        for (auto& t : targets) {
-            auto* table = reinterpret_cast<const uintptr_t*>(base + Vtable);
-            if (table[t.slot] != base + t.addr) { report("SKIP %s: vtable slot differs", t.name); continue; }
-            int rc = pl::memory::hook(reinterpret_cast<void*>(base + t.addr), reinterpret_cast<void*>(t.detour),
-                                      reinterpret_cast<void**>(t.orig));
-            report("hook %s: %s", t.name, rc == 0 ? "installed" : "FAILED");
-        }
+        status = install();
+        report("%s", status.c_str());
+        draw();
         return true;
+    }
+    bool disable(pl::mod::ModContext&) {
+        if (patched) { setSlots(false); patched = false; }
+        return true;
+    }
+
+private:
+    bool patched = false;
+    std::string install() {
+        if (patched) return "watching 247 slots";
+        Game game; dl_iterate_phdr(findGame, &game);
+        if (!game.base) return "FAIL libminecraftpe.so is not loaded";
+        if (game.id != BuildId) return "FAIL wrong game build " + game.id;
+        base = game.base;
+        auto* table = reinterpret_cast<const uintptr_t*>(base + Vtable);
+        for (int i = 0; i < Count; ++i) {
+            if (table[i] != base + slots[i].addr) return "FAIL slot " + std::to_string(i) + " differs, nothing changed";
+            lpOriginals[i] = table[i];
+        }
+        if (!setSlots(true)) return "FAIL could not write the vtable";
+        patched = true;
+        return "watching 247 slots";
     }
 };
 }  // namespace
+
+void lpHit(int slot, void*) {
+    unsigned n = ++hits[slot];
+    if (slot == 25 && (n == 1 || n % 20 == 0)) tick(n);
+}
 
 PL_REGISTER_MOD(LocalPlayerTest, LocalPlayerTest::instance())

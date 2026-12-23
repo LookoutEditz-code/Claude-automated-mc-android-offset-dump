@@ -20,10 +20,11 @@ Output for BuildID `c49cfa3e…` (appears to be 1.26.70) is in `offsets/c49cfa3e
 - Not mapped: member fields, non-virtual functions, `Mob`, `Player`, `Level`.
 
 ## Testing on a device
-1. Actions → **Build LocalPlayer test mod** → open the latest run and download the artifact.
-2. Unzip it and import `LocalPlayerTest.mcmod` in LeviLauncher, then start the matching game build.
-3. Enter a world, hit something, open the inventory. Results are shown on screen in yellow.
-4. Read `adb logcat -s LPTest`, or `data/localplayer_test.log` in the mod's folder.
+The mod (2.0) counts calls to all 247 `LocalPlayer` vtable slots. Import it, join a test world, then
+move, jump, hit, open the inventory, sleep, change dimension. The screen lists the named functions
+that have been called; `data/localplayer_results.txt` has every slot's count.
+A count shows the slot is used. It only supports a name if it rises with the matching action.
+Direct (non-virtual) calls are not counted.
 
 Independent check: the `NormalTick` signature from
 [BedrockTools](https://github.com/QYCottage/BedrockTools) matches this build once, at our slot 25 address.
