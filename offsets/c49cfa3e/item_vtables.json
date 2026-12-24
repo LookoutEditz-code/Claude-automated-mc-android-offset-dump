@@ -1,0 +1,1018 @@
+{
+ "note": "134-slot tables, matching the Item virtual count. Item family candidates; slot names NOT verified. BuildID c49cfa3e",
+ "vtables": [
+  "0x13a1e8b8",
+  "0x13a1ed88",
+  "0x13a1f258",
+  "0x13a1f728",
+  "0x13a1fbf8",
+  "0x13e69e20",
+  "0x13e70fe8",
+  "0x13e7b3e0",
+  "0x13e7b820",
+  "0x13e7fce8",
+  "0x13e94228",
+  "0x13e94698",
+  "0x13e94ad8",
+  "0x13e95370",
+  "0x13e96388",
+  "0x13e96c78",
+  "0x13e970b8",
+  "0x13e974f8",
+  "0x13e97938",
+  "0x13e98b80",
+  "0x13e99098",
+  "0x13e994d8",
+  "0x13e99918",
+  "0x13e9aa58",
+  "0x13e9ae98",
+  "0x13e9bb90",
+  "0x13e9c498",
+  "0x13e9cd38",
+  "0x13e9d1c8",
+  "0x13e9def0",
+  "0x13e9e330",
+  "0x13e9f460",
+  "0x13e9f8a0",
+  "0x13e9fce0",
+  "0x13ea07a0",
+  "0x13ea0c40",
+  "0x13ea1080",
+  "0x13ea14c0",
+  "0x13ea1d58",
+  "0x13ea2198",
+  "0x13ea25d8",
+  "0x13ea2a18",
+  "0x13ea32b0",
+  "0x13ea36f0",
+  "0x13ea3b30",
+  "0x13ea3f70",
+  "0x13ea43b0",
+  "0x13ea47f0",
+  "0x13ea4c30",
+  "0x13ea50a0",
+  "0x13ea5aa0",
+  "0x13ea5ee0",
+  "0x13ea6380",
+  "0x13ea67c0",
+  "0x13ea6c80",
+  "0x13ea70c0",
+  "0x13ea7500",
+  "0x13ea7940",
+  "0x13ea7d80",
+  "0x13ea81c0",
+  "0x13ea86c8",
+  "0x13ea8b08",
+  "0x13ea8fa8",
+  "0x13ea93e8",
+  "0x13ea9c80",
+  "0x13eaa0c0",
+  "0x13eaa500",
+  "0x13eaa940",
+  "0x13eab538",
+  "0x13eabdb0",
+  "0x13eac1f0",
+  "0x13eaced8",
+  "0x13ead798",
+  "0x13eadbd8",
+  "0x13eae470",
+  "0x13eae8b0",
+  "0x13eaecf0",
+  "0x13eaf130",
+  "0x13eaf570",
+  "0x13eaf9b0",
+  "0x13eafdf0",
+  "0x13eb06c8",
+  "0x13eb0b08",
+  "0x13eb0f48",
+  "0x13eb17d0",
+  "0x13eb1c10",
+  "0x13eb2050",
+  "0x13eb2f98",
+  "0x13eb33d8",
+  "0x13eb3c70",
+  "0x13eb40b0",
+  "0x13eb44f0",
+  "0x13eb4960",
+  "0x13eb4da0",
+  "0x13eb51e0",
+  "0x13eb5620",
+  "0x13eb5eb8",
+  "0x13eb6750",
+  "0x13eb7098",
+  "0x13eb79e8",
+  "0x13eb7e28",
+  "0x13eb8268",
+  "0x13eb9a68",
+  "0x13eb9ea8",
+  "0x13ebabe8",
+  "0x13ebb048",
+  "0x13ebd370",
+  "0x13ebd7b0",
+  "0x13ebe040",
+  "0x13ebe480",
+  "0x13ebe8c0",
+  "0x13ebf9f0",
+  "0x13ebfe30",
+  "0x13ec0270",
+  "0x13ec0af8",
+  "0x13ec0f38",
+  "0x13ec17c0",
+  "0x13ec2500",
+  "0x13ec2de0",
+  "0x13ec3220",
+  "0x13ec3660",
+  "0x13ec3ad0",
+  "0x13ec4610",
+  "0x13ec5048",
+  "0x13ec6a00",
+  "0x13ec6e40",
+  "0x13ec72b0",
+  "0x13ec76f0",
+  "0x13ec7b30",
+  "0x13ec7f70",
+  "0x13ec83b0",
+  "0x13ec8830",
+  "0x13ec8cb0",
+  "0x13ec90f0",
+  "0x13ec9530",
+  "0x13ec9970",
+  "0x13ec9db0",
+  "0x13eca1f0",
+  "0x13eca630",
+  "0x13ecaa90",
+  "0x13ecaed0",
+  "0x13ecb310",
+  "0x13ecb750",
+  "0x13ecd1a8",
+  "0x13ecd648",
+  "0x13ecda88",
+  "0x13ecdec8",
+  "0x13ecebc8",
+  "0x13ecf008",
+  "0x13ecf8a0",
+  "0x13ecfce0",
+  "0x13ed0578",
+  "0x13ed09b8",
+  "0x13ed0df8",
+  "0x13ed1238",
+  "0x13ed9d88",
+  "0x13eda1c8",
+  "0x13edaaa8",
+  "0x13edaee8",
+  "0x13edb328",
+  "0x13edb768",
+  "0x13edc008",
+  "0x13edc448",
+  "0x13edc948",
+  "0x13edea90",
+  "0x13edeed0",
+  "0x13edf310",
+  "0x13ee0520",
+  "0x13ee0980",
+  "0x13efe450",
+  "0x13f11de0",
+  "0x13f12220",
+  "0x13f12660",
+  "0x13f12aa0",
+  "0x13f12f50",
+  "0x13f13390",
+  "0x13f137d0",
+  "0x13f17460",
+  "0x13f17900",
+  "0x13f17d40",
+  "0x13f18b80",
+  "0x13f1b3f8",
+  "0x13f1ba78",
+  "0x13f1beb8",
+  "0x13f1c2f8",
+  "0x13f1c738",
+  "0x13f1cbd8",
+  "0x13f1d038",
+  "0x13f1e658",
+  "0x13f1ea98",
+  "0x13f1eed8",
+  "0x13f1f788",
+  "0x13f20d20",
+  "0x13f21160",
+  "0x13f219d0",
+  "0x13f22268",
+  "0x13f226a8",
+  "0x13f22ae8",
+  "0x13f22f28",
+  "0x13f23368",
+  "0x13f237a8",
+  "0x13f23be8",
+  "0x13f24510",
+  "0x13f24970",
+  "0x13f24db0",
+  "0x13f251f0",
+  "0x13f25a88"
+ ],
+ "commonImpl": [
+  {
+   "slot": 0,
+   "address": "0x102a4e24",
+   "sharedBy": 182,
+   "headerOrderGuess": "~Item"
+  },
+  {
+   "slot": 1,
+   "address": "0x884e45c",
+   "sharedBy": 1,
+   "headerOrderGuess": "~Item_deleting"
+  },
+  {
+   "slot": 2,
+   "address": "0x1028ef48",
+   "sharedBy": 200,
+   "headerOrderGuess": "initServer"
+  },
+  {
+   "slot": 3,
+   "address": "0x1028efe8",
+   "sharedBy": 187,
+   "headerOrderGuess": "tearDown"
+  },
+  {
+   "slot": 4,
+   "address": "0x1028f148",
+   "sharedBy": 140,
+   "headerOrderGuess": "setDescriptionId"
+  },
+  {
+   "slot": 5,
+   "address": "0x1028f3b4",
+   "sharedBy": 196,
+   "headerOrderGuess": "getDescriptionId"
+  },
+  {
+   "slot": 6,
+   "address": "0x1028f46c",
+   "sharedBy": 188,
+   "headerOrderGuess": "getMaxUseDuration"
+  },
+  {
+   "slot": 7,
+   "address": "0x1028f8a4",
+   "sharedBy": 192,
+   "headerOrderGuess": "getBlockTypeForRendering"
+  },
+  {
+   "slot": 8,
+   "address": "0x1028f9a0",
+   "sharedBy": 172,
+   "headerOrderGuess": "isMusicDisk"
+  },
+  {
+   "slot": 9,
+   "address": "0x1028fb34",
+   "sharedBy": 189,
+   "headerOrderGuess": "executeEvent"
+  },
+  {
+   "slot": 10,
+   "address": "0x1028fb44",
+   "sharedBy": 170,
+   "headerOrderGuess": "isComponentBased"
+  },
+  {
+   "slot": 11,
+   "address": "0x1028fb4c",
+   "sharedBy": 201,
+   "headerOrderGuess": "isHumanoidArmor"
+  },
+  {
+   "slot": 12,
+   "address": "0x1028fb58",
+   "sharedBy": 200,
+   "headerOrderGuess": "isBlockPlanterItem"
+  },
+  {
+   "slot": 13,
+   "address": "0x102935a8",
+   "sharedBy": 198,
+   "headerOrderGuess": "isBucket"
+  },
+  {
+   "slot": 14,
+   "address": "0x102908ec",
+   "sharedBy": 202,
+   "headerOrderGuess": "isCandle"
+  },
+  {
+   "slot": 15,
+   "address": "0x10290bd8",
+   "sharedBy": 191,
+   "headerOrderGuess": "isDamageable"
+  },
+  {
+   "slot": 16,
+   "address": "0x10290bdc",
+   "sharedBy": 188,
+   "headerOrderGuess": "isDyeable"
+  },
+  {
+   "slot": 17,
+   "address": "0x8052364",
+   "sharedBy": 194,
+   "headerOrderGuess": "isDye"
+  },
+  {
+   "slot": 18,
+   "address": "0x102909fc",
+   "sharedBy": 153,
+   "headerOrderGuess": "getItemColor"
+  },
+  {
+   "slot": 19,
+   "address": "0x10290a80",
+   "sharedBy": 200,
+   "headerOrderGuess": "isFertilizer"
+  },
+  {
+   "slot": 20,
+   "address": "0x805236c",
+   "sharedBy": 201,
+   "headerOrderGuess": "isFood"
+  },
+  {
+   "slot": 21,
+   "address": "0x8052374",
+   "sharedBy": 189,
+   "headerOrderGuess": "isThrowable"
+  },
+  {
+   "slot": 22,
+   "address": "0x102931bc",
+   "sharedBy": 202,
+   "headerOrderGuess": "isUseable"
+  },
+  {
+   "slot": 23,
+   "address": "0x102931c4",
+   "sharedBy": 190,
+   "headerOrderGuess": "isTrimAllowed"
+  },
+  {
+   "slot": 24,
+   "address": "0x102931cc",
+   "sharedBy": 190,
+   "headerOrderGuess": "isBodyArmor"
+  },
+  {
+   "slot": 25,
+   "address": "0x102931dc",
+   "sharedBy": 188,
+   "headerOrderGuess": "getComponent"
+  },
+  {
+   "slot": 26,
+   "address": "0x10293234",
+   "sharedBy": 201,
+   "headerOrderGuess": "getFood"
+  },
+  {
+   "slot": 27,
+   "address": "0x1029323c",
+   "sharedBy": 201,
+   "headerOrderGuess": "setMaxDamage"
+  },
+  {
+   "slot": 28,
+   "address": "0x10293244",
+   "sharedBy": 200,
+   "headerOrderGuess": "setMaxUseDuration"
+  },
+  {
+   "slot": 29,
+   "address": "0x1029324c",
+   "sharedBy": 200,
+   "headerOrderGuess": "buildNetworkTag"
+  },
+  {
+   "slot": 30,
+   "address": "0x10293254",
+   "sharedBy": 197,
+   "headerOrderGuess": "initializeFromNetwork"
+  },
+  {
+   "slot": 31,
+   "address": "0x1029325c",
+   "sharedBy": 202,
+   "headerOrderGuess": "validateFromNetwork"
+  },
+  {
+   "slot": 32,
+   "address": "0x10293264",
+   "sharedBy": 201,
+   "headerOrderGuess": "getBlockShape"
+  },
+  {
+   "slot": 33,
+   "address": "0x1029326c",
+   "sharedBy": 202,
+   "headerOrderGuess": "canBeDepleted"
+  },
+  {
+   "slot": 34,
+   "address": "0x10293274",
+   "sharedBy": 199,
+   "headerOrderGuess": "canDestroySpecial"
+  },
+  {
+   "slot": 35,
+   "address": "0x10290d74",
+   "sharedBy": 186,
+   "headerOrderGuess": "getLevelDataForAuxValue"
+  },
+  {
+   "slot": 36,
+   "address": "0x10290d7c",
+   "sharedBy": 201,
+   "headerOrderGuess": "isStackedByData"
+  },
+  {
+   "slot": 37,
+   "address": "0x10290db8",
+   "sharedBy": 191,
+   "headerOrderGuess": "getMaxDamage"
+  },
+  {
+   "slot": 38,
+   "address": "0x10290dc8",
+   "sharedBy": 199,
+   "headerOrderGuess": "getAttackDamage"
+  },
+  {
+   "slot": 39,
+   "address": "0x805237c",
+   "sharedBy": 192,
+   "headerOrderGuess": "getAttackDamageBonus"
+  },
+  {
+   "slot": 40,
+   "address": "0x8052384",
+   "sharedBy": 200,
+   "headerOrderGuess": "isHandEquipped"
+  },
+  {
+   "slot": 41,
+   "address": "0x805238c",
+   "sharedBy": 196,
+   "headerOrderGuess": "isGlint"
+  },
+  {
+   "slot": 42,
+   "address": "0x8052394",
+   "sharedBy": 197,
+   "headerOrderGuess": "isPattern"
+  },
+  {
+   "slot": 43,
+   "address": "0x10290dd0",
+   "sharedBy": 201,
+   "headerOrderGuess": "getPatternIndex"
+  },
+  {
+   "slot": 44,
+   "address": "0x10290dd8",
+   "sharedBy": 201,
+   "headerOrderGuess": "getBaseRarity"
+  },
+  {
+   "slot": 45,
+   "address": "0x10295110",
+   "sharedBy": 181,
+   "headerOrderGuess": "getRarity"
+  },
+  {
+   "slot": 46,
+   "address": "0x8052398",
+   "sharedBy": 201,
+   "headerOrderGuess": "getSwingDuration"
+  },
+  {
+   "slot": 47,
+   "address": "0x1029235c",
+   "sharedBy": 195,
+   "headerOrderGuess": "showsDurabilityInCreative"
+  },
+  {
+   "slot": 48,
+   "address": "0x10292948",
+   "sharedBy": 170,
+   "headerOrderGuess": "isWearableThroughLootTable"
+  },
+  {
+   "slot": 49,
+   "address": "0x10292968",
+   "sharedBy": 201,
+   "headerOrderGuess": "canDestroyInCreative"
+  },
+  {
+   "slot": 50,
+   "address": "0x10292970",
+   "sharedBy": 193,
+   "headerOrderGuess": "isDestructive"
+  },
+  {
+   "slot": 51,
+   "address": "0x10292c44",
+   "sharedBy": 200,
+   "headerOrderGuess": "isLiquidClipItem"
+  },
+  {
+   "slot": 52,
+   "address": "0x805239c",
+   "sharedBy": 196,
+   "headerOrderGuess": "shouldInteractionWithBlockBypassLiquid"
+  },
+  {
+   "slot": 53,
+   "address": "0x80523a0",
+   "sharedBy": 197,
+   "headerOrderGuess": "requiresInteract"
+  },
+  {
+   "slot": 54,
+   "address": "0x10292c48",
+   "sharedBy": 196,
+   "headerOrderGuess": "getHoverTextColor"
+  },
+  {
+   "slot": 55,
+   "address": "0x10292c4c",
+   "sharedBy": 199,
+   "headerOrderGuess": "appendFormattedHovertext"
+  },
+  {
+   "slot": 56,
+   "address": "0x80523a8",
+   "sharedBy": 183,
+   "headerOrderGuess": "isValidRepairItem"
+  },
+  {
+   "slot": 57,
+   "address": "0x80523ac",
+   "sharedBy": 183,
+   "headerOrderGuess": "getEnchantSlot"
+  },
+  {
+   "slot": 58,
+   "address": "0x80523b4",
+   "sharedBy": 200,
+   "headerOrderGuess": "getEnchantValue"
+  },
+  {
+   "slot": 59,
+   "address": "0x10292c50",
+   "sharedBy": 201,
+   "headerOrderGuess": "getArmorValue"
+  },
+  {
+   "slot": 60,
+   "address": "0x10292c58",
+   "sharedBy": 200,
+   "headerOrderGuess": "getToughnessValue"
+  },
+  {
+   "slot": 61,
+   "address": "0x10292c94",
+   "sharedBy": 201,
+   "headerOrderGuess": "getKnockbackResistanceValue"
+  },
+  {
+   "slot": 62,
+   "address": "0x10292c9c",
+   "sharedBy": 181,
+   "headerOrderGuess": "getAttackMissSound"
+  },
+  {
+   "slot": 63,
+   "address": "0x10292ca4",
+   "sharedBy": 196,
+   "headerOrderGuess": "getAttackHitSound"
+  },
+  {
+   "slot": 64,
+   "address": "0x10292cac",
+   "sharedBy": 181,
+   "headerOrderGuess": "getAttackCriticalHitSound"
+  },
+  {
+   "slot": 65,
+   "address": "0x10290ca4",
+   "sharedBy": 197,
+   "headerOrderGuess": "getBreakSound"
+  },
+  {
+   "slot": 66,
+   "address": "0x10290cac",
+   "sharedBy": 194,
+   "headerOrderGuess": "getEquipSound"
+  },
+  {
+   "slot": 67,
+   "address": "0x102924f4",
+   "sharedBy": 181,
+   "headerOrderGuess": "isComplex"
+  },
+  {
+   "slot": 68,
+   "address": "0x10292400",
+   "sharedBy": 164,
+   "headerOrderGuess": "isValidAuxValue"
+  },
+  {
+   "slot": 69,
+   "address": "0x102923f8",
+   "sharedBy": 194,
+   "headerOrderGuess": "getDamageChance"
+  },
+  {
+   "slot": 70,
+   "address": "0x10292500",
+   "sharedBy": 200,
+   "headerOrderGuess": "getViewDamping"
+  },
+  {
+   "slot": 71,
+   "address": "0x102925e0",
+   "sharedBy": 198,
+   "headerOrderGuess": "uniqueAuxValues"
+  },
+  {
+   "slot": 72,
+   "address": "0x102925e8",
+   "sharedBy": 171,
+   "headerOrderGuess": "isActorPlacerItem"
+  },
+  {
+   "slot": 73,
+   "address": "0x102908e0",
+   "sharedBy": 198,
+   "headerOrderGuess": "getTintStrategy"
+  },
+  {
+   "slot": 74,
+   "address": "0x102908e4",
+   "sharedBy": 201,
+   "headerOrderGuess": "getColor"
+  },
+  {
+   "slot": 75,
+   "address": "0x10292694",
+   "sharedBy": 92,
+   "headerOrderGuess": "hasCustomColor"
+  },
+  {
+   "slot": 76,
+   "address": "0x102928c8",
+   "sharedBy": 193,
+   "headerOrderGuess": "hasCustomColor"
+  },
+  {
+   "slot": 77,
+   "address": "0x1028fd50",
+   "sharedBy": 185,
+   "headerOrderGuess": "clearColor"
+  },
+  {
+   "slot": 78,
+   "address": "0x1029069c",
+   "sharedBy": 151,
+   "headerOrderGuess": "setColor"
+  },
+  {
+   "slot": 79,
+   "address": "0x102907f0",
+   "sharedBy": 199,
+   "headerOrderGuess": "getActorIdentifier"
+  },
+  {
+   "slot": 80,
+   "address": "0x10290cc0",
+   "sharedBy": 141,
+   "headerOrderGuess": "buildIdAux"
+  },
+  {
+   "slot": 81,
+   "address": "0x10290d5c",
+   "sharedBy": 200,
+   "headerOrderGuess": "canUseOnSimTick"
+  },
+  {
+   "slot": 82,
+   "address": "0x10290d64",
+   "sharedBy": 198,
+   "headerOrderGuess": "use"
+  },
+  {
+   "slot": 83,
+   "address": "0x10290de4",
+   "sharedBy": 201,
+   "headerOrderGuess": "canUseAsAttack"
+  },
+  {
+   "slot": 84,
+   "address": "0x102911d4",
+   "sharedBy": 199,
+   "headerOrderGuess": "useAsAttack"
+  },
+  {
+   "slot": 85,
+   "address": "0x1029122c",
+   "sharedBy": 202,
+   "headerOrderGuess": "createProjectileActor"
+  },
+  {
+   "slot": 86,
+   "address": "0x10291920",
+   "sharedBy": 152,
+   "headerOrderGuess": "dispense"
+  },
+  {
+   "slot": 87,
+   "address": "0x10291a90",
+   "sharedBy": 201,
+   "headerOrderGuess": "useTimeDepleted"
+  },
+  {
+   "slot": 88,
+   "address": "0x10292ce8",
+   "sharedBy": 200,
+   "headerOrderGuess": "releaseUsing"
+  },
+  {
+   "slot": 89,
+   "address": "0x10293724",
+   "sharedBy": 202,
+   "headerOrderGuess": "getDestroySpeed"
+  },
+  {
+   "slot": 90,
+   "address": "0x10293848",
+   "sharedBy": 200,
+   "headerOrderGuess": "hurtActor"
+  },
+  {
+   "slot": 91,
+   "address": "0x1029370c",
+   "sharedBy": 202,
+   "headerOrderGuess": "hitActor"
+  },
+  {
+   "slot": 92,
+   "address": "0x10293714",
+   "sharedBy": 174,
+   "headerOrderGuess": "hitBlock"
+  },
+  {
+   "slot": 93,
+   "address": "0x1029371c",
+   "sharedBy": 174,
+   "headerOrderGuess": "buildDescriptionName"
+  },
+  {
+   "slot": 94,
+   "address": "0x1028e2a4",
+   "sharedBy": 202,
+   "headerOrderGuess": "buildRedactedDescriptionName"
+  },
+  {
+   "slot": 95,
+   "address": "0x1028e2c4",
+   "sharedBy": 200,
+   "headerOrderGuess": "buildDescriptionId"
+  },
+  {
+   "slot": 96,
+   "address": "0x1028e2dc",
+   "sharedBy": 200,
+   "headerOrderGuess": "getRedactedCustomName"
+  },
+  {
+   "slot": 97,
+   "address": "0x1028e2e4",
+   "sharedBy": 201,
+   "headerOrderGuess": "hasCustomHoverName"
+  },
+  {
+   "slot": 98,
+   "address": "0x1028e2e8",
+   "sharedBy": 201,
+   "headerOrderGuess": "buildEffectDescriptionName"
+  },
+  {
+   "slot": 99,
+   "address": "0x10291838",
+   "sharedBy": 192,
+   "headerOrderGuess": "readUserData"
+  },
+  {
+   "slot": 100,
+   "address": "0x10290d6c",
+   "sharedBy": 200,
+   "headerOrderGuess": "writeUserData"
+  },
+  {
+   "slot": 101,
+   "address": "0x102928d0",
+   "sharedBy": 192,
+   "headerOrderGuess": "getMaxStackSize"
+  },
+  {
+   "slot": 102,
+   "address": "0x10293860",
+   "sharedBy": 201,
+   "headerOrderGuess": "inventoryTick"
+  },
+  {
+   "slot": 103,
+   "address": "0x102923bc",
+   "sharedBy": 201,
+   "headerOrderGuess": "refreshedInContainer"
+  },
+  {
+   "slot": 104,
+   "address": "0x102923ac",
+   "sharedBy": 162,
+   "headerOrderGuess": "getCooldownCategory"
+  },
+  {
+   "slot": 105,
+   "address": "0x102923b4",
+   "sharedBy": 195,
+   "headerOrderGuess": "getCooldownDuration"
+  },
+  {
+   "slot": 106,
+   "address": "0x102923e0",
+   "sharedBy": 190,
+   "headerOrderGuess": "getCooldownType"
+  },
+  {
+   "slot": 107,
+   "address": "0x102923e8",
+   "sharedBy": 165,
+   "headerOrderGuess": "fixupCommon"
+  },
+  {
+   "slot": 108,
+   "address": "0x102923f0",
+   "sharedBy": 189,
+   "headerOrderGuess": "fixupCommon"
+  },
+  {
+   "slot": 109,
+   "address": "0x1028efb8",
+   "sharedBy": 163,
+   "headerOrderGuess": "getInHandUpdateType"
+  },
+  {
+   "slot": 110,
+   "address": "0x1028efbc",
+   "sharedBy": 196,
+   "headerOrderGuess": "getInHandUpdateType"
+  },
+  {
+   "slot": 111,
+   "address": "0x805240c",
+   "sharedBy": 201,
+   "headerOrderGuess": "validFishInteraction"
+  },
+  {
+   "slot": 112,
+   "address": "0x10293f38",
+   "sharedBy": 201,
+   "headerOrderGuess": "enchantProjectile"
+  },
+  {
+   "slot": 113,
+   "address": "0x10294520",
+   "sharedBy": 198,
+   "headerOrderGuess": "getEquipLocation"
+  },
+  {
+   "slot": 114,
+   "address": "0x10294528",
+   "sharedBy": 200,
+   "headerOrderGuess": "shouldEmitInUseGameEvents"
+  },
+  {
+   "slot": 115,
+   "address": "0x102945c4",
+   "sharedBy": 180,
+   "headerOrderGuess": "useInterruptedByAttacking"
+  },
+  {
+   "slot": 116,
+   "address": "0x10292978",
+   "sharedBy": 165,
+   "headerOrderGuess": "hasSameRelevantUserData"
+  },
+  {
+   "slot": 117,
+   "address": "0x102929dc",
+   "sharedBy": 198,
+   "headerOrderGuess": "initClient"
+  },
+  {
+   "slot": 118,
+   "address": "0x10292b34",
+   "sharedBy": 195,
+   "headerOrderGuess": "setIconInfo"
+  },
+  {
+   "slot": 119,
+   "address": "0x102929e0",
+   "sharedBy": 200,
+   "headerOrderGuess": "getIconInfo"
+  },
+  {
+   "slot": 120,
+   "address": "0x102931d4",
+   "sharedBy": 159,
+   "headerOrderGuess": "getInteractText"
+  },
+  {
+   "slot": 121,
+   "address": "0x10290cb8",
+   "sharedBy": 199,
+   "headerOrderGuess": "getAnimationFrameFor"
+  },
+  {
+   "slot": 122,
+   "address": "0x102911ac",
+   "sharedBy": 151,
+   "headerOrderGuess": "isEmissive"
+  },
+  {
+   "slot": 123,
+   "address": "0x10293584",
+   "sharedBy": 200,
+   "headerOrderGuess": "getLightEmission"
+  },
+  {
+   "slot": 124,
+   "address": "0x10293594",
+   "sharedBy": 198,
+   "headerOrderGuess": "canBeCharged"
+  },
+  {
+   "slot": 125,
+   "address": "0x1029359c",
+   "sharedBy": 200,
+   "headerOrderGuess": "playSoundIncrementally"
+  },
+  {
+   "slot": 126,
+   "address": "0x102940ac",
+   "sharedBy": 198,
+   "headerOrderGuess": "getFurnaceXPmultiplier"
+  },
+  {
+   "slot": 127,
+   "address": "0x102940b4",
+   "sharedBy": 201,
+   "headerOrderGuess": "getItemTransform"
+  },
+  {
+   "slot": 128,
+   "address": "0x102940bc",
+   "sharedBy": 194,
+   "headerOrderGuess": "calculatePlacePos"
+  },
+  {
+   "slot": 129,
+   "address": "0x102940c4",
+   "sharedBy": 199,
+   "headerOrderGuess": "_getHoverTextDescription"
+  },
+  {
+   "slot": 130,
+   "address": "0x102940cc",
+   "sharedBy": 198,
+   "headerOrderGuess": "_checkUseOnPermissions"
+  },
+  {
+   "slot": 131,
+   "address": "0x10293f2c",
+   "sharedBy": 190,
+   "headerOrderGuess": "_calculatePlacePos"
+  },
+  {
+   "slot": 132,
+   "address": "0x10290be0",
+   "sharedBy": 198,
+   "headerOrderGuess": "_shouldAutoCalculatePlacePos"
+  },
+  {
+   "slot": 133,
+   "address": "0x102911a0",
+   "sharedBy": 189,
+   "headerOrderGuess": "_useOn"
+  }
+ ]
+}
