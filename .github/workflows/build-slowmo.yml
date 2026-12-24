@@ -1,0 +1,33 @@
+name: Build slow motion mod
+on:
+  workflow_dispatch:
+  push:
+    paths: ['mods/slowmo/**', '.github/workflows/build-slowmo.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: QYCottage/levilauncher-android-mod-template
+          ref: d7d9cd815a3276b2aa8072765e1a0a1cf9f8d59f
+          path: template
+      - uses: android-actions/setup-android@v3
+      - name: Install build tools
+        run: |
+          sdkmanager "platforms;android-28" "ndk;28.2.13676358"
+          sudo apt-get update
+          sudo apt-get install -y ninja-build
+      - name: Build
+        shell: pwsh
+        run: |
+          Copy-Item mods/slowmo/MyMod.cpp template/src/mod/MyMod.cpp
+          Set-Location template
+          ./scripts/package.ps1 -Abi arm64-v8a
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SlowMotion
+          path: template/build-*/*.levipack
