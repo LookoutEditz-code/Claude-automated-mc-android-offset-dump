@@ -15,12 +15,15 @@ Output for BuildID `c49cfa3e…` (appears to be 1.26.70) is in `offsets/c49cfa3e
 ## Coverage
 - 244 packet vtables, with names and IDs read from the binary.
   Slots 2-5 and 11-14 are named. For vtables longer than 18 slots, only the first 18 are listed.
-- 6 `Actor` virtuals (2 of them only "likely").
+- 6 `Actor` vTable
 - `LocalPlayer` vtable and 31 virtuals (5 string-backed, 26 aligned from header order).
+- `ServerInstance` vTable and a few slots
+- `Mimecraft` vTable and some slots related to simscale
+- `Player` vtable
 
 ## Limits
 - `Actor`/`LocalPlayer` slot numbers are specific to the build above. Other builds need remapping.
-- Not mapped: member fields, non-virtual functions, `Mob`, `Player`, `Level`.
+
 
 ## Testing on a device
 The mod (2.0) counts calls to all 247 `LocalPlayer` vtable slots. Import it, join a test world, then
