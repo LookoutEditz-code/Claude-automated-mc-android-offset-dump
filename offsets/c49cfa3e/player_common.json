@@ -1,0 +1,959 @@
+{
+ "note": "Implementations shared by at least 3 of the 4 player vtables, presumed inherited from Player (slots below 175 may come from Actor or Mob). Not a standalone Player vtable. BuildID c49cfa3e, static analysis only.",
+ "comparedVtables": [
+  "0x13ba10b8",
+  "0x13ba18c8",
+  "0x13d8fb80",
+  "0x13d93820"
+ ],
+ "slots": [
+  {
+   "slot": 0,
+   "address": "0xf2b10a0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 1,
+   "address": "0xfbfd474",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 2,
+   "address": "0xf2a7cf0",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 4,
+   "address": "0xf564680",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 6,
+   "address": "0xf2b8c48",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 7,
+   "address": "0xf2a9944",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 10,
+   "address": "0xfc057b0",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 11,
+   "address": "0xf581a10",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 12,
+   "address": "0xfc11730",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 13,
+   "address": "0xf56ac98",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 14,
+   "address": "0xf2b87fc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 15,
+   "address": "0xf2b88d0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 16,
+   "address": "0xf2b8900",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 17,
+   "address": "0xf2b22e8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 18,
+   "address": "0xfc14f34",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 19,
+   "address": "0xfc05298",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 20,
+   "address": "0xf2b7074",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 21,
+   "address": "0xf58ea44",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 23,
+   "address": "0xf577b9c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 24,
+   "address": "0xfc173ec",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 26,
+   "address": "0xf2aa654",
+   "sharedBy": "4/4",
+   "name": "baseTick",
+   "evidence": "header order"
+  },
+  {
+   "slot": 27,
+   "address": "0xfc14f64",
+   "sharedBy": "4/4",
+   "name": "passengerTick",
+   "evidence": "header order"
+  },
+  {
+   "slot": 28,
+   "address": "0xfc18038",
+   "sharedBy": "3/4",
+   "name": "startRiding",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 29,
+   "address": "0xf2b0b8c",
+   "sharedBy": "4/4",
+   "name": "addPassenger",
+   "evidence": "header order"
+  },
+  {
+   "slot": 30,
+   "address": "0xf56fdfc",
+   "sharedBy": "4/4",
+   "name": "getExitTip",
+   "evidence": "string"
+  },
+  {
+   "slot": 31,
+   "address": "0xf5703e4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 32,
+   "address": "0xf5813c0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 33,
+   "address": "0xf58153c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 34,
+   "address": "0xfc197a8",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 35,
+   "address": "0xfc0b0e4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 36,
+   "address": "0xa4e1d70",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 37,
+   "address": "0xfc1b0f8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 38,
+   "address": "0xf56ae14",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 39,
+   "address": "0xf573fc4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 40,
+   "address": "0xfc05580",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 41,
+   "address": "0xfc12424",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 42,
+   "address": "0xfbfeb18",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 43,
+   "address": "0xfbfebbc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 44,
+   "address": "0xf578d78",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 45,
+   "address": "0xfc04e0c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 46,
+   "address": "0xfc0501c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 47,
+   "address": "0xf2b0348",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 48,
+   "address": "0xf58131c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 49,
+   "address": "0xf2b8498",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 50,
+   "address": "0xf5773e4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 51,
+   "address": "0xf2b7158",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 53,
+   "address": "0xfc0c2ac",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 54,
+   "address": "0xf568a74",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 55,
+   "address": "0xf568fdc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 56,
+   "address": "0xf569094",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 57,
+   "address": "0xf574b50",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 58,
+   "address": "0xf574b54",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 59,
+   "address": "0xf57505c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 60,
+   "address": "0xf2b8bd8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 61,
+   "address": "0xf575250",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 62,
+   "address": "0xf577174",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 63,
+   "address": "0xf577250",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 64,
+   "address": "0xfc169a4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 65,
+   "address": "0xf2b7544",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 66,
+   "address": "0xf2ab374",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 67,
+   "address": "0xf5749e8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 68,
+   "address": "0xfc04290",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 70,
+   "address": "0xfc1ae90",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 71,
+   "address": "0xf580c8c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 73,
+   "address": "0xf2b48f8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 74,
+   "address": "0xf2b49b8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 75,
+   "address": "0xf2b4a9c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 76,
+   "address": "0xf2b3e04",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 77,
+   "address": "0xfc11354",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 78,
+   "address": "0xfc1134c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 80,
+   "address": "0xfc17d54",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 81,
+   "address": "0xfc17e08",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 83,
+   "address": "0xf580b70",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 84,
+   "address": "0xf581a08",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 85,
+   "address": "0xf583b44",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 86,
+   "address": "0xf58768c",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 89,
+   "address": "0xf588230",
+   "sharedBy": "3/4",
+   "name": "changeDimension",
+   "evidence": "BedrockTools signature"
+  },
+  {
+   "slot": 91,
+   "address": "0xfc1b6c8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 92,
+   "address": "0xfc00a94",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 93,
+   "address": "0xfc19b40",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 94,
+   "address": "0xf582f8c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 95,
+   "address": "0xfc188fc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 96,
+   "address": "0xf2b7030",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 97,
+   "address": "0xa4e1d74",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 98,
+   "address": "0xf5833d8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 99,
+   "address": "0xfc182fc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 100,
+   "address": "0xfc18328",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 101,
+   "address": "0xf2b8144",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 102,
+   "address": "0xfc07018",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 103,
+   "address": "0xf2b4b6c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 104,
+   "address": "0xf589c48",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 105,
+   "address": "0xf589ec4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 106,
+   "address": "0xf58a37c",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 107,
+   "address": "0xfc1b114",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 108,
+   "address": "0xfc1adc0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 109,
+   "address": "0xf58b154",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 111,
+   "address": "0xfc0493c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 112,
+   "address": "0xf58b34c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 113,
+   "address": "0xfbfdc6c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 114,
+   "address": "0xf58c1cc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 115,
+   "address": "0xfc06f28",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 116,
+   "address": "0xfc10da4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 117,
+   "address": "0xf58d1f4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 118,
+   "address": "0xf569c84",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 119,
+   "address": "0xa4e1d78",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 120,
+   "address": "0xf2b8c3c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 121,
+   "address": "0xf2aca94",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 123,
+   "address": "0xfc112a0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 124,
+   "address": "0xf5846a0",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 125,
+   "address": "0xf584350",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 126,
+   "address": "0xfc1b4f0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 127,
+   "address": "0xfc1b548",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 128,
+   "address": "0xfc1b598",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 129,
+   "address": "0xfc1b5c0",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 130,
+   "address": "0xfc1b630",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 131,
+   "address": "0xf583cc4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 132,
+   "address": "0xf569870",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 133,
+   "address": "0xf569b3c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 134,
+   "address": "0xf569c78",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 135,
+   "address": "0xf569c80",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 136,
+   "address": "0xfc18010",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 137,
+   "address": "0xfc18024",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 138,
+   "address": "0xfc0b1b8",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 139,
+   "address": "0xfc07470",
+   "sharedBy": "3/4",
+   "name": "readAdditionalSaveData",
+   "evidence": "string"
+  },
+  {
+   "slot": 140,
+   "address": "0xfc08ff0",
+   "sharedBy": "3/4",
+   "name": "addAdditionalSaveData",
+   "evidence": "string"
+  },
+  {
+   "slot": 141,
+   "address": "0xf570640",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 143,
+   "address": "0xf2b2654",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 144,
+   "address": "0xfbfe050",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 145,
+   "address": "0xfc11768",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 146,
+   "address": "0xf2abfd8",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 147,
+   "address": "0xfc11548",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 149,
+   "address": "0xf2b7668",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 150,
+   "address": "0xfc04d04",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 151,
+   "address": "0xfc04d14",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 152,
+   "address": "0xfc04d88",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 153,
+   "address": "0xf2b0f18",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 154,
+   "address": "0xf2b7324",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 155,
+   "address": "0xf2b732c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 156,
+   "address": "0xf2b3540",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 161,
+   "address": "0xfc06904",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 162,
+   "address": "0xfc06b18",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 163,
+   "address": "0xfc112fc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 164,
+   "address": "0xfc11254",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 167,
+   "address": "0xf2b2f90",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 168,
+   "address": "0xf2a9a48",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 169,
+   "address": "0xf2ae8d4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 170,
+   "address": "0xf2b3418",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 171,
+   "address": "0xf2b20cc",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 172,
+   "address": "0xfc19790",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 173,
+   "address": "0xfbfcf20",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 174,
+   "address": "0xf2b0634",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 178,
+   "address": "0xfbfea58",
+   "sharedBy": "3/4",
+   "name": "_fireDimensionChanged",
+   "evidence": "header order"
+  },
+  {
+   "slot": 182,
+   "address": "0xfc14f18",
+   "sharedBy": "3/4",
+   "name": "getTickingOffsets",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 187,
+   "address": "0xa4e1ea4",
+   "sharedBy": "3/4",
+   "name": "isAutoJumpEnabled",
+   "evidence": "header order"
+  },
+  {
+   "slot": 189,
+   "address": "0xfc057ac",
+   "sharedBy": "3/4",
+   "name": "resetRot",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 190,
+   "address": "0xfc068fc",
+   "sharedBy": "3/4",
+   "name": "isInTrialMode",
+   "evidence": "header order"
+  },
+  {
+   "slot": 194,
+   "address": "0xfc0a310",
+   "sharedBy": "3/4",
+   "name": "openChalkboard",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 197,
+   "address": "0xa4e1d7c",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 198,
+   "address": "0xa4e1eac",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 203,
+   "address": "0xfbfed58",
+   "sharedBy": "3/4",
+   "name": "startSleepInBed",
+   "evidence": "string"
+  },
+  {
+   "slot": 205,
+   "address": "0xfc0011c",
+   "sharedBy": "3/4",
+   "name": "canStartSleepInBed",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 210,
+   "address": "0xa4e1eb8",
+   "sharedBy": "3/4",
+   "name": "stopLoading",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 212,
+   "address": "0xfc159fc",
+   "sharedBy": "3/4",
+   "name": "initHUDContainerManager",
+   "evidence": "header order"
+  },
+  {
+   "slot": 213,
+   "address": "0xfc15e30",
+   "sharedBy": "3/4",
+   "name": "emitCriticalHitParticles",
+   "evidence": "header order"
+  },
+  {
+   "slot": 214,
+   "address": "0xfc17f98",
+   "sharedBy": "3/4",
+   "name": "getEventing",
+   "evidence": "header order"
+  },
+  {
+   "slot": 215,
+   "address": "0xfc17fa8",
+   "sharedBy": "3/4",
+   "name": "getUserId",
+   "evidence": "header order"
+  },
+  {
+   "slot": 216,
+   "address": "0xfc16c64",
+   "sharedBy": "3/4",
+   "name": "addExperience",
+   "evidence": "header order"
+  },
+  {
+   "slot": 217,
+   "address": "0xfc16fec",
+   "sharedBy": "3/4",
+   "name": "addLevels",
+   "evidence": "header order"
+  },
+  {
+   "slot": 221,
+   "address": "0xfc055c0",
+   "sharedBy": "3/4",
+   "name": "deleteContainerManager",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 231,
+   "address": "0xfc1b4e8",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 232,
+   "address": "0xfc1b2e4",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 233,
+   "address": "0xfc1b3b4",
+   "sharedBy": "4/4"
+  },
+  {
+   "slot": 234,
+   "address": "0xfc1b4cc",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 236,
+   "address": "0xfc1b6ac",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 238,
+   "address": "0xfc1b9c0",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 239,
+   "address": "0xa4e1d88",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 240,
+   "address": "0xfc1b9c4",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 242,
+   "address": "0xfc0fdf0",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 243,
+   "address": "0xfbfe830",
+   "sharedBy": "3/4"
+  },
+  {
+   "slot": 244,
+   "address": "0xfc0611c",
+   "sharedBy": "3/4"
+  }
+ ]
+}
