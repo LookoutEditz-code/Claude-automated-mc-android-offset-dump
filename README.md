@@ -32,7 +32,7 @@ Traced through destructors (`actor_hierarchy.json`).
 | `Actor` | 6 functions named | `mc_offsets.h` / `.json` | 4 string-backed, 2 only likely |
 | `ClientInstance` | 2 functions | `clientinstance.h` | Good evidence, untested |
 | `ServerInstance` | 14 functions | `serverinstance.h` | Count and strings match, mostly header order |
-| `Minecraft` | 6 functions | `minecraft.h` | Good evidence, untested |
+| `Minecraft` | 6 functions | `minecraft.h` | `setSimTimeScale` tested on a device, rest untested |
 | `Level` (client and server) | 2 functions each | `level.h` | Inferred; client/server labels too |
 | `Item` family | 207 vtables | `item_vtables.json` | Slot names unverified |
 
