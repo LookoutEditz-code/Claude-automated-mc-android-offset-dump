@@ -1,5 +1,7 @@
 // Slow motion test for Minecraft BuildID c49cfa3e... Use it in a local world only.
-#include "mod/MyMod.h"
+#include "pl/Mod.hpp"
+#include <android/log.h>
+#include <filesystem>
 
 #include <link.h>
 #include <sys/mman.h>
@@ -129,20 +131,15 @@ std::string install() {
 
 } // namespace
 
-namespace clange_me {
+namespace {
 
-ClangeMeMod& ClangeMeMod::instance() {
-    static ClangeMeMod instance;
-    return instance;
-}
-
-ClangeMeMod::ClangeMeMod() : mSelf(*ll::mod::NativeMod::current()) {}
-
-bool ClangeMeMod::load() { return true; }
-
-bool ClangeMeMod::enable() {
-    bool registered = pl::modmenu::ModuleBuilder(ModuleId, "Slow Motion")
-        .modId(getSelf().getId())
+class SlowMotion {
+public:
+    static SlowMotion& instance() { static SlowMotion m; return m; }
+    bool load(pl::mod::ModContext&) { return true; }
+    bool enable(pl::mod::ModContext& ctx) {
+        bool registered = pl::modmenu::ModuleBuilder(ModuleId, "Slow Motion")
+        .modId(ctx.id())
         .description("Slows the game down in local worlds")
         .defaultEnabled(false)
         .config("speed", "Speed", pl::modmenu::ConfigType::SliderFloat, "0.5", "0.1", "1.0")
@@ -153,23 +150,23 @@ bool ClangeMeMod::enable() {
             if (v >= 0.1f && v <= 1.0f) speed = v;
         })
         .registerModule();
-    if (!registered) getSelf().getLogger().error("Could not register the mod menu module");
+    if (!registered) __android_log_print(ANDROID_LOG_ERROR, "SlowMo", "menu registration failed");
 
-    std::string status = install();
-    getSelf().getLogger().info("{}", status);
-    show(status);
-    return true;
-}
-
-bool ClangeMeMod::disable() {
-    wanted = false;
-    if (originalPaused && originalOnline) {
-        writeSlot(6, reinterpret_cast<uintptr_t>(originalPaused));
-        writeSlot(7, reinterpret_cast<uintptr_t>(originalOnline));
+        std::string status = install();
+        __android_log_print(ANDROID_LOG_INFO, "SlowMo", "%s", status.c_str());
+        show(status);
+        return true;
     }
-    return true;
-}
+    bool disable(pl::mod::ModContext&) {
+        wanted = false;
+        if (originalPaused && originalOnline) {
+            writeSlot(6, reinterpret_cast<uintptr_t>(originalPaused));
+            writeSlot(7, reinterpret_cast<uintptr_t>(originalOnline));
+        }
+        return true;
+    }
+};
 
-bool ClangeMeMod::unload() { return true; }
+} // namespace
 
-} // namespace clange_me
+PL_REGISTER_MOD(SlowMotion, SlowMotion::instance())

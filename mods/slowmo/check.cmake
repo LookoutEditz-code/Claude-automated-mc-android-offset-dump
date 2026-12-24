@@ -1,0 +1,5 @@
+execute_process(COMMAND ${READELF} -d ${LIB} OUTPUT_VARIABLE deps COMMAND_ERROR_IS_FATAL ANY)
+message("${deps}")
+if(deps MATCHES "libc\\+\\+_shared")
+    message(FATAL_ERROR "mod still depends on libc++_shared.so")
+endif()

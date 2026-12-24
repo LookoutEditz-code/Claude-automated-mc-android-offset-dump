@@ -1,0 +1,9 @@
+{
+  "type": "preload-native",
+  "name": "SlowMotion",
+  "author": "Claude",
+  "description": "Slows the game down in local worlds",
+  "version": "1.0.0",
+  "minecraft_versions": ["1.26.70*", "1.26.71*"],
+  "entry": "libSlowMotion.so"
+}
