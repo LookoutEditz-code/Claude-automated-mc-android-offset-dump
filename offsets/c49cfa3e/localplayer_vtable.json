@@ -1,103 +1,201 @@
 [
  {
   "slot": 0,
-  "address": "0xf2b10a0"
+  "address": "0xf2b10a0",
+  "guesses": [
+   "Actor::reloadHardcoded"
+  ]
  },
  {
   "slot": 1,
-  "address": "0xfbfd474"
+  "address": "0xfbfd474",
+  "guesses": [
+   "Actor::reloadHardcoded",
+   "Actor::reloadHardcodedClient"
+  ]
  },
  {
   "slot": 2,
-  "address": "0xa4d1844"
+  "address": "0xa4d1844",
+  "guesses": [
+   "Actor::reloadHardcodedClient",
+   "Actor::initializeComponents"
+  ]
  },
  {
   "slot": 3,
-  "address": "0xfbfcf64"
+  "address": "0xfbfcf64",
+  "guesses": [
+   "Actor::initializeComponents",
+   "Actor::reloadComponents"
+  ]
  },
  {
   "slot": 4,
-  "address": "0xf564680"
+  "address": "0xf564680",
+  "guesses": [
+   "Actor::reloadComponents",
+   "Actor::_serverInitItemStackIds"
+  ]
  },
  {
   "slot": 5,
-  "address": "0xfc1adb4"
+  "address": "0xfc1adb4",
+  "guesses": [
+   "Actor::_serverInitItemStackIds",
+   "Actor::_doInitialMove"
+  ]
  },
  {
   "slot": 6,
-  "address": "0xf2b8c48"
+  "address": "0xf2b8c48",
+  "guesses": [
+   "Actor::_doInitialMove",
+   "Actor::hasComponent"
+  ]
  },
  {
   "slot": 7,
-  "address": "0xf2a9944"
+  "address": "0xf2a9944",
+  "guesses": [
+   "Actor::hasComponent",
+   "Actor::~Actor"
+  ]
  },
  {
   "slot": 8,
-  "address": "0xa4d1b6c"
+  "address": "0xa4d1b6c",
+  "guesses": [
+   "Actor::~Actor",
+   "Actor::~Actor_deleting"
+  ]
  },
  {
   "slot": 9,
-  "address": "0xa4d1fd4"
+  "address": "0xa4d1fd4",
+  "guesses": [
+   "Actor::~Actor_deleting",
+   "Actor::resetUserPos"
+  ]
  },
  {
   "slot": 10,
-  "address": "0xa4d5cc8"
+  "address": "0xa4d5cc8",
+  "guesses": [
+   "Actor::resetUserPos",
+   "Actor::getOwnerEntityType"
+  ]
  },
  {
   "slot": 11,
-  "address": "0xf581a10"
+  "address": "0xf581a10",
+  "guesses": [
+   "Actor::getOwnerEntityType",
+   "Actor::remove"
+  ]
  },
  {
   "slot": 12,
-  "address": "0xfc11730"
+  "address": "0xfc11730",
+  "guesses": [
+   "Actor::remove",
+   "Actor::getFiringPos"
+  ]
  },
  {
   "slot": 13,
-  "address": "0xf56ac98"
+  "address": "0xf56ac98",
+  "guesses": [
+   "Actor::getFiringPos",
+   "Actor::getInterpolatedBodyRot"
+  ]
  },
  {
   "slot": 14,
-  "address": "0xf2b87fc"
+  "address": "0xf2b87fc",
+  "guesses": [
+   "Actor::getInterpolatedBodyRot",
+   "Actor::getInterpolatedHeadRot"
+  ]
  },
  {
   "slot": 15,
-  "address": "0xf2b88d0"
+  "address": "0xf2b88d0",
+  "guesses": [
+   "Actor::getInterpolatedHeadRot",
+   "Actor::getInterpolatedBodyYaw"
+  ]
  },
  {
   "slot": 16,
-  "address": "0xf2b8900"
+  "address": "0xf2b8900",
+  "guesses": [
+   "Actor::getInterpolatedBodyYaw",
+   "Actor::getYawSpeedInDegreesPerSecond"
+  ]
  },
  {
   "slot": 17,
-  "address": "0xf2b22e8"
+  "address": "0xf2b22e8",
+  "guesses": [
+   "Actor::getYawSpeedInDegreesPerSecond",
+   "Actor::getInterpolatedRidingOffset"
+  ]
  },
  {
   "slot": 18,
-  "address": "0xfc14f34"
+  "address": "0xfc14f34",
+  "guesses": [
+   "Actor::getInterpolatedRidingOffset"
+  ]
  },
  {
   "slot": 19,
-  "address": "0xfc05298"
+  "address": "0xfc05298",
+  "guesses": [
+   "Actor::getInterpolatedRidingOffset",
+   "Actor::isFireImmune"
+  ]
  },
  {
   "slot": 20,
-  "address": "0xf2b7074"
+  "address": "0xf2b7074",
+  "guesses": [
+   "Actor::isFireImmune",
+   "Actor::blockedByShield"
+  ]
  },
  {
   "slot": 21,
-  "address": "0xf58ea44"
+  "address": "0xf58ea44",
+  "guesses": [
+   "Actor::blockedByShield",
+   "Actor::canDisableShield"
+  ]
  },
  {
   "slot": 22,
-  "address": "0xa4d5cec"
+  "address": "0xa4d5cec",
+  "guesses": [
+   "Actor::canDisableShield",
+   "Actor::teleportTo"
+  ]
  },
  {
   "slot": 23,
-  "address": "0xf577b9c"
+  "address": "0xf577b9c",
+  "guesses": [
+   "Actor::teleportTo",
+   "Actor::lerpMotion"
+  ]
  },
  {
   "slot": 24,
-  "address": "0xfc173ec"
+  "address": "0xfc173ec",
+  "guesses": [
+   "Actor::lerpMotion",
+   "Actor::tryCreateAddActorPacket"
+  ]
  },
  {
   "slot": 25,
@@ -140,235 +238,465 @@
  },
  {
   "slot": 31,
-  "address": "0xf5703e4"
+  "address": "0xf5703e4",
+  "guesses": [
+   "Actor::getEntityLocNameString",
+   "Actor::isInvisible"
+  ]
  },
  {
   "slot": 32,
-  "address": "0xf5813c0"
+  "address": "0xf5813c0",
+  "guesses": [
+   "Actor::isInvisible",
+   "Actor::canShowNameTag"
+  ]
  },
  {
   "slot": 33,
-  "address": "0xf58153c"
+  "address": "0xf58153c",
+  "guesses": [
+   "Actor::canShowNameTag",
+   "Actor::getNameTagTextColor"
+  ]
  },
  {
   "slot": 34,
-  "address": "0xfc197a8"
+  "address": "0xfc197a8",
+  "guesses": [
+   "Actor::getNameTagTextColor",
+   "Actor::getShadowRadius"
+  ]
  },
  {
   "slot": 35,
-  "address": "0xfc0b0e4"
+  "address": "0xfc0b0e4",
+  "guesses": [
+   "Actor::getShadowRadius",
+   "Actor::getHeadLookVector"
+  ]
  },
  {
   "slot": 36,
-  "address": "0xa4e1d70"
+  "address": "0xa4e1d70",
+  "guesses": [
+   "Actor::getHeadLookVector",
+   "Actor::canInteractWithOtherEntitiesInGame"
+  ]
  },
  {
   "slot": 37,
-  "address": "0xfc1b0f8"
+  "address": "0xfc1b0f8",
+  "guesses": [
+   "Actor::canInteractWithOtherEntitiesInGame",
+   "Actor::getBrightness"
+  ]
  },
  {
   "slot": 38,
-  "address": "0xf56ae14"
+  "address": "0xf56ae14",
+  "guesses": [
+   "Actor::getBrightness",
+   "Actor::playerTouch"
+  ]
  },
  {
   "slot": 39,
-  "address": "0xf573fc4"
+  "address": "0xf573fc4",
+  "guesses": [
+   "Actor::playerTouch",
+   "Actor::isImmobile"
+  ]
  },
  {
   "slot": 40,
-  "address": "0xfc05580"
+  "address": "0xfc05580",
+  "guesses": [
+   "Actor::isImmobile",
+   "Actor::isSilentObserver"
+  ]
  },
  {
   "slot": 41,
-  "address": "0xfc12424"
+  "address": "0xfc12424",
+  "guesses": [
+   "Actor::isSilentObserver",
+   "Actor::isSleeping"
+  ]
  },
  {
   "slot": 42,
-  "address": "0xfbfeb18"
+  "address": "0xfbfeb18",
+  "guesses": [
+   "Actor::isSleeping",
+   "Actor::setSleeping"
+  ]
  },
  {
   "slot": 43,
-  "address": "0xfbfebbc"
+  "address": "0xfbfebbc",
+  "guesses": [
+   "Actor::setSleeping",
+   "Actor::setSneaking"
+  ]
  },
  {
   "slot": 44,
-  "address": "0xa4d5ecc"
+  "address": "0xa4d5ecc",
+  "guesses": [
+   "Actor::setSneaking",
+   "Actor::isBlocking"
+  ]
  },
  {
   "slot": 45,
-  "address": "0xfc04e0c"
+  "address": "0xfc04e0c",
+  "guesses": [
+   "Actor::isBlocking",
+   "Actor::isDamageBlocked"
+  ]
  },
  {
   "slot": 46,
-  "address": "0xfc0501c"
+  "address": "0xfc0501c",
+  "guesses": [
+   "Actor::isDamageBlocked",
+   "Actor::isAlive"
+  ]
  },
  {
   "slot": 47,
-  "address": "0xf2b0348"
+  "address": "0xf2b0348",
+  "guesses": [
+   "Actor::isAlive",
+   "Actor::isOnFire"
+  ]
  },
  {
   "slot": 48,
-  "address": "0xf58131c"
+  "address": "0xf58131c",
+  "guesses": [
+   "Actor::isOnFire",
+   "Actor::isSurfaceMob"
+  ]
  },
  {
   "slot": 49,
-  "address": "0xf2b8498"
+  "address": "0xf2b8498",
+  "guesses": [
+   "Actor::isSurfaceMob",
+   "Actor::isTargetable"
+  ]
  },
  {
   "slot": 50,
-  "address": "0xf5773e4"
+  "address": "0xf5773e4",
+  "guesses": [
+   "Actor::isTargetable",
+   "Actor::setTarget"
+  ]
  },
  {
   "slot": 51,
-  "address": "0xf2b7158"
+  "address": "0xf2b7158",
+  "guesses": [
+   "Actor::setTarget",
+   "Actor::isValidTarget"
+  ]
  },
  {
   "slot": 52,
-  "address": "0xf5688d8"
+  "address": "0xf5688d8",
+  "guesses": [
+   "Actor::isValidTarget",
+   "Actor::attack"
+  ]
  },
  {
   "slot": 53,
-  "address": "0xfc0c2ac"
+  "address": "0xfc0c2ac",
+  "guesses": [
+   "Actor::attack",
+   "Actor::performRangedAttack"
+  ]
  },
  {
   "slot": 54,
-  "address": "0xf568a74"
+  "address": "0xf568a74",
+  "guesses": [
+   "Actor::performRangedAttack",
+   "Actor::setOwner"
+  ]
  },
  {
   "slot": 55,
-  "address": "0xf568fdc"
+  "address": "0xf568fdc",
+  "guesses": [
+   "Actor::setOwner"
+  ]
  },
  {
   "slot": 56,
-  "address": "0xf569094"
+  "address": "0xf569094",
+  "guesses": [
+   "Actor::setOwner",
+   "Actor::setSitting"
+  ]
  },
  {
   "slot": 57,
-  "address": "0xf574b50"
+  "address": "0xf574b50",
+  "guesses": [
+   "Actor::setSitting",
+   "Actor::onTame"
+  ]
  },
  {
   "slot": 58,
-  "address": "0xf574b54"
+  "address": "0xf574b54",
+  "guesses": [
+   "Actor::onTame",
+   "Actor::onFailedTame"
+  ]
  },
  {
   "slot": 59,
-  "address": "0xf57505c"
+  "address": "0xf57505c",
+  "guesses": [
+   "Actor::onFailedTame",
+   "Actor::setStanding"
+  ]
  },
  {
   "slot": 60,
-  "address": "0xf2b8bd8"
+  "address": "0xf2b8bd8",
+  "guesses": [
+   "Actor::setStanding",
+   "Actor::canPowerJump"
+  ]
  },
  {
   "slot": 61,
-  "address": "0xf575250"
+  "address": "0xf575250",
+  "guesses": [
+   "Actor::canPowerJump",
+   "Actor::isEnchanted"
+  ]
  },
  {
   "slot": 62,
-  "address": "0xf577174"
+  "address": "0xf577174",
+  "guesses": [
+   "Actor::isEnchanted",
+   "Actor::playAmbientSound"
+  ]
  },
  {
   "slot": 63,
-  "address": "0xf577250"
+  "address": "0xf577250",
+  "guesses": [
+   "Actor::playAmbientSound",
+   "Actor::getAmbientSound"
+  ]
  },
  {
   "slot": 64,
-  "address": "0xfc169a4"
+  "address": "0xfc169a4",
+  "guesses": [
+   "Actor::getAmbientSound",
+   "Actor::isInvulnerableTo"
+  ]
  },
  {
   "slot": 65,
-  "address": "0xf2b7544"
+  "address": "0xf2b7544",
+  "guesses": [
+   "Actor::isInvulnerableTo",
+   "Actor::getBlockDamageCause"
+  ]
  },
  {
   "slot": 66,
-  "address": "0xf2ab374"
+  "address": "0xf2ab374",
+  "guesses": [
+   "Actor::getBlockDamageCause",
+   "Actor::doFireHurt"
+  ]
  },
  {
   "slot": 67,
-  "address": "0xf5749e8"
+  "address": "0xf5749e8",
+  "guesses": [
+   "Actor::doFireHurt",
+   "Actor::onLightningHit"
+  ]
  },
  {
   "slot": 68,
-  "address": "0xfc04290"
+  "address": "0xfc04290",
+  "guesses": [
+   "Actor::onLightningHit",
+   "Actor::feed"
+  ]
  },
  {
   "slot": 69,
-  "address": "0xa4dce1c"
+  "address": "0xa4dce1c",
+  "guesses": [
+   "Actor::feed",
+   "Actor::handleEntityEvent"
+  ]
  },
  {
   "slot": 70,
-  "address": "0xfc1ae90"
+  "address": "0xfc1ae90",
+  "guesses": [
+   "Actor::handleEntityEvent",
+   "Actor::getActorRendererId"
+  ]
  },
  {
   "slot": 71,
-  "address": "0xf580c8c"
+  "address": "0xf580c8c",
+  "guesses": [
+   "Actor::getActorRendererId",
+   "Actor::despawn"
+  ]
  },
  {
   "slot": 72,
-  "address": "0xa4db8e8"
+  "address": "0xa4db8e8",
+  "guesses": [
+   "Actor::despawn",
+   "Actor::setArmor"
+  ]
  },
  {
   "slot": 73,
-  "address": "0xf2b48f8"
+  "address": "0xf2b48f8",
+  "guesses": [
+   "Actor::setArmor",
+   "Actor::getArmorMaterialTypeInSlot"
+  ]
  },
  {
   "slot": 74,
-  "address": "0xf2b49b8"
+  "address": "0xf2b49b8",
+  "guesses": [
+   "Actor::getArmorMaterialTypeInSlot",
+   "Actor::getArmorTextureIndexInSlot"
+  ]
  },
  {
   "slot": 75,
-  "address": "0xf2b4a9c"
+  "address": "0xf2b4a9c",
+  "guesses": [
+   "Actor::getArmorTextureIndexInSlot",
+   "Actor::getArmorColorInSlot"
+  ]
  },
  {
   "slot": 76,
-  "address": "0xf2b3e04"
+  "address": "0xf2b3e04",
+  "guesses": [
+   "Actor::getArmorColorInSlot",
+   "Actor::setEquippedSlot"
+  ]
  },
  {
   "slot": 77,
-  "address": "0xfc11354"
+  "address": "0xfc11354",
+  "guesses": [
+   "Actor::setEquippedSlot",
+   "Actor::setCarriedItem"
+  ]
  },
  {
   "slot": 78,
-  "address": "0xfc1134c"
+  "address": "0xfc1134c",
+  "guesses": [
+   "Actor::setCarriedItem",
+   "Actor::getCarriedItem"
+  ]
  },
  {
   "slot": 79,
-  "address": "0xa4db80c"
+  "address": "0xa4db80c",
+  "guesses": [
+   "Actor::getCarriedItem",
+   "Actor::setOffhandSlot"
+  ]
  },
  {
   "slot": 80,
-  "address": "0xfc17d54"
+  "address": "0xfc17d54",
+  "guesses": [
+   "Actor::setOffhandSlot",
+   "Actor::getEquippedTotem"
+  ]
  },
  {
   "slot": 81,
-  "address": "0xfc17e08"
+  "address": "0xfc17e08",
+  "guesses": [
+   "Actor::getEquippedTotem",
+   "Actor::consumeTotem"
+  ]
  },
  {
   "slot": 82,
-  "address": "0xf57c88c"
+  "address": "0xf57c88c",
+  "guesses": [
+   "Actor::consumeTotem",
+   "Actor::load"
+  ]
  },
  {
   "slot": 83,
-  "address": "0xf580b70"
+  "address": "0xf580b70",
+  "guesses": [
+   "Actor::load",
+   "Actor::queryEntityRenderer"
+  ]
  },
  {
   "slot": 84,
-  "address": "0xf581a08"
+  "address": "0xf581a08",
+  "guesses": [
+   "Actor::queryEntityRenderer",
+   "Actor::getSourceUniqueID"
+  ]
  },
  {
   "slot": 85,
-  "address": "0xf583b44"
+  "address": "0xf583b44",
+  "guesses": [
+   "Actor::getSourceUniqueID",
+   "Actor::getLiquidAABB"
+  ]
  },
  {
   "slot": 86,
-  "address": "0xa4d7f80"
+  "address": "0xa4d7f80",
+  "guesses": [
+   "Actor::getLiquidAABB"
+  ]
  },
  {
   "slot": 87,
-  "address": "0xfbfeab8"
+  "address": "0xfbfeab8",
+  "guesses": [
+   "Actor::getLiquidAABB",
+   "Actor::handleInsidePortal"
+  ]
  },
  {
   "slot": 88,
-  "address": "0xa4dac1c"
+  "address": "0xa4dac1c",
+  "guesses": [
+   "Actor::handleInsidePortal",
+   "Actor::canChangeDimensionsUsingPortal"
+  ]
  },
  {
   "slot": 89,
@@ -378,83 +706,163 @@
  },
  {
   "slot": 90,
-  "address": "0xa4db5d0"
+  "address": "0xa4db5d0",
+  "guesses": [
+   "Actor::changeDimension",
+   "Actor::getControllingPlayer"
+  ]
  },
  {
   "slot": 91,
-  "address": "0xfc1b6c8"
+  "address": "0xfc1b6c8",
+  "guesses": [
+   "Actor::getControllingPlayer",
+   "Actor::causeFallDamageToActor"
+  ]
  },
  {
   "slot": 92,
-  "address": "0xfc00a94"
+  "address": "0xfc00a94",
+  "guesses": [
+   "Actor::causeFallDamageToActor",
+   "Actor::onSynchedDataUpdate"
+  ]
  },
  {
   "slot": 93,
-  "address": "0xfc19b40"
+  "address": "0xfc19b40",
+  "guesses": [
+   "Actor::onSynchedDataUpdate",
+   "Actor::canAddPassenger"
+  ]
  },
  {
   "slot": 94,
-  "address": "0xf582f8c"
+  "address": "0xf582f8c",
+  "guesses": [
+   "Actor::canAddPassenger",
+   "Actor::canPickupItem"
+  ]
  },
  {
   "slot": 95,
-  "address": "0xfc188fc"
+  "address": "0xfc188fc",
+  "guesses": [
+   "Actor::canPickupItem",
+   "Actor::canBePulledIntoVehicle"
+  ]
  },
  {
   "slot": 96,
-  "address": "0xf2b7030"
+  "address": "0xf2b7030",
+  "guesses": [
+   "Actor::canBePulledIntoVehicle",
+   "Actor::inCaravan"
+  ]
  },
  {
   "slot": 97,
-  "address": "0xa4e1d74"
+  "address": "0xa4e1d74",
+  "guesses": [
+   "Actor::inCaravan",
+   "Actor::sendMotionPacketIfNeeded"
+  ]
  },
  {
   "slot": 98,
-  "address": "0xf5833d8"
+  "address": "0xf5833d8",
+  "guesses": [
+   "Actor::sendMotionPacketIfNeeded",
+   "Actor::canSynchronizeNewEntity"
+  ]
  },
  {
   "slot": 99,
-  "address": "0xfc182fc"
+  "address": "0xfc182fc",
+  "guesses": [
+   "Actor::canSynchronizeNewEntity",
+   "Actor::startSwimming"
+  ]
  },
  {
   "slot": 100,
-  "address": "0xfc18328"
+  "address": "0xfc18328",
+  "guesses": [
+   "Actor::startSwimming",
+   "Actor::stopSwimming"
+  ]
  },
  {
   "slot": 101,
-  "address": "0xf2b8144"
+  "address": "0xf2b8144",
+  "guesses": [
+   "Actor::stopSwimming",
+   "Actor::buildDebugInfo"
+  ]
  },
  {
   "slot": 102,
-  "address": "0xfc07018"
+  "address": "0xfc07018",
+  "guesses": [
+   "Actor::buildDebugInfo",
+   "Actor::getCommandPermissionLevel"
+  ]
  },
  {
   "slot": 103,
-  "address": "0xf2b4b6c"
+  "address": "0xf2b4b6c",
+  "guesses": [
+   "Actor::getCommandPermissionLevel",
+   "Actor::getDeathTime"
+  ]
  },
  {
   "slot": 104,
-  "address": "0xf589c48"
+  "address": "0xf589c48",
+  "guesses": [
+   "Actor::getDeathTime",
+   "Actor::canBeAffected"
+  ]
  },
  {
   "slot": 105,
-  "address": "0xf589ec4"
+  "address": "0xf589ec4",
+  "guesses": [
+   "Actor::canBeAffected",
+   "Actor::canBeAffectedByArrow"
+  ]
  },
  {
   "slot": 106,
-  "address": "0xa4dca18"
+  "address": "0xa4dca18",
+  "guesses": [
+   "Actor::canBeAffectedByArrow",
+   "Actor::onEffectRemoved"
+  ]
  },
  {
   "slot": 107,
-  "address": "0xfc1b114"
+  "address": "0xfc1b114",
+  "guesses": [
+   "Actor::onEffectRemoved",
+   "Actor::canObstructSpawningAndBlockPlacement"
+  ]
  },
  {
   "slot": 108,
-  "address": "0xfc1adc0"
+  "address": "0xfc1adc0",
+  "guesses": [
+   "Actor::canObstructSpawningAndBlockPlacement",
+   "Actor::getAnimationComponent"
+  ]
  },
  {
   "slot": 109,
-  "address": "0xf58b154"
+  "address": "0xf58b154",
+  "guesses": [
+   "Actor::getAnimationComponent",
+   "Actor::openContainerComponent"
+  ]
  },
  {
   "slot": 110,
@@ -464,115 +872,227 @@
  },
  {
   "slot": 111,
-  "address": "0xfc0493c"
+  "address": "0xfc0493c",
+  "guesses": [
+   "Actor::useItem",
+   "Actor::getAnimationComponent"
+  ]
  },
  {
   "slot": 112,
-  "address": "0xf58b34c"
+  "address": "0xf58b34c",
+  "guesses": [
+   "Actor::getDebugText",
+   "Actor::openContainerComponent"
+  ]
  },
  {
   "slot": 113,
-  "address": "0xfbfdc6c"
+  "address": "0xfbfdc6c",
+  "guesses": [
+   "Actor::getMapDecorationRotation",
+   "Actor::swing"
+  ]
  },
  {
   "slot": 114,
-  "address": "0xf58c1cc"
+  "address": "0xf58c1cc",
+  "guesses": [
+   "Actor::getPassengerYRotation",
+   "Actor::useItem"
+  ]
  },
  {
   "slot": 115,
-  "address": "0xfc06f28"
+  "address": "0xfc06f28",
+  "guesses": [
+   "Actor::add",
+   "Actor::getDebugText"
+  ]
  },
  {
   "slot": 116,
-  "address": "0xfc10da4"
+  "address": "0xfc10da4",
+  "guesses": [
+   "Actor::drop",
+   "Actor::getMapDecorationRotation"
+  ]
  },
  {
   "slot": 117,
-  "address": "0xf58d1f4"
+  "address": "0xf58d1f4",
+  "guesses": [
+   "Actor::drop",
+   "Actor::getPassengerYRotation"
+  ]
  },
  {
   "slot": 118,
-  "address": "0xf569c84"
+  "address": "0xf569c84",
+  "guesses": [
+   "Actor::getInteraction",
+   "Actor::add"
+  ]
  },
  {
   "slot": 119,
-  "address": "0xa4e1d78"
+  "address": "0xa4e1d78",
+  "guesses": [
+   "Actor::canDestroyBlock",
+   "Actor::drop"
+  ]
  },
  {
   "slot": 120,
-  "address": "0xf2b8c3c"
+  "address": "0xf2b8c3c",
+  "guesses": [
+   "Actor::setAuxValue",
+   "Actor::drop"
+  ]
  },
  {
   "slot": 121,
-  "address": "0xf2aca94"
+  "address": "0xf2aca94",
+  "guesses": [
+   "Actor::renderDebugServerState",
+   "Actor::getInteraction"
+  ]
  },
  {
   "slot": 122,
-  "address": "0xa4db718"
+  "address": "0xa4db718",
+  "guesses": [
+   "Actor::kill",
+   "Actor::canDestroyBlock"
+  ]
  },
  {
   "slot": 123,
-  "address": "0xfc112a0"
+  "address": "0xfc112a0",
+  "guesses": [
+   "Actor::die",
+   "Actor::setAuxValue"
+  ]
  },
  {
   "slot": 124,
-  "address": "0xa4dd5bc"
+  "address": "0xa4dd5bc",
+  "guesses": [
+   "Actor::shouldDropDeathLoot",
+   "Actor::renderDebugServerState"
+  ]
  },
  {
   "slot": 125,
-  "address": "0xf584350"
+  "address": "0xf584350",
+  "guesses": [
+   "Actor::applySnapshot",
+   "Actor::kill"
+  ]
  },
  {
   "slot": 126,
-  "address": "0xfc1b4f0"
+  "address": "0xfc1b4f0",
+  "guesses": [
+   "Actor::onPush",
+   "Actor::die"
+  ]
  },
  {
   "slot": 127,
-  "address": "0xfc1b548"
+  "address": "0xfc1b548",
+  "guesses": [
+   "Actor::getLastDeathPos",
+   "Actor::shouldDropDeathLoot"
+  ]
  },
  {
   "slot": 128,
-  "address": "0xfc1b598"
+  "address": "0xfc1b598",
+  "guesses": [
+   "Actor::getLastDeathDimension",
+   "Actor::applySnapshot"
+  ]
  },
  {
   "slot": 129,
-  "address": "0xfc1b5c0"
+  "address": "0xfc1b5c0",
+  "guesses": [
+   "Actor::hasDiedBefore",
+   "Actor::onPush"
+  ]
  },
  {
   "slot": 130,
-  "address": "0xfc1b630"
+  "address": "0xfc1b630",
+  "guesses": [
+   "Actor::doEnterWaterSplashEffect",
+   "Actor::getLastDeathPos"
+  ]
  },
  {
   "slot": 131,
-  "address": "0xf583cc4"
+  "address": "0xf583cc4",
+  "guesses": [
+   "Actor::doExitWaterSplashEffect",
+   "Actor::getLastDeathDimension"
+  ]
  },
  {
   "slot": 132,
-  "address": "0xf569870"
+  "address": "0xf569870",
+  "guesses": [
+   "Actor::doWaterSplashEffect",
+   "Actor::hasDiedBefore"
+  ]
  },
  {
   "slot": 133,
-  "address": "0xf569b3c"
+  "address": "0xf569b3c",
+  "guesses": [
+   "Actor::_shouldProvideFeedbackOnHandContainerItemSet",
+   "Actor::doEnterWaterSplashEffect"
+  ]
  },
  {
   "slot": 134,
-  "address": "0xf569c78"
+  "address": "0xf569c78",
+  "guesses": [
+   "Actor::_shouldProvideFeedbackOnArmorSet",
+   "Actor::doExitWaterSplashEffect"
+  ]
  },
  {
   "slot": 135,
-  "address": "0xf569c80"
+  "address": "0xf569c80",
+  "guesses": [
+   "Actor::_hurt",
+   "Actor::doWaterSplashEffect"
+  ]
  },
  {
   "slot": 136,
-  "address": "0xfc18010"
+  "address": "0xfc18010",
+  "guesses": [
+   "Actor::readAdditionalSaveData",
+   "Actor::_shouldProvideFeedbackOnHandContainerItemSet"
+  ]
  },
  {
   "slot": 137,
-  "address": "0xfc18024"
+  "address": "0xfc18024",
+  "guesses": [
+   "Actor::addAdditionalSaveData",
+   "Actor::_shouldProvideFeedbackOnArmorSet"
+  ]
  },
  {
   "slot": 138,
-  "address": "0xa4d5458"
+  "address": "0xa4d5458",
+  "guesses": [
+   "Mob::knockback",
+   "Actor::_hurt"
+  ]
  },
  {
   "slot": 139,
@@ -588,139 +1108,275 @@
  },
  {
   "slot": 141,
-  "address": "0xf570640"
+  "address": "0xf570640",
+  "guesses": [
+   "Mob::knockback",
+   "Mob::aiStep"
+  ]
  },
  {
   "slot": 142,
-  "address": "0xf2ac5d0"
+  "address": "0xf2ac5d0",
+  "guesses": [
+   "Mob::spawnAnim",
+   "Mob::pushActors"
+  ]
  },
  {
   "slot": 143,
-  "address": "0xa4d5fec"
+  "address": "0xa4d5fec",
+  "guesses": [
+   "Mob::setSprinting",
+   "Mob::checkSpawnRules"
+  ]
  },
  {
   "slot": 144,
-  "address": "0xfbfe050"
+  "address": "0xfbfe050",
+  "guesses": [
+   "Mob::getSpeed",
+   "Mob::checkSpawnObstruction"
+  ]
  },
  {
   "slot": 145,
-  "address": "0xfc11768"
+  "address": "0xfc11768",
+  "guesses": [
+   "Mob::setSpeed",
+   "Mob::getItemUseDuration"
+  ]
  },
  {
   "slot": 146,
-  "address": "0xf2abfd8"
+  "address": "0xf2abfd8",
+  "guesses": [
+   "Mob::hurtEffects",
+   "Mob::getItemUseStartupProgress"
+  ]
  },
  {
   "slot": 147,
-  "address": "0xfc11548"
+  "address": "0xfc11548",
+  "guesses": [
+   "Mob::damageCarriedItemOnAttack",
+   "Mob::getItemUseIntervalProgress"
+  ]
  },
  {
   "slot": 148,
-  "address": "0xa4d4558"
+  "address": "0xa4d4558",
+  "guesses": [
+   "Mob::aiStep",
+   "Mob::getMaxHeadXRot"
+  ]
  },
  {
   "slot": 149,
-  "address": "0xf2b7668"
+  "address": "0xf2b7668",
+  "guesses": [
+   "Mob::pushActors",
+   "Mob::isAlliedTo"
+  ]
  },
  {
   "slot": 150,
-  "address": "0xfc04d04"
+  "address": "0xfc04d04",
+  "guesses": [
+   "Mob::checkSpawnRules",
+   "Mob::doHurtTarget"
+  ]
  },
  {
   "slot": 151,
-  "address": "0xfc04d14"
+  "address": "0xfc04d14",
+  "guesses": [
+   "Mob::checkSpawnObstruction",
+   "Mob::getArmorValue"
+  ]
  },
  {
   "slot": 152,
-  "address": "0xfc04d88"
+  "address": "0xfc04d88",
+  "guesses": [
+   "Mob::getItemUseDuration",
+   "Mob::hurtArmorSlots"
+  ]
  },
  {
   "slot": 153,
-  "address": "0xf2b0f18"
+  "address": "0xf2b0f18",
+  "guesses": [
+   "Mob::getItemUseStartupProgress",
+   "Mob::hurtArmorSlots"
+  ]
  },
  {
   "slot": 154,
-  "address": "0xf2b7324"
+  "address": "0xf2b7324",
+  "guesses": [
+   "Mob::getItemUseIntervalProgress",
+   "Mob::setDamagedArmor"
+  ]
  },
  {
   "slot": 155,
-  "address": "0xf2b732c"
+  "address": "0xf2b732c",
+  "guesses": [
+   "Mob::getMaxHeadXRot",
+   "Mob::sendArmorDamage"
+  ]
  },
  {
   "slot": 156,
-  "address": "0xf2b3540"
+  "address": "0xf2b3540",
+  "guesses": [
+   "Mob::isAlliedTo",
+   "Mob::sendArmorDamage"
+  ]
  },
  {
   "slot": 157,
-  "address": "0xf2b4294"
+  "address": "0xf2b4294",
+  "guesses": [
+   "Mob::doHurtTarget",
+   "Mob::sendArmor"
+  ]
  },
  {
   "slot": 158,
-  "address": "0xf2b4720"
+  "address": "0xf2b4720",
+  "guesses": [
+   "Mob::getArmorValue",
+   "Mob::sendArmor"
+  ]
  },
  {
   "slot": 159,
-  "address": "0xf2b4784"
+  "address": "0xf2b4784",
+  "guesses": [
+   "Mob::hurtArmorSlots",
+   "Mob::getAllHandEquipment"
+  ]
  },
  {
   "slot": 160,
-  "address": "0xf2b47b8"
+  "address": "0xf2b47b8",
+  "guesses": [
+   "Mob::hurtArmorSlots",
+   "Mob::getAllEquipment"
+  ]
  },
  {
   "slot": 161,
-  "address": "0xfc06904"
+  "address": "0xfc06904",
+  "guesses": [
+   "Mob::setDamagedArmor",
+   "Mob::dropEquipmentOnDeath"
+  ]
  },
  {
   "slot": 162,
-  "address": "0xfc06b18"
+  "address": "0xfc06b18",
+  "guesses": [
+   "Mob::sendArmorDamage",
+   "Mob::dropEquipmentOnDeath"
+  ]
  },
  {
   "slot": 163,
-  "address": "0xfc112fc"
+  "address": "0xfc112fc",
+  "guesses": [
+   "Mob::sendArmorDamage",
+   "Mob::clearVanishEnchantedItemsOnDeath"
+  ]
  },
  {
   "slot": 164,
-  "address": "0xfc11254"
+  "address": "0xfc11254",
+  "guesses": [
+   "Mob::sendArmor",
+   "Mob::sendInventory"
+  ]
  },
  {
   "slot": 165,
-  "address": "0xfc1129c"
+  "address": "0xfc1129c",
+  "guesses": [
+   "Mob::sendArmor",
+   "Mob::getDamageAfterEnchantReduction"
+  ]
  },
  {
   "slot": 166,
-  "address": "0xfc11ed8"
+  "address": "0xfc11ed8",
+  "guesses": [
+   "Mob::getAllHandEquipment",
+   "Mob::createAIGoals"
+  ]
  },
  {
   "slot": 167,
-  "address": "0xf2b2f90"
+  "address": "0xf2b2f90",
+  "guesses": [
+   "Mob::getAllEquipment",
+   "Mob::onBorn"
+  ]
  },
  {
   "slot": 168,
-  "address": "0xf2a9a48"
+  "address": "0xf2a9a48",
+  "guesses": [
+   "Mob::dropEquipmentOnDeath",
+   "Mob::setItemSlot"
+  ]
  },
  {
   "slot": 169,
-  "address": "0xf2ae8d4"
+  "address": "0xf2ae8d4",
+  "guesses": [
+   "Mob::dropEquipmentOnDeath",
+   "Mob::setTransitioningSitting"
+  ]
  },
  {
   "slot": 170,
-  "address": "0xa4db808"
+  "address": "0xa4db808",
+  "guesses": [
+   "Mob::clearVanishEnchantedItemsOnDeath",
+   "Mob::_getWalkTargetValue"
+  ]
  },
  {
   "slot": 171,
-  "address": "0xf2b20cc"
+  "address": "0xf2b20cc",
+  "guesses": [
+   "Mob::sendInventory",
+   "Mob::canExistWhenDisallowMob"
+  ]
  },
  {
   "slot": 172,
-  "address": "0xfc19790"
+  "address": "0xfc19790",
+  "guesses": [
+   "Mob::getDamageAfterEnchantReduction",
+   "Mob::initBodyControl"
+  ]
  },
  {
   "slot": 173,
-  "address": "0xfbfcf20"
+  "address": "0xfbfcf20",
+  "guesses": [
+   "Mob::createAIGoals",
+   "Mob::newServerAiStep"
+  ]
  },
  {
   "slot": 174,
-  "address": "0xf2b0634"
+  "address": "0xf2b0634",
+  "guesses": [
+   "Mob::onBorn",
+   "Mob::_getAdjustedAABBForSpawnCheck"
+  ]
  },
  {
   "slot": 175,
@@ -864,27 +1520,51 @@
  },
  {
   "slot": 197,
-  "address": "0xa4e1d7c"
+  "address": "0xa4e1d7c",
+  "guesses": [
+   "Player::displayChatMessage",
+   "Player::displayClientMessage"
+  ]
  },
  {
   "slot": 198,
-  "address": "0xa4d7854"
+  "address": "0xa4d7854",
+  "guesses": [
+   "Player::displayChatMessage",
+   "Player::displayTextObjectMessage"
+  ]
  },
  {
   "slot": 199,
-  "address": "0xa4d79a0"
+  "address": "0xa4d79a0",
+  "guesses": [
+   "Player::displayClientMessage",
+   "Player::displayTextObjectWhisperMessage"
+  ]
  },
  {
   "slot": 200,
-  "address": "0xa4e1d80"
+  "address": "0xa4e1d80",
+  "guesses": [
+   "Player::displayClientMessage",
+   "Player::displayTextObjectWhisperMessage"
+  ]
  },
  {
   "slot": 201,
-  "address": "0xa4e1d84"
+  "address": "0xa4e1d84",
+  "guesses": [
+   "Player::displayTextObjectMessage",
+   "Player::displayWhisperMessage"
+  ]
  },
  {
   "slot": 202,
-  "address": "0xa4d7aec"
+  "address": "0xa4d7aec",
+  "guesses": [
+   "Player::displayTextObjectWhisperMessage",
+   "Player::displayWhisperMessage"
+  ]
  },
  {
   "slot": 203,
@@ -1065,70 +1745,121 @@
  },
  {
   "slot": 230,
-  "address": "0xa4dd288"
+  "address": "0xa4dd288",
+  "guesses": [
+   "Player::getPlayerEventCoordinator"
+  ]
  },
  {
   "slot": 231,
-  "address": "0xfc1b4e8"
+  "address": "0xfc1b4e8",
+  "guesses": [
+   "Player::isSimulated"
+  ]
  },
  {
   "slot": 232,
-  "address": "0xfc1b2e4"
+  "address": "0xfc1b2e4",
+  "guesses": [
+   "Player::getXuid"
+  ]
  },
  {
   "slot": 233,
-  "address": "0xfc1b3b4"
+  "address": "0xfc1b3b4",
+  "guesses": [
+   "Player::getPlayFabId"
+  ]
  },
  {
   "slot": 234,
-  "address": "0xfc1b4cc"
+  "address": "0xfc1b4cc",
+  "guesses": [
+   "Player::getMovementSettings"
+  ]
  },
  {
   "slot": 235,
-  "address": "0xfc1b6a0"
+  "address": "0xfc1b6a0",
+  "guesses": [
+   "Player::getPartyInfo_UNTRUSTED"
+  ]
  },
  {
   "slot": 236,
-  "address": "0xa4dd8d4"
+  "address": "0xa4dd8d4",
+  "guesses": [
+   "Player::requestMissingSubChunk"
+  ]
  },
  {
   "slot": 237,
-  "address": "0xa4dd94c"
+  "address": "0xa4dd94c",
+  "guesses": [
+   "Player::getMaxChunkBuildRadius"
+  ]
  },
  {
   "slot": 238,
-  "address": "0xa4dda78"
+  "address": "0xa4dda78",
+  "guesses": [
+   "Player::setBehaviorCommandStatus"
+  ]
  },
  {
   "slot": 239,
-  "address": "0xa4e1d88"
+  "address": "0xa4e1d88",
+  "guesses": [
+   "Player::setRemotePlayerTicked"
+  ]
  },
  {
   "slot": 240,
-  "address": "0xa4dda88"
+  "address": "0xa4dda88",
+  "guesses": [
+   "Player::createSparseContainerListener"
+  ]
  },
  {
   "slot": 241,
-  "address": "0xa4e1d8c"
+  "address": "0xa4e1d8c",
+  "guesses": [
+   "Player::addChunksToQueue"
+  ]
  },
  {
   "slot": 242,
-  "address": "0xfc0fdf0"
+  "address": "0xfc0fdf0",
+  "guesses": [
+   "Player::onMovePlayerPacketNormal"
+  ]
  },
  {
   "slot": 243,
-  "address": "0xfbfe830"
+  "address": "0xfbfe830",
+  "guesses": [
+   "Player::_createChunkSource"
+  ]
  },
  {
   "slot": 244,
-  "address": "0xa4dc094"
+  "address": "0xa4dc094",
+  "guesses": [
+   "Player::setAbilities"
+  ]
  },
  {
   "slot": 245,
-  "address": "0xa4dd55c"
+  "address": "0xa4dd55c",
+  "guesses": [
+   "Player::getEditorPlayer"
+  ]
  },
  {
   "slot": 246,
-  "address": "0xa4dd420"
+  "address": "0xa4dd420",
+  "guesses": [
+   "Player::destroyEditorPlayer"
+  ]
  }
 ]
