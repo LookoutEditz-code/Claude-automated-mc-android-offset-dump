@@ -1,40 +1,62 @@
 # Minecraft Bedrock Android (arm64) offset dump
 
->[!NOTE]
->These offset are not varified these may or may not work
+> [!NOTE]
+> Most of these offsets are not verified and may not work.
 
 Static analysis of a stripped `libminecraftpe.so`, using
 [LeviLamina](https://github.com/LiteLDev/LeviLamina) `header` branch as a reference.
-**Not yet tested on a device.** The game binary is not included.
+The game binary is not included.
 
+Everything is for BuildID `c49cfa3e…` (appears to be 1.26.70), in `offsets/c49cfa3e/`.
+Addresses are virtual: add the module load base. Other builds need remapping.
+
+## Actor hierarchy
+Traced through destructors (`actor_hierarchy.json`).
+`Actor` → `Mob` → `Player` → `LocalPlayer` / `ServerPlayer`
+
+| Class | Vtable | Slots | Destructor |
+|---|---|---|---|
+| `Actor` | `0x13deb2a8` | 142 | `0xf55e46c` |
+| `Mob` | `0x13dd0878` | 175 | `0xf2cd5f4` |
+| `Player` | `0x13e54518` | 247 | `0xfbfd4dc` |
+| `LocalPlayer` | `0x13ba10b8` | 247 | `0xa4d1b6c` |
+| `ServerPlayer` | `0x13d93820` | 250 | `0xecda834` |
+
+## What is mapped
+| What | Count | File | How far to trust it |
+|---|---|---|---|
+| Packet vtables | 244 | `mc_offsets.h` / `.json` | Names and IDs are read from the binary |
+| `LocalPlayer` | 59 of 247 slots named | `localplayer_vtable.json` | Mostly inferred from header order |
+| `LocalPlayer` candidates | all 247 listed | `localplayer_all_slots.txt` | `?` entries are guesses, do not hook them |
+| `Player` | vtable and 247 slots | `player_vtable.json` | Names carried over from `LocalPlayer` |
+| `Actor` | 6 functions named | `mc_offsets.h` / `.json` | 4 string-backed, 2 only likely |
+| `ClientInstance` | 2 functions | `clientinstance.h` | Good evidence, untested |
+| `ServerInstance` | 14 functions | `serverinstance.h` | Count and strings match, mostly header order |
+| `Minecraft` | 6 functions | `minecraft.h` | Good evidence, untested |
+| `Level` (client and server) | 2 functions each | `level.h` | Inferred; client/server labels too |
+| `Item` family | 207 vtables | `item_vtables.json` | Slot names unverified |
+
+`player_common.json` is an older comparison; use `player_vtable.json` instead.
+
+## Testing on a device
+The test mod counts calls to all 247 `LocalPlayer` vtable slots. Build it from the Actions tab,
+import it, join a test world, then move, jump, hit, open the inventory, sleep and change dimension.
+The screen lists the named functions that have been called; `data/localplayer_results.txt` has
+every slot's count.
+
+On a device, over 100 slots were called. This shows the slots are used, **not that their names are right**.
+A name is only supported if its count rises with the matching action. Direct (non-virtual) calls are
+not counted. Classes other than `LocalPlayer` have not been tested.
+
+## Regenerating
     pip install numpy
     python3 dump.py path/to/libminecraftpe.so offsets/<build>
 
-Output for BuildID `c49cfa3e…` (appears to be 1.26.70) is in `offsets/c49cfa3e/`.
+`dump.py` covers packets and the original `Actor` and `LocalPlayer` sets only. The other files
+were produced by hand analysis.
 
-## Coverage
-- 244 packet vtables, with names and IDs read from the binary.
-  Slots 2-5 and 11-14 are named. For vtables longer than 18 slots, only the first 18 are listed.
-- 6 `Actor` vTable
-- `LocalPlayer` vtable and 31 virtuals (5 string-backed, 26 aligned from header order).
-- `ServerInstance` vTable and a few slots
-- `Mimecraft` vTable and some slots related to simscale
-- `Player` vtable
+## Not mapped
+Member fields and most non-virtual functions.
 
-## Limits
-- `Actor`/`LocalPlayer` slot numbers are specific to the build above. Other builds need remapping.
-
-
-## Testing on a device
-The mod (2.0) counts calls to all 247 `LocalPlayer` vtable slots. Import it, join a test world, then
-move, jump, hit, open the inventory, sleep, change dimension. The screen lists the named functions
-that have been called; `data/localplayer_results.txt` has every slot's count.
-A count shows the slot is used. It only supports a name if it rises with the matching action.
-Direct (non-virtual) calls are not counted.
-
-Independent check: the `NormalTick` signature from
-[BedrockTools](https://github.com/QYCottage/BedrockTools) matches this build once, at our slot 25 address.
-
-## Full LocalPlayer table
-`offsets/c49cfa3e/localplayer_vtable.json` lists all 247 slots; 59 are named.
-"header order" names sit between two anchors that line up with the LeviLamina headers. They are inferred, not tested.
+## Contributing names
+Say which slot, what you did and what you saw. Do not upload the game binary or other Mojang files.
