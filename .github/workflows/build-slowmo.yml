@@ -1,3 +1,4 @@
+
 name: Build slow motion mod
 on:
   workflow_dispatch:
@@ -7,27 +8,19 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: QYCottage/levilauncher-android-mod-template
-          ref: d7d9cd815a3276b2aa8072765e1a0a1cf9f8d59f
-          path: template
-      - uses: android-actions/setup-android@v3
-      - name: Install build tools
-        run: |
-          sdkmanager "platforms;android-28" "ndk;28.2.13676358"
-          sudo apt-get update
-          sudo apt-get install -y ninja-build
       - name: Build
-        shell: pwsh
         run: |
-          Copy-Item mods/slowmo/MyMod.cpp template/src/mod/MyMod.cpp
-          Set-Location template
-          ./scripts/package.ps1 -Abi arm64-v8a
+          cmake -S mods/slowmo -B build -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_LATEST_HOME/build/cmake/android.toolchain.cmake" \
+            -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DANDROID_STL=c++_shared -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --target SlowMotion -j4
+      - name: Package
+        run: |
+          cp mods/slowmo/manifest.json build/
+          (cd build && zip ../SlowMotion.mcmod manifest.json libSlowMotion.so)
       - uses: actions/upload-artifact@v4
         with:
           name: SlowMotion
-          path: template/build-*/*.levipack
+          path: SlowMotion.mcmod
