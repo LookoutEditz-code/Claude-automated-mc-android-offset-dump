@@ -7,7 +7,7 @@ Static analysis of a stripped `libminecraftpe.so`, using
 [LeviLamina](https://github.com/LiteLDev/LeviLamina) `header` branch as a reference.
 The game binary is not included.
 
-Everything is for BuildID `c49cfa3e…` (appears to be 1.26.70), in `offsets/c49cfa3e/`.
+Everything is for BuildID `c49cfa3e…` ( 1.26.70), in `offsets/c49cfa3e/`.
 Addresses are virtual: add the module load base. Other builds need remapping.
 
 ## Actor hierarchy
