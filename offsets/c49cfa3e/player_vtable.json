@@ -1,0 +1,1855 @@
+{
+ "vtable": "0x13e54518",
+ "destructor": "0xfbfd4dc",
+ "parentVtable(Mob)": "0x13dd0878",
+ "evidence": "~LocalPlayer and ~ServerPlayer both call ~Player, which installs this vtable. BuildID c49cfa3e, static analysis only.",
+ "slots": [
+  {
+   "slot": 0,
+   "address": "0xf2b10a0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 1,
+   "address": "0xfbfd474",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 2,
+   "address": "0xf2a7cf0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 3,
+   "address": "0xfbfcf64",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 4,
+   "address": "0xf564680",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 5,
+   "address": "0xfc1adb4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 6,
+   "address": "0xf2b8c48",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 7,
+   "address": "0xf2a9944",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 8,
+   "address": "0xfbfd4dc",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 9,
+   "address": "0xfbfdbec",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 10,
+   "address": "0xfc057b0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 11,
+   "address": "0xf581a10",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 12,
+   "address": "0xfc11730",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 13,
+   "address": "0xf56ac98",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 14,
+   "address": "0xf2b87fc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 15,
+   "address": "0xf2b88d0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 16,
+   "address": "0xf2b8900",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 17,
+   "address": "0xf2b22e8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 18,
+   "address": "0xfc14f34",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 19,
+   "address": "0xfc05298",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 20,
+   "address": "0xf2b7074",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 21,
+   "address": "0xf58ea44",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 22,
+   "address": "0xfbfdc70",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 23,
+   "address": "0xf577b9c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 24,
+   "address": "0xfc173ec",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 25,
+   "address": "0xfc01330",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "normalTick",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 26,
+   "address": "0xf2aa654",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true,
+   "name": "baseTick",
+   "evidence": "header order"
+  },
+  {
+   "slot": 27,
+   "address": "0xfc14f64",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "passengerTick",
+   "evidence": "header order"
+  },
+  {
+   "slot": 28,
+   "address": "0xfc18038",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "startRiding",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 29,
+   "address": "0xf2b0b8c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true,
+   "name": "addPassenger",
+   "evidence": "header order"
+  },
+  {
+   "slot": 30,
+   "address": "0xf56fdfc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true,
+   "name": "getExitTip",
+   "evidence": "string"
+  },
+  {
+   "slot": 31,
+   "address": "0xf5703e4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 32,
+   "address": "0xf5813c0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 33,
+   "address": "0xf58153c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 34,
+   "address": "0xfc197a8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 35,
+   "address": "0xfc0b0e4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 36,
+   "address": "0xa4e1d70",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 37,
+   "address": "0xfc1b0f8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 38,
+   "address": "0xf56ae14",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 39,
+   "address": "0xf573fc4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 40,
+   "address": "0xfc05580",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 41,
+   "address": "0xfc12424",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 42,
+   "address": "0xfbfeb18",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 43,
+   "address": "0xfbfebbc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 44,
+   "address": "0xf578d78",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 45,
+   "address": "0xfc04e0c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 46,
+   "address": "0xfc0501c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 47,
+   "address": "0xf2b0348",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 48,
+   "address": "0xf58131c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 49,
+   "address": "0xf2b8498",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 50,
+   "address": "0xf5773e4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 51,
+   "address": "0xf2b7158",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 52,
+   "address": "0xf5688d8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 53,
+   "address": "0xfc0c2ac",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 54,
+   "address": "0xf568a74",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 55,
+   "address": "0xf568fdc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 56,
+   "address": "0xf569094",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 57,
+   "address": "0xf574b50",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 58,
+   "address": "0xf574b54",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 59,
+   "address": "0xf57505c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 60,
+   "address": "0xf2b8bd8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 61,
+   "address": "0xf575250",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 62,
+   "address": "0xf577174",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 63,
+   "address": "0xf577250",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 64,
+   "address": "0xfc169a4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 65,
+   "address": "0xf2b7544",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 66,
+   "address": "0xf2ab374",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 67,
+   "address": "0xf5749e8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 68,
+   "address": "0xfc04290",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 69,
+   "address": "0xfc11ec4",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 70,
+   "address": "0xfc1ae90",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 71,
+   "address": "0xf580c8c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 72,
+   "address": "0xfc160a8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 73,
+   "address": "0xf2b48f8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 74,
+   "address": "0xf2b49b8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 75,
+   "address": "0xf2b4a9c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 76,
+   "address": "0xf2b3e04",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 77,
+   "address": "0xfc11354",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 78,
+   "address": "0xfc1134c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 79,
+   "address": "0xfc161f8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 80,
+   "address": "0xfc17d54",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 81,
+   "address": "0xfc17e08",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 82,
+   "address": "0xf57c88c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 83,
+   "address": "0xf580b70",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 84,
+   "address": "0xf581a08",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 85,
+   "address": "0xf583b44",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 86,
+   "address": "0xf58768c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 87,
+   "address": "0xfbfeab8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 88,
+   "address": "0xf58794c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 89,
+   "address": "0xf588230",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true,
+   "name": "changeDimension",
+   "evidence": "BedrockTools signature"
+  },
+  {
+   "slot": 90,
+   "address": "0xf588234",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 91,
+   "address": "0xfc1b6c8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 92,
+   "address": "0xfc00a94",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 93,
+   "address": "0xfc19b40",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 94,
+   "address": "0xf582f8c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 95,
+   "address": "0xfc188fc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 96,
+   "address": "0xf2b7030",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 97,
+   "address": "0xa4e1d74",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 98,
+   "address": "0xf5833d8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 99,
+   "address": "0xfc182fc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 100,
+   "address": "0xfc18328",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 101,
+   "address": "0xf2b8144",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 102,
+   "address": "0xfc07018",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 103,
+   "address": "0xf2b4b6c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 104,
+   "address": "0xf589c48",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 105,
+   "address": "0xf589ec4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 106,
+   "address": "0xf58a37c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 107,
+   "address": "0xfc1b114",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 108,
+   "address": "0xfc1adc0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 109,
+   "address": "0xf58b154",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 110,
+   "address": "0xf2b2f04",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true,
+   "name": "swing",
+   "evidence": "BedrockTools signature"
+  },
+  {
+   "slot": 111,
+   "address": "0xfc0493c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 112,
+   "address": "0xf58b34c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 113,
+   "address": "0xfbfdc6c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 114,
+   "address": "0xf58c1cc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 115,
+   "address": "0xfc06f28",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 116,
+   "address": "0xfc10da4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 117,
+   "address": "0xf58d1f4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 118,
+   "address": "0xf569c84",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 119,
+   "address": "0xa4e1d78",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 120,
+   "address": "0xf2b8c3c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 121,
+   "address": "0xf2aca94",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 122,
+   "address": "0xfc062bc",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 123,
+   "address": "0xfc112a0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 124,
+   "address": "0xf5846a0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 125,
+   "address": "0xf584350",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 126,
+   "address": "0xfc1b4f0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 127,
+   "address": "0xfc1b548",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 128,
+   "address": "0xfc1b598",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 129,
+   "address": "0xfc1b5c0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 130,
+   "address": "0xfc1b630",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 131,
+   "address": "0xf583cc4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 132,
+   "address": "0xf569870",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 133,
+   "address": "0xf569b3c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 134,
+   "address": "0xf569c78",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 135,
+   "address": "0xf569c80",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 136,
+   "address": "0xfc18010",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 137,
+   "address": "0xfc18024",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 138,
+   "address": "0xfc0b1b8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 139,
+   "address": "0xfc07470",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "readAdditionalSaveData",
+   "evidence": "string"
+  },
+  {
+   "slot": 140,
+   "address": "0xfc08ff0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "addAdditionalSaveData",
+   "evidence": "string"
+  },
+  {
+   "slot": 141,
+   "address": "0xf570640",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 142,
+   "address": "0xf2ac5d0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 143,
+   "address": "0xf2b2654",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 144,
+   "address": "0xfbfe050",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 145,
+   "address": "0xfc11768",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 146,
+   "address": "0xf2abfd8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 147,
+   "address": "0xfc11548",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 148,
+   "address": "0xfc05cd4",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 149,
+   "address": "0xf2b7668",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 150,
+   "address": "0xfc04d04",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 151,
+   "address": "0xfc04d14",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 152,
+   "address": "0xfc04d88",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 153,
+   "address": "0xf2b0f18",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 154,
+   "address": "0xf2b7324",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 155,
+   "address": "0xf2b732c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 156,
+   "address": "0xf2b3540",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 157,
+   "address": "0xf2b4294",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 158,
+   "address": "0xf2b4720",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 159,
+   "address": "0xf2b4784",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 160,
+   "address": "0xf2b47b8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 161,
+   "address": "0xfc06904",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 162,
+   "address": "0xfc06b18",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 163,
+   "address": "0xfc112fc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 164,
+   "address": "0xfc11254",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 165,
+   "address": "0xfc1129c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 166,
+   "address": "0xfc11ed8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 167,
+   "address": "0xf2b2f90",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 168,
+   "address": "0xf2a9a48",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 169,
+   "address": "0xf2ae8d4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 170,
+   "address": "0xf2b3418",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": true
+  },
+  {
+   "slot": 171,
+   "address": "0xf2b20cc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 172,
+   "address": "0xfc19790",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 173,
+   "address": "0xfbfcf20",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 174,
+   "address": "0xf2b0634",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": true
+  },
+  {
+   "slot": 175,
+   "address": "0xfbfe264",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "prepareRegion",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 176,
+   "address": "0xfbfe8a8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "destroyRegion",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 177,
+   "address": "0xfbfe984",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "suspendRegion",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 178,
+   "address": "0xfbfea58",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "_fireDimensionChanged",
+   "evidence": "header order"
+  },
+  {
+   "slot": 179,
+   "address": "0xfbfeafc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "changeDimensionWithCredits",
+   "evidence": "header order"
+  },
+  {
+   "slot": 180,
+   "address": "0xfc12434",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "tickWorld",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 181,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "frameUpdate",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 182,
+   "address": "0xfc14f18",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "getTickingOffsets",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 183,
+   "address": "0xfc00d64",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "moveView",
+   "evidence": "header order"
+  },
+  {
+   "slot": 184,
+   "address": "0xfc00eb8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "moveSpawnView",
+   "evidence": "header order"
+  },
+  {
+   "slot": 185,
+   "address": "0xfc0557c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "checkMovementStats",
+   "evidence": "header order"
+  },
+  {
+   "slot": 186,
+   "address": "0xfc15028",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "getCurrentStructureFeature",
+   "evidence": "header order"
+  },
+  {
+   "slot": 187,
+   "address": "0xa4e1ea4",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isAutoJumpEnabled",
+   "evidence": "header order"
+  },
+  {
+   "slot": 188,
+   "address": "0xfc1061c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "respawn",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 189,
+   "address": "0xfc057ac",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "resetRot",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 190,
+   "address": "0xfc068fc",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isInTrialMode",
+   "evidence": "header order"
+  },
+  {
+   "slot": 191,
+   "address": "0xfc0a300",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openPortfolio",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 192,
+   "address": "0xfc0a304",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openBook",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 193,
+   "address": "0xfc0a314",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openTrading",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 194,
+   "address": "0xfc0a310",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openChalkboard",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 195,
+   "address": "0xfc0a308",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openNpcInteractScreen",
+   "evidence": "string"
+  },
+  {
+   "slot": 196,
+   "address": "0xfc0a30c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "openInventory",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 197,
+   "address": "0xa4e1d7c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 198,
+   "address": "0xa4e1eac",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 199,
+   "address": "0xa4e1eb0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 200,
+   "address": "0xa4e1d80",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 201,
+   "address": "0xa4e1d84",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 202,
+   "address": "0xa4e1eb4",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 203,
+   "address": "0xfbfed58",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "startSleepInBed",
+   "evidence": "string"
+  },
+  {
+   "slot": 204,
+   "address": "0xfbff998",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "stopSleepInBed",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 205,
+   "address": "0xfc0011c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "canStartSleepInBed",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 206,
+   "address": "0xfc12184",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "openSign",
+   "evidence": "header order"
+  },
+  {
+   "slot": 207,
+   "address": "0xfc12198",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "playEmote",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 208,
+   "address": "0xfbfde4c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isLoading",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 209,
+   "address": "0xfbfde54",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "isPlayerInitialized",
+   "evidence": "header order"
+  },
+  {
+   "slot": 210,
+   "address": "0xa4e1eb8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "stopLoading",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 211,
+   "address": "0xfc15264",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "setPlayerGameType",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 212,
+   "address": "0xfc159fc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "initHUDContainerManager",
+   "evidence": "header order"
+  },
+  {
+   "slot": 213,
+   "address": "0xfc15e30",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "emitCriticalHitParticles",
+   "evidence": "header order"
+  },
+  {
+   "slot": 214,
+   "address": "0xfc17f98",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "getEventing",
+   "evidence": "header order"
+  },
+  {
+   "slot": 215,
+   "address": "0xfc17fa8",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "getUserId",
+   "evidence": "header order"
+  },
+  {
+   "slot": 216,
+   "address": "0xfc16c64",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "addExperience",
+   "evidence": "header order"
+  },
+  {
+   "slot": 217,
+   "address": "0xfc16fec",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "addLevels",
+   "evidence": "header order"
+  },
+  {
+   "slot": 218,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "setContainerData",
+   "evidence": "header order"
+  },
+  {
+   "slot": 219,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "slotChanged",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 220,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "refreshContainer",
+   "evidence": "header order"
+  },
+  {
+   "slot": 221,
+   "address": "0xfc055c0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "deleteContainerManager",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 222,
+   "address": "0xfbfdc64",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isActorRelevant",
+   "evidence": "header order"
+  },
+  {
+   "slot": 223,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isTeacher",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 224,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "isExternalCommunicationAllowed",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 225,
+   "address": "0xfc18730",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "onSuspension",
+   "evidence": "header order"
+  },
+  {
+   "slot": 226,
+   "address": "0xfc18734",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false,
+   "name": "onLinkedSlotsChanged",
+   "evidence": "header order"
+  },
+  {
+   "slot": 227,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "sendInventoryTransaction",
+   "evidence": "header order"
+  },
+  {
+   "slot": 228,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "sendComplexInventoryTransaction",
+   "evidence": "header order"
+  },
+  {
+   "slot": 229,
+   "address": "0xa4e1ec0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false,
+   "name": "sendNetworkPacket",
+   "evidence": "aligned"
+  },
+  {
+   "slot": 230,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 231,
+   "address": "0xfc1b4e8",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 232,
+   "address": "0xfc1b2e4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 233,
+   "address": "0xfc1b3b4",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 234,
+   "address": "0xfc1b4cc",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 235,
+   "address": "0xfc1b6a0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 236,
+   "address": "0xfc1b6ac",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 237,
+   "address": "0xfc1b6c0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 238,
+   "address": "0xfc1b9c0",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 239,
+   "address": "0xa4e1d88",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 240,
+   "address": "0xfc1b9c4",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 241,
+   "address": "0xa4e1d8c",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 242,
+   "address": "0xfc0fdf0",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 243,
+   "address": "0xfbfe830",
+   "pure": false,
+   "localPlayerOverrides": false,
+   "sameAsMob": false
+  },
+  {
+   "slot": 244,
+   "address": "0xfc0611c",
+   "pure": false,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 245,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  },
+  {
+   "slot": 246,
+   "address": null,
+   "pure": true,
+   "localPlayerOverrides": true,
+   "sameAsMob": false
+  }
+ ]
+}
