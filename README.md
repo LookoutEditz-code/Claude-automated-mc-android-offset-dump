@@ -1,5 +1,8 @@
 # Minecraft Bedrock Android (arm64) offset dump
 
+>[!NOTE]
+>These offset are not varified these may or may not work
+
 Static analysis of a stripped `libminecraftpe.so`, using
 [LeviLamina](https://github.com/LiteLDev/LeviLamina) `header` branch as a reference.
 **Not yet tested on a device.** The game binary is not included.
