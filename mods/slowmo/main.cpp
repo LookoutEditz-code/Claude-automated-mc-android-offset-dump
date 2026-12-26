@@ -21,7 +21,7 @@
 
 namespace {
 
-// From offsets/c49cfa3e/minecraft.h
+// From offsets/26.70/minecraft.h
 constexpr char      BuildId[]       = "c49cfa3e05869104c8915406b8865945b9d9c8a7";
 constexpr uintptr_t Vtable          = 0x13dd85c8;
 constexpr uintptr_t SetSimTimeScale = 0xf3c816c;
