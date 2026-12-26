@@ -24,8 +24,8 @@ From `classes.json`. Android headers (`LL_PLAT_A`), **not yet tested on a device
 | `LocalPlayer` | `0x139f6ea0` | 247 of 247 |
 | `ServerPlayer` | `0x13c7c038` | 247 of 249 |
 | `ClientInstance` | `0x1388fe70` | 420 of 436 |
-| `ClientLevel` | `0x1394f510` | 0 of 413 |
-| `ServerLevel` | `0x13c7b178` | 0 of 413 |
+| `ClientLevel` | `0x1394f510` | 361 of 413 |
+| `ServerLevel` | `0x13c7b178` | 361 of 413 |
 | `Minecraft` | `0x13d07060` | 8 of 8 |
 | `GameMode` | `0x13d22900` | 21 of 21 |
 | `SurvivalMode` | `0x13d227d0` | 21 of 21 |
@@ -35,7 +35,7 @@ From `classes.json`. Android headers (`LL_PLAT_A`), **not yet tested on a device
 | `ServerInstance` | `0x13c7af60` | 16 of 16 |
 
 Also: `registerCommand` `0xf45bf98`, `registerAlias` `0xf45d900`,
-and 239 packet vtables in `mc_offsets.h`. `Level` slot names are still missing.
+and 239 packet vtables in `mc_offsets.h`. `Level` slots 361-412 are still unnamed.
 
 ## 26.70
 Packets (244), the actor class chain, `ClientInstance`, `ServerInstance`, `Minecraft`, `Level`,
