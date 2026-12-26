@@ -6451,7 +6451,7 @@
      "slot": 15,
      "address": "0x9b78bf0",
      "name": "requestLeaveGame",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 16,
@@ -6535,7 +6535,7 @@
      "slot": 29,
      "address": "0x9b7eb28",
      "name": "setupClientGame",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 30,
@@ -7099,7 +7099,7 @@
      "slot": 123,
      "address": "0x9b92810",
      "name": "navigateToPurchaseOfferScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 124,
@@ -7111,13 +7111,13 @@
      "slot": 125,
      "address": "0x9b92fac",
      "name": "navigateToProfileScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 126,
      "address": "0x9b93634",
      "name": "navigateToServersScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 127,
@@ -7141,7 +7141,7 @@
      "slot": 130,
      "address": "0x9b93e48",
      "name": "tryPushLeaveGameScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 131,
@@ -7261,37 +7261,37 @@
      "slot": 150,
      "address": "0x9b8ad98",
      "name": "isShowingPauseScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 151,
      "address": "0x9b8afe8",
      "name": "isShowingProgressScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 152,
      "address": "0x9b8aff8",
      "name": "isShowingWorldProgressScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 153,
      "address": "0x9b8b008",
      "name": "isShowingRealmsProgressScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 154,
      "address": "0x9b8b018",
      "name": "isShowingDeathScreen",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 155,
      "address": "0x9b8b028",
      "name": "isShowingServerForm",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 156,
@@ -7345,7 +7345,7 @@
      "slot": 164,
      "address": "0x9b8ba18",
      "name": "isInControlCustomization",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 165,
@@ -7933,7 +7933,7 @@
      "slot": 262,
      "address": "0x9b871d8",
      "name": "verifySkinApproval",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 263,
@@ -8647,7 +8647,7 @@
      "slot": 381,
      "address": "0x9b97ce4",
      "name": "sendClientEnteredLevel",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 382,
@@ -8857,7 +8857,7 @@
      "slot": 416,
      "address": "0x9b98d5c",
      "name": "openContentLogHistory",
-     "evidence": "header"
+     "evidence": "string anchor"
     },
     {
      "slot": 417,
