@@ -14,7 +14,7 @@ Addresses are virtual: add the library's load base. Always check the build ID be
 | 26.70 | `c49cfa3e…` | `offsets/26.70/` |
 
 ## 26.60.4
-From `classes.json`. Android headers (`LL_PLAT_A`), **not yet tested on a device**.
+From `classes.json`. Android headers (`LL_PLAT_A`). Tested on a device: `Minecraft::setSimTimeScale`; the rest is untested.
 
 | Class | Vtable | Named slots |
 |---|---|---|
@@ -52,9 +52,9 @@ Tested on a device: `Minecraft::setSimTimeScale` works, and over 100 `LocalPlaye
 In a test porting back to 26.70, 107 of 127 `LocalPlayer` names agreed, so check ported names.
 `dump.py` regenerates packet tables: `python3 dump.py libminecraftpe.so outdir`.
 
-## Example mods (26.70 only)
-- `mod/`: counts calls on every `LocalPlayer` slot.
-- `mods/slowmo/`: slow motion toggle.
+## Example mods
+- `mod/` (26.70 only): counts calls on every `LocalPlayer` slot.
+- `mods/slowmo/` (26.60.4 and 26.70): slow motion toggle.
 
 Build them from the Actions tab.
 

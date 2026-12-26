@@ -4,7 +4,7 @@
 - Update to a new build: `python3 port.py old.so offsets/26.60.4/classes.json new.so new_classes.json`
 
 ## To do
-1. Test 26.60.4 on a device (start with `Minecraft::setSimTimeScale`).
+1. `setSimTimeScale` works on 26.60.4; test `LocalPlayer` there next.
 2. `Level` slot names (binary has 2 more slots than the headers).
 3. `Item` family, and the last 16 `ClientInstance` slots.
 4. Member offsets (position, health, inventory).

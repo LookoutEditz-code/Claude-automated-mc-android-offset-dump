@@ -2228,7 +2228,7 @@ constexpr int dtor_Minecraft_deletingSlot = 1; constexpr uintptr_t dtor_Minecraf
 constexpr int getEntityRegistrySlot = 2; constexpr uintptr_t getEntityRegistry = 0xfef8a6c; // header
 constexpr int getEntityRegistryConstSlot = 3; constexpr uintptr_t getEntityRegistryConst = 0xfef8a94; // header
 constexpr int setSimTimePauseSlot = 4; constexpr uintptr_t setSimTimePause = 0xfef7874; // header
-constexpr int setSimTimeScaleSlot = 5; constexpr uintptr_t setSimTimeScale = 0xfef7ba8; // header
+constexpr int setSimTimeScaleSlot = 5; constexpr uintptr_t setSimTimeScale = 0xfef7ba8; // tested on a device
 constexpr int getSimPausedSlot = 6; constexpr uintptr_t getSimPaused = 0xfef7bf4; // header
 constexpr int isOnlineClientSlot = 7; constexpr uintptr_t isOnlineClient = 0xfef7c04; // header
 }
