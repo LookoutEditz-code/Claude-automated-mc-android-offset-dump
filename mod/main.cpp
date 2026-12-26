@@ -2,6 +2,7 @@
 #include <android/log.h>
 #include <link.h>
 #include <atomic>
+#include <chrono>
 #include <cstdarg>
 #include <cstdint>
 #include <cstdio>
@@ -16,8 +17,8 @@
 #include "pl/memory/Signature.hpp"
 
 namespace {
-constexpr char     BuildId[] = "c49cfa3e05869104c8915406b8865945b9d9c8a7";
-constexpr uintptr_t Vtable   = 0x13ba10b8;
+constexpr char     BuildId[] = "eb291b883dfdfaff70c4999c2eabd61885ae3e15";
+constexpr uintptr_t Vtable = 0x139f6ea0;
 
 struct Slot { uintptr_t addr; const char* name; };
 const Slot slots[] = {
@@ -95,28 +96,45 @@ void report(const char* fmt, ...) {
 
 std::string label(int i) { return slots[i].name[0] ? slots[i].name : "slot " + std::to_string(i); }
 
+// The functions shown on screen; all 247 are still counted and saved to the results file.
+const char* const Watched[] = {"setSprinting", "jumpFromGround", "swing", "attack", "openInventory", "drop",
+    "die", "respawn", "startSleepInBed", "changeDimension", "startRiding", "addExperience", "addLevels", "teleportTo"};
+
+int slotOf(const char* name) {
+    for (int i = 0; i < Count; ++i)
+        if (strcmp(slots[i].name, name) == 0) return i;
+    return -1;
+}
+
 void draw() {
     std::vector<pl::modmenu::DrawCommand> out;
-    auto add = [&](float x, float y, const std::string& text) {
+    auto add = [&](const std::string& text) {
         pl::modmenu::DrawCommand cmd;
         cmd.type = pl::modmenu::DrawCommandType::Text;
-        cmd.x = x; cmd.y = y; cmd.size = 22; cmd.color = 0xFFFFFF00; cmd.text = text;
+        cmd.x = 40; cmd.y = 130 + 26.0f * out.size(); cmd.size = 22; cmd.color = 0xFFFFFF00; cmd.text = text;
         out.push_back(std::move(cmd));
     };
-    int all = 0, named = 0, namedTotal = 0, row = 0;
-    for (int i = 0; i < Count; ++i) {
-        bool isNamed = slots[i].name[0];
-        namedTotal += isNamed;
-        if (!hits[i]) continue;
-        ++all;
-        if (!isNamed) continue;
-        ++named;
-        add(40 + 380.0f * (row / 20), 220 + 26.0f * (row % 20), label(i) + ": " + std::to_string(hits[i].load()));
-        ++row;
+    // Calls per second of the tick and frame functions, refreshed about once a second.
+    static auto     last = std::chrono::steady_clock::now();
+    static unsigned lastTick = 0, lastFrame = 0;
+    static float    tps = 0, fps = 0;
+    int tickSlot = slotOf("normalTick"), frameSlot = slotOf("frameUpdate");
+    auto  now = std::chrono::steady_clock::now();
+    float dt  = std::chrono::duration<float>(now - last).count();
+    if (dt >= 1.0f && tickSlot >= 0 && frameSlot >= 0) {
+        unsigned t = hits[tickSlot], f = hits[frameSlot];
+        tps = (t - lastTick) / dt; fps = (f - lastFrame) / dt;
+        last = now; lastTick = t; lastFrame = f;
     }
-    add(40, 130, "LocalPlayer test: " + status);
-    add(40, 160, "slots called " + std::to_string(all) + "/247, named " + std::to_string(named) + "/" + std::to_string(namedTotal));
-    add(40, 190, "newest: " + lastNew);
+    char rate[64];
+    snprintf(rate, sizeof rate, "TPS %.1f   FPS %.0f", tps, fps);
+    add(rate);
+    add("Utility HUD: " + status);
+    for (const char* name : Watched) {
+        int i = slotOf(name);
+        if (i >= 0) add(std::string(name) + ": " + std::to_string(hits[i].load()));
+    }
+    add("newest: " + lastNew);
     pl::modmenu::submitDrawCommands(ModuleId, out);
 }
 
@@ -211,7 +229,7 @@ private:
 
 void lpHit(int slot, void*) {
     unsigned n = ++hits[slot];
-    if (slot == 25 && (n == 1 || n % 20 == 0)) tick(n);
+    if (slot == 25 && (n == 1 || n % 10 == 0)) tick(n);
 }
 
 PL_REGISTER_MOD(LocalPlayerTest, LocalPlayerTest::instance())

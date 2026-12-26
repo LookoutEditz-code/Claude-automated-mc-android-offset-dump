@@ -53,7 +53,7 @@ In a test porting back to 26.70, 107 of 127 `LocalPlayer` names agreed, so check
 `dump.py` regenerates packet tables: `python3 dump.py libminecraftpe.so outdir`.
 
 ## Example mods
-- `mod/` (26.70 only): counts calls on every `LocalPlayer` slot.
+- `mod/` (26.60.4): HUD with TPS, FPS and action counters; counts every `LocalPlayer` slot.
 - `mods/slowmo/` (26.60.4 and 26.70): slow motion toggle.
 
 Build them from the Actions tab.
