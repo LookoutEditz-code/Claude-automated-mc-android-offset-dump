@@ -1,68 +1,62 @@
-# Minecraft Bedrock Android (arm64) offset dump
+# Minecraft Bedrock Android (arm64) offsets
 
 > [!NOTE]
 > Most of these offsets are not verified and may not work.
 
-Static analysis of a stripped `libminecraftpe.so`, using
-[LeviLamina](https://github.com/LiteLDev/LeviLamina) `header` branch as a reference.
-The game binary is not included.
+Open, community-checked maps made by static analysis of a stripped `libminecraftpe.so`, with
+[LeviLamina](https://github.com/LiteLDev/LeviLamina) headers as a reference. No game files are included.
+Addresses are virtual: add the library's load base. Always check the build ID before hooking.
 
-Everything is for BuildID `c49cfa3e…` (1.26.70), in `offsets/26.70/`.
-Addresses are virtual: add the module load base. Other builds need remapping.
+## Builds
+| Version | BuildID | Folder |
+|---|---|---|
+| 26.60.4 (main map) | `eb291b88…` | `offsets/26.60.4/` |
+| 26.70 | `c49cfa3e…` | `offsets/26.70/` |
 
-## Actor hierarchy
-Traced through destructors (`actor_hierarchy.json`).
-`Actor` → `Mob` → `Player` → `LocalPlayer` / `ServerPlayer`
+## 26.60.4
+From `classes.json`. Android headers (`LL_PLAT_A`), **not yet tested on a device**.
 
-| Class | Vtable | Slots | Destructor |
-|---|---|---|---|
-| `Actor` | `0x13deb2a8` | 142 | `0xf55e46c` |
-| `Mob` | `0x13dd0878` | 175 | `0xf2cd5f4` |
-| `Player` | `0x13e54518` | 247 | `0xfbfd4dc` |
-| `LocalPlayer` | `0x13ba10b8` | 247 | `0xa4d1b6c` |
-| `ServerPlayer` | `0x13d93820` | 250 | `0xecda834` |
+| Class | Vtable | Named slots |
+|---|---|---|
+| `Actor` | `0x13cf56e8` | 137 of 137 |
+| `Mob` | `0x13cb7e00` | 175 of 175 |
+| `Player` | `0x13d42cd8` | 247 of 247 |
+| `LocalPlayer` | `0x139f6ea0` | 247 of 247 |
+| `ServerPlayer` | `0x13c7c038` | 247 of 249 |
+| `ClientInstance` | `0x1388fe70` | 420 of 436 |
+| `ClientLevel` | `0x1394f510` | 0 of 413 |
+| `ServerLevel` | `0x13c7b178` | 0 of 413 |
+| `Minecraft` | `0x13d07060` | 8 of 8 |
+| `GameMode` | `0x13d22900` | 21 of 21 |
+| `SurvivalMode` | `0x13d227d0` | 21 of 21 |
+| `OverworldDimension` | `0x137e2ba8` | 25 of 51 |
+| `NetherDimension` | `0x137e28a0` | 30 of 51 |
+| `TheEndDimension` | `0x137e2eb0` | 29 of 51 |
+| `ServerInstance` | `0x13c7af60` | 16 of 16 |
 
-## What is mapped
-| What | Count | File | How far to trust it |
-|---|---|---|---|
-| Packet vtables | 244 | `mc_offsets.h` / `.json` | Names and IDs are read from the binary |
-| `LocalPlayer` | 59 of 247 slots named | `localplayer_vtable.json` | Mostly inferred from header order |
-| `LocalPlayer` candidates | all 247 listed | `localplayer_all_slots.txt` | `?` entries are guesses, do not hook them |
-| `Player` | vtable and 247 slots | `player_vtable.json` | Names carried over from `LocalPlayer` |
-| `Actor` | 6 functions named | `mc_offsets.h` / `.json` | 4 string-backed, 2 only likely |
-| `ClientInstance` | 2 functions | `clientinstance.h` | Good evidence, untested |
-| `ServerInstance` | 14 functions | `serverinstance.h` | Count and strings match, mostly header order |
-| `Minecraft` | 6 functions | `minecraft.h` | `setSimTimeScale` tested on a device, rest untested |
-| `Level` (client and server) | 2 functions each | `level.h` | Inferred; client/server labels too |
-| `Item` family | 207 vtables | `item_vtables.json` | Slot names unverified |
+Also: `registerCommand` `0xf45bf98`, `registerAlias` `0xf45d900`,
+and 239 packet vtables in `mc_offsets.h`. `Level` slot names are still missing.
 
-`player_common.json` is an older comparison; use `player_vtable.json` instead.
+## 26.70
+Packets (244), the actor class chain, `ClientInstance`, `ServerInstance`, `Minecraft`, `Level`,
+`GameMode`, `Dimension`, `Item` and command functions. Use `player_android_names.json` for player names;
+it corrects slots 139 and 140 (`setSprinting`, `getSpeed`), which some older files mislabel.
 
-## Testing on a device
-The test mod counts calls to all 247 `LocalPlayer` vtable slots. Build it from the Actions tab,
-import it, join a test world, then move, jump, hit, open the inventory, sleep and change dimension.
-The screen lists the named functions that have been called; `data/localplayer_results.txt` has
-every slot's count.
+Tested on a device: `Minecraft::setSimTimeScale` works, and over 100 `LocalPlayer` slots are called
+(which does not confirm their names).
 
-On a device, over 100 slots were called. This shows the slots are used, **not that their names are right**.
-A name is only supported if its count rises with the matching action. Direct (non-virtual) calls are
-not counted. Classes other than `LocalPlayer` have not been tested.
-
-## Regenerating
+## Update to a new build
     pip install numpy
-    python3 dump.py path/to/libminecraftpe.so offsets/<build>
+    python3 port.py old.so offsets/26.60.4/classes.json new.so new_classes.json
 
-`dump.py` covers packets and the original `Actor` and `LocalPlayer` sets only. The other files
-were produced by hand analysis.
+In a test porting back to 26.70, 107 of 127 `LocalPlayer` names agreed, so check ported names.
+`dump.py` regenerates packet tables: `python3 dump.py libminecraftpe.so outdir`.
 
-## Not mapped
-Member fields and most non-virtual functions.
+## Example mods (26.70 only)
+- `mod/`: counts calls on every `LocalPlayer` slot.
+- `mods/slowmo/`: slow motion toggle.
 
-## Contributing names
-Say which slot, what you did and what you saw. Do not upload the game binary or other Mojang files.
+Build them from the Actions tab.
 
-## Android header names (newest)
-`player_android_names.json` names all 247 player vtable slots using LeviLamina's Android headers.
-It replaces the older `LocalPlayer` guesses. Slots 139 and 140 were previously mislabelled as the
-save-data functions; they are `setSprinting` and `getSpeed`. Older `Player` and `mc_offsets` files may
-still carry the old labels.
+## Help out
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [NEXT.md](NEXT.md).
