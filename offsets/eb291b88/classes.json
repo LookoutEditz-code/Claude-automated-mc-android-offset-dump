@@ -4864,1239 +4864,1485 @@
    "slots": [
     {
      "slot": 0,
-     "address": "0xfa86d38"
+     "address": "0xfa86d38",
+     "name": "outOfWorld",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 1,
      "address": "0x101ed1e4",
      "name": "reloadHardcoded",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 2,
-     "address": "0xfa803b8"
+     "address": "0xfa803b8",
+     "name": "reloadHardcodedClient",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 3,
      "address": "0xf4a1044",
      "name": "initializeComponents",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 4,
-     "address": "0xfd874b4"
+     "address": "0xfd874b4",
+     "name": "reloadComponents",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 5,
-     "address": "0xf4a8dd8"
+     "address": "0xf4a8dd8",
+     "name": "_serverInitItemStackIds",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 6,
      "address": "0xfa8e348",
      "name": "_doInitialMove",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 7,
      "address": "0xfa81fd0",
      "name": "hasComponent",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 8,
-     "address": "0xf4a0a2c"
+     "address": "0xf4a0a2c",
+     "name": "~Actor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 9,
      "address": "0xf4a0d40",
      "name": "~Actor_deleting",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 10,
-     "address": "0x101f5c34"
+     "address": "0x101f5c34",
+     "name": "resetUserPos",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 11,
      "address": "0xfda53c0",
      "name": "getOwnerEntityType",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 12,
      "address": "0x102025e8",
      "name": "remove",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 13,
      "address": "0xfd8e62c",
      "name": "getFiringPos",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 14,
      "address": "0xfa8dfb4",
      "name": "getInterpolatedBodyRot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 15,
      "address": "0xfa8e088",
      "name": "getInterpolatedHeadRot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 16,
-     "address": "0xfa8e0b8"
+     "address": "0xfa8e0b8",
+     "name": "getInterpolatedBodyYaw",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 17,
      "address": "0xfa87dcc",
      "name": "getYawSpeedInDegreesPerSecond",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 18,
      "address": "0x10205d54",
      "name": "getInterpolatedRidingOffset",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 19,
      "address": "0x101f5718",
      "name": "isFireImmune",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 20,
-     "address": "0xfa8c920"
+     "address": "0xfa8c920",
+     "name": "blockedByShield",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 21,
      "address": "0xfdb21f0",
      "name": "canDisableShield",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 22,
      "address": "0x101ed9dc",
      "name": "teleportTo",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 23,
-     "address": "0xfd9b858"
+     "address": "0xfd9b858",
+     "name": "lerpMotion",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 24,
-     "address": "0x10207b68"
+     "address": "0x10207b68",
+     "name": "tryCreateAddActorPacket",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 25,
-     "address": "0xf4a1e68"
+     "address": "0xf4a1e68",
+     "name": "normalTick",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 26,
-     "address": "0xfa82fd8"
+     "address": "0xfa82fd8",
+     "name": "baseTick",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 27,
      "address": "0x10205d84",
      "name": "passengerTick",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 28,
-     "address": "0x10208790"
+     "address": "0x10208790",
+     "name": "startRiding",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 29,
      "address": "0xfa86514",
      "name": "addPassenger",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 30,
      "address": "0xfd937cc",
      "name": "getExitTip",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 31,
      "address": "0xfd93db4",
      "name": "getEntityLocNameString",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 32,
      "address": "0xfda4e00",
      "name": "isInvisible",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 33,
      "address": "0xfda4f6c",
      "name": "canShowNameTag",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 34,
-     "address": "0x10209f40"
+     "address": "0x10209f40",
+     "name": "getNameTagTextColor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 35,
      "address": "0x101fbcdc",
      "name": "getShadowRadius",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 36,
      "address": "0xaf6ac94",
      "name": "getHeadLookVector",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 37,
      "address": "0x1020b7d8",
      "name": "canInteractWithOtherEntitiesInGame",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 38,
-     "address": "0xfd8e7a8"
+     "address": "0xfd8e7a8",
+     "name": "getBrightness",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 39,
      "address": "0xfd97cf4",
      "name": "playerTouch",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 40,
      "address": "0x101f5a08",
      "name": "isImmobile",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 41,
      "address": "0x102032e0",
      "name": "isSilentObserver",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 42,
      "address": "0x101ee880",
      "name": "isSleeping",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 43,
      "address": "0x101ee924",
      "name": "setSleeping",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 44,
-     "address": "0xfd9ca28"
+     "address": "0xfd9ca28",
+     "name": "setSneaking",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 45,
-     "address": "0x101f533c"
+     "address": "0x101f533c",
+     "name": "isBlocking",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 46,
      "address": "0x101f54a8",
      "name": "isDamageBlocked",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 47,
      "address": "0xfa85cd0",
      "name": "isAlive",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 48,
      "address": "0xfda4d5c",
      "name": "isOnFire",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 49,
-     "address": "0xfa8dc8c"
+     "address": "0xfa8dc8c",
+     "name": "isSurfaceMob",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 50,
      "address": "0xfd9b0a0",
      "name": "isTargetable",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 51,
-     "address": "0xfa8ca04"
+     "address": "0xfa8ca04",
+     "name": "setTarget",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 52,
-     "address": "0xf4a23e8"
+     "address": "0xf4a23e8",
+     "name": "isValidTarget",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 53,
      "address": "0x101fcfd4",
      "name": "attack",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 54,
-     "address": "0xfd8c794"
+     "address": "0xfd8c794",
+     "name": "performRangedAttack",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 55,
-     "address": "0xfd8cd2c"
+     "address": "0xfd8cd2c",
+     "name": "setOwner",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 56,
      "address": "0xfd8cde4",
      "name": "setSitting",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 57,
      "address": "0xfd988b0",
      "name": "onTame",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 58,
      "address": "0xfd988b4",
      "name": "onFailedTame",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 59,
      "address": "0xfd98dc4",
      "name": "setStanding",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 60,
      "address": "0xfa8e2d8",
      "name": "canPowerJump",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 61,
      "address": "0xfd98f14",
      "name": "isEnchanted",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 62,
      "address": "0xfd9ae30",
      "name": "playAmbientSound",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 63,
-     "address": "0xfd9af0c"
+     "address": "0xfd9af0c",
+     "name": "getAmbientSound",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 64,
-     "address": "0x1020713c"
+     "address": "0x1020713c",
+     "name": "isInvulnerableTo",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 65,
-     "address": "0xfa8cdd8"
+     "address": "0xfa8cdd8",
+     "name": "getBlockDamageCause",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 66,
      "address": "0xfa83724",
      "name": "doFireHurt",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 67,
-     "address": "0xfd9875c"
+     "address": "0xfd9875c",
+     "name": "onLightningHit",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 68,
      "address": "0x101f44d4",
      "name": "feed",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 69,
      "address": "0xf4a68fc",
      "name": "handleEntityEvent",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 70,
-     "address": "0x1020b574"
+     "address": "0x1020b574",
+     "name": "getActorRendererId",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 71,
      "address": "0xfda46c8",
      "name": "despawn",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 72,
-     "address": "0xf4a7b98"
+     "address": "0xf4a7b98",
+     "name": "setArmor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 73,
-     "address": "0xfa8a1b8"
+     "address": "0xfa8a1b8",
+     "name": "getArmorMaterialTypeInSlot",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 74,
-     "address": "0xfa8a278"
+     "address": "0xfa8a278",
+     "name": "getArmorTextureIndexInSlot",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 75,
      "address": "0xfa8a35c",
      "name": "getArmorColorInSlot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 76,
      "address": "0xfa8969c",
      "name": "setEquippedSlot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 77,
-     "address": "0x102021e8"
+     "address": "0x102021e8",
+     "name": "setCarriedItem",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 78,
-     "address": "0x10202190"
+     "address": "0x10202190",
+     "name": "getCarriedItem",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 79,
      "address": "0xf4a7f24",
      "name": "setOffhandSlot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 80,
      "address": "0x102084f4",
      "name": "getEquippedTotem",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 81,
-     "address": "0x102085a8"
+     "address": "0x102085a8",
+     "name": "consumeTotem",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 82,
-     "address": "0xf4a8d18"
+     "address": "0xf4a8d18",
+     "name": "load",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 83,
      "address": "0xfda45ac",
      "name": "queryEntityRenderer",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 84,
      "address": "0xfda53b8",
      "name": "getSourceUniqueID",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 85,
-     "address": "0xfda7368"
+     "address": "0xfda7368",
+     "name": "getLiquidAABB",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 86,
-     "address": "0xfdaaea0"
+     "address": "0xfdaaea0",
+     "name": "handleInsidePortal",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 87,
      "address": "0xf4a8160",
      "name": "canChangeDimensionsUsingPortal",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 88,
-     "address": "0xf4a81a0"
+     "address": "0xf4a81a0",
+     "name": "changeDimension",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 89,
      "address": "0xfdaba44",
      "name": "changeDimension",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 90,
      "address": "0xf4a8910",
      "name": "getControllingPlayer",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 91,
-     "address": "0x1020bda8"
+     "address": "0x1020bda8",
+     "name": "causeFallDamageToActor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 92,
-     "address": "0x101f0868"
+     "address": "0x101f0868",
+     "name": "onSynchedDataUpdate",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 93,
      "address": "0x1020a2b4",
      "name": "canAddPassenger",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 94,
      "address": "0xfda68ac",
      "name": "canPickupItem",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 95,
      "address": "0x1020905c",
      "name": "canBePulledIntoVehicle",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 96,
-     "address": "0xfa8c8dc"
+     "address": "0xfa8c8dc",
+     "name": "inCaravan",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 97,
      "address": "0xaf6ac98",
      "name": "sendMotionPacketIfNeeded",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 98,
      "address": "0xfda6bfc",
      "name": "canSynchronizeNewEntity",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 99,
      "address": "0x10208a5c",
      "name": "startSwimming",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 100,
      "address": "0x10208a88",
      "name": "stopSwimming",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 101,
      "address": "0xfa8d938",
      "name": "buildDebugInfo",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 102,
-     "address": "0x101f77ec"
+     "address": "0x101f77ec",
+     "name": "getCommandPermissionLevel",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 103,
-     "address": "0xfa8a42c"
+     "address": "0xfa8a42c",
+     "name": "getDeathTime",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 104,
-     "address": "0xfdad3c0"
+     "address": "0xfdad3c0",
+     "name": "canBeAffected",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 105,
      "address": "0xfdad664",
      "name": "canBeAffectedByArrow",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 106,
-     "address": "0xfdadb1c"
+     "address": "0xfdadb1c",
+     "name": "onEffectRemoved",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 107,
      "address": "0x1020b7f4",
      "name": "canObstructSpawningAndBlockPlacement",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 108,
-     "address": "0x1020b4a4"
+     "address": "0x1020b4a4",
+     "name": "getAnimationComponent",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 109,
      "address": "0xfdae8f4",
      "name": "openContainerComponent",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 110,
-     "address": "0xf4a241c"
+     "address": "0xf4a241c",
+     "name": "swing",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 111,
-     "address": "0x101f4b6c"
+     "address": "0x101f4b6c",
+     "name": "useItem",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 112,
-     "address": "0xfdaeaec"
+     "address": "0xfdaeaec",
+     "name": "getDebugText",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 113,
      "address": "0x101ed9d8",
      "name": "getMapDecorationRotation",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 114,
-     "address": "0xfdaf96c"
+     "address": "0xfdaf96c",
+     "name": "getPassengerYRotation",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 115,
-     "address": "0x101f76ec"
+     "address": "0x101f76ec",
+     "name": "add",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 116,
-     "address": "0x10201bec"
+     "address": "0x10201bec",
+     "name": "drop",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 117,
-     "address": "0xfdb0994"
+     "address": "0xfdb0994",
+     "name": "getInteraction",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 118,
      "address": "0xfd8d5fc",
      "name": "canDestroyBlock",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 119,
      "address": "0xaf6ac9c",
      "name": "setAuxValue",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 120,
      "address": "0xfa8e33c",
      "name": "renderDebugServerState",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 121,
-     "address": "0xfa84e24"
+     "address": "0xfa84e24",
+     "name": "kill",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 122,
-     "address": "0xf4a169c"
+     "address": "0xf4a169c",
+     "name": "die",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 123,
      "address": "0x102020e4",
      "name": "shouldDropDeathLoot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 124,
-     "address": "0xfda7e98"
+     "address": "0xfda7e98",
+     "name": "applySnapshot",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 125,
      "address": "0xfda7b74",
      "name": "onPush",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 126,
      "address": "0x1020bbd0",
      "name": "getLastDeathPos",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 127,
      "address": "0x1020bc28",
      "name": "getLastDeathDimension",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 128,
      "address": "0x1020bc78",
      "name": "hasDiedBefore",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 129,
      "address": "0x1020bca0",
      "name": "doEnterWaterSplashEffect",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 130,
      "address": "0x1020bd10",
      "name": "doExitWaterSplashEffect",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 131,
-     "address": "0xfda74e8"
+     "address": "0xfda74e8",
+     "name": "doWaterSplashEffect",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 132,
-     "address": "0x10208768"
+     "address": "0x10208768",
+     "name": "_shouldProvideFeedbackOnHandContainerItemSet",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 133,
-     "address": "0x1020877c"
+     "address": "0x1020877c",
+     "name": "_shouldProvideFeedbackOnArmorSet",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 134,
-     "address": "0x101fbdb0"
+     "address": "0x101fbdb0",
+     "name": "_hurt",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 135,
-     "address": "0x101f7da8"
+     "address": "0x101f7da8",
+     "name": "readAdditionalSaveData",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 136,
-     "address": "0x101f9af0"
+     "address": "0x101f9af0",
+     "name": "addAdditionalSaveData",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 137,
-     "address": "0xf4a1678"
+     "address": "0xf4a1678",
+     "name": "knockback",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 138,
      "address": "0xfa83720",
-     "name": "readAdditionalSaveData",
-     "evidence": "carried"
+     "name": "spawnAnim",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 139,
-     "address": "0xfa8814c"
+     "address": "0xfa8814c",
+     "name": "setSprinting",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 140,
      "address": "0x101eddbc",
-     "name": "aiStep",
-     "evidence": "carried"
+     "name": "getSpeed",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 141,
      "address": "0x10202620",
-     "name": "pushActors",
-     "evidence": "carried"
+     "name": "setSpeed",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 142,
-     "address": "0xfa84368"
+     "address": "0xfa84368",
+     "name": "hurtEffects",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 143,
-     "address": "0x102023f4"
+     "address": "0x102023f4",
+     "name": "damageCarriedItemOnAttack",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 144,
      "address": "0xf4a1704",
-     "name": "getItemUseDuration",
-     "evidence": "carried"
+     "name": "aiStep",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 145,
-     "address": "0xfa8cefc"
+     "address": "0xfa8cefc",
+     "name": "pushActors",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 146,
-     "address": "0xfa86a28"
+     "address": "0xfa86a28",
+     "name": "checkSpawnRules",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 147,
-     "address": "0xfa86c34"
+     "address": "0xfa86c34",
+     "name": "checkSpawnObstruction",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 148,
-     "address": "0x101f4ef4"
+     "address": "0x101f4ef4",
+     "name": "getItemUseDuration",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 149,
-     "address": "0x101f4fc0"
+     "address": "0x101f4fc0",
+     "name": "getItemUseStartupProgress",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 150,
-     "address": "0x101f5104"
+     "address": "0x101f5104",
+     "name": "getItemUseIntervalProgress",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 151,
      "address": "0xfa868a0",
-     "name": "doHurtTarget",
-     "evidence": "carried"
+     "name": "getMaxHeadXRot",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 152,
      "address": "0xfa8cbc8",
-     "name": "getArmorValue",
-     "evidence": "carried"
+     "name": "isAlliedTo",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 153,
-     "address": "0xfa8cbd0"
+     "address": "0xfa8cbd0",
+     "name": "doHurtTarget",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 154,
-     "address": "0xfa88dd8"
+     "address": "0xfa88dd8",
+     "name": "getArmorValue",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 155,
-     "address": "0xf4a2d58"
+     "address": "0xf4a2d58",
+     "name": "hurtArmorSlots",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 156,
-     "address": "0xf4a34e0"
+     "address": "0xf4a34e0",
+     "name": "setDamagedArmor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 157,
-     "address": "0xf4a2ea8"
+     "address": "0xf4a2ea8",
+     "name": "sendArmorDamage",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 158,
      "address": "0xf4a3154",
-     "name": "getAllEquipment",
-     "evidence": "carried"
+     "name": "sendArmor",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 159,
      "address": "0x101f70c8",
-     "name": "dropEquipmentOnDeath",
-     "evidence": "carried"
+     "name": "getAllHandEquipment",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 160,
      "address": "0x101f72dc",
-     "name": "dropEquipmentOnDeath",
-     "evidence": "carried"
+     "name": "getAllEquipment",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 161,
-     "address": "0x10202140"
+     "address": "0x10202140",
+     "name": "dropEquipmentOnDeath",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 162,
-     "address": "0x10202098"
+     "address": "0x10202098",
+     "name": "dropEquipmentOnDeath",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 163,
-     "address": "0xf4a7e84"
+     "address": "0xf4a7e84",
+     "name": "clearVanishEnchantedItemsOnDeath",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 164,
      "address": "0xf4a5354",
-     "name": "createAIGoals",
-     "evidence": "carried"
+     "name": "sendInventory",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 165,
      "address": "0xfa8887c",
-     "name": "onBorn",
-     "evidence": "carried"
+     "name": "getDamageAfterEnchantReduction",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 166,
-     "address": "0xfa820d4"
+     "address": "0xfa820d4",
+     "name": "createAIGoals",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 167,
      "address": "0xfa85afc",
-     "name": "setTransitioningSitting",
-     "evidence": "carried"
+     "name": "onBorn",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 168,
      "address": "0xfa88cb0",
-     "name": "_getWalkTargetValue",
-     "evidence": "carried"
+     "name": "setItemSlot",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 169,
      "address": "0xfa87c90",
-     "name": "canExistWhenDisallowMob",
-     "evidence": "carried"
+     "name": "setTransitioningSitting",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 170,
-     "address": "0xfa8d864"
+     "address": "0xfa8d864",
+     "name": "_getWalkTargetValue",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 171,
      "address": "0x10209f28",
-     "name": "initBodyControl",
-     "evidence": "carried"
+     "name": "canExistWhenDisallowMob",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 172,
      "address": "0x101ecc90",
-     "name": "newServerAiStep",
-     "evidence": "carried"
+     "name": "initBodyControl",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 173,
      "address": "0xfa85fbc",
-     "name": "_getAdjustedAABBForSpawnCheck",
-     "evidence": "carried"
+     "name": "newServerAiStep",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 174,
-     "address": "0xfa887dc"
+     "address": "0xfa887dc",
+     "name": "_getAdjustedAABBForSpawnCheck",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 175,
-     "address": "0xf4a69a8"
+     "address": "0xf4a69a8",
+     "name": "prepareRegion",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 176,
-     "address": "0xf4a8928"
+     "address": "0xf4a8928",
+     "name": "destroyRegion",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 177,
-     "address": "0x101ee6ec"
+     "address": "0x101ee6ec",
+     "name": "suspendRegion",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 178,
-     "address": "0x101ee7c0"
+     "address": "0x101ee7c0",
+     "name": "_fireDimensionChanged",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 179,
-     "address": "0xf4a828c"
+     "address": "0xf4a828c",
+     "name": "changeDimensionWithCredits",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 180,
-     "address": "0x102032f0"
+     "address": "0x102032f0",
+     "name": "tickWorld",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 181,
      "address": "0xf4a1e64",
      "name": "frameUpdate",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 182,
-     "address": "0x10205d38"
+     "address": "0x10205d38",
+     "name": "getTickingOffsets",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 183,
-     "address": "0xf4a19ec"
+     "address": "0xf4a19ec",
+     "name": "moveView",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 184,
-     "address": "0xf4a1e48"
+     "address": "0xf4a1e48",
+     "name": "moveSpawnView",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 185,
-     "address": "0xf4a6894"
+     "address": "0xf4a6894",
+     "name": "checkMovementStats",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 186,
-     "address": "0xf4a68f0"
+     "address": "0xf4a68f0",
+     "name": "getCurrentStructureFeature",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 187,
      "address": "0xaf6adc8",
      "name": "isAutoJumpEnabled",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 188,
-     "address": "0xf4a8b5c"
+     "address": "0xf4a8b5c",
+     "name": "respawn",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 189,
      "address": "0x101f5c30",
      "name": "resetRot",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 190,
      "address": "0x101f70c0",
      "name": "isInTrialMode",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 191,
      "address": "0xf4a6070",
      "name": "openPortfolio",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 192,
-     "address": "0xf4a6174"
+     "address": "0xf4a6174",
+     "name": "openBook",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 193,
-     "address": "0xf4a5c3c"
+     "address": "0xf4a5c3c",
+     "name": "openTrading",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 194,
      "address": "0x101fae7c",
      "name": "openChalkboard",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 195,
      "address": "0xf4a6074",
      "name": "openNpcInteractScreen",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 196,
-     "address": "0xf4a6078"
+     "address": "0xf4a6078",
+     "name": "openInventory",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 197,
      "address": "0xaf6aca0",
      "name": "displayChatMessage",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 198,
      "address": "0xaf6add0",
      "name": "displayClientMessage",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 199,
-     "address": "0xf4a72c0"
+     "address": "0xf4a72c0",
+     "name": "displayTextObjectMessage",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 200,
-     "address": "0xf4a753c"
+     "address": "0xf4a753c",
+     "name": "displayTextObjectWhisperMessage",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 201,
-     "address": "0xf4a7664"
+     "address": "0xf4a7664",
+     "name": "displayTextObjectWhisperMessage",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 202,
-     "address": "0xf4a778c"
+     "address": "0xf4a778c",
+     "name": "displayWhisperMessage",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 203,
      "address": "0x101eeac0",
      "name": "startSleepInBed",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 204,
      "address": "0xf4a15d8",
      "name": "stopSleepInBed",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 205,
      "address": "0x101efe60",
      "name": "canStartSleepInBed",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 206,
      "address": "0xf4a6268",
      "name": "openSign",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 207,
      "address": "0x10203054",
      "name": "playEmote",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 208,
-     "address": "0xf4a8afc"
+     "address": "0xf4a8afc",
+     "name": "isLoading",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 209,
-     "address": "0xf4a8b04"
+     "address": "0xf4a8b04",
+     "name": "isPlayerInitialized",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 210,
      "address": "0xaf6addc",
      "name": "stopLoading",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 211,
-     "address": "0xf4a8570"
+     "address": "0xf4a8570",
+     "name": "setPlayerGameType",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 212,
-     "address": "0x10206a38"
+     "address": "0x10206a38",
+     "name": "initHUDContainerManager",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 213,
-     "address": "0x10206d6c"
+     "address": "0x10206d6c",
+     "name": "emitCriticalHitParticles",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 214,
-     "address": "0x10208738"
+     "address": "0x10208738",
+     "name": "getEventing",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 215,
      "address": "0x10208748",
      "name": "getUserId",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 216,
-     "address": "0x10207514"
+     "address": "0x10207514",
+     "name": "addExperience",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 217,
-     "address": "0x10207804"
+     "address": "0x10207804",
+     "name": "addLevels",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 218,
      "address": "0xf4a6b58",
      "name": "setContainerData",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 219,
-     "address": "0xf4a6be4"
+     "address": "0xf4a6be4",
+     "name": "slotChanged",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 220,
      "address": "0xf4a6e00",
      "name": "refreshContainer",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 221,
-     "address": "0x101f5a48"
+     "address": "0x101f5a48",
+     "name": "deleteContainerManager",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 222,
-     "address": "0xf4a87a4"
+     "address": "0xf4a87a4",
+     "name": "isActorRelevant",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 223,
-     "address": "0xf4a8aec"
+     "address": "0xf4a8aec",
+     "name": "isTeacher",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 224,
-     "address": "0xf4a8af4"
+     "address": "0xf4a8af4",
+     "name": "isExternalCommunicationAllowed",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 225,
-     "address": "0xf4a8a28"
+     "address": "0xf4a8a28",
+     "name": "onSuspension",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 226,
      "address": "0xf4a8d40",
      "name": "onLinkedSlotsChanged",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 227,
      "address": "0xf4a5944",
      "name": "sendInventoryTransaction",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 228,
      "address": "0xf4a5a00",
      "name": "sendComplexInventoryTransaction",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 229,
-     "address": "0xf4a5b58"
+     "address": "0xf4a5b58",
+     "name": "sendNetworkPacket",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 230,
-     "address": "0xf4a8d24"
+     "address": "0xf4a8d24",
+     "name": "getPlayerEventCoordinator",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 231,
      "address": "0x1020bbc8",
      "name": "isSimulated",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 232,
      "address": "0x1020b9c4",
      "name": "getXuid",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 233,
      "address": "0x1020ba94",
      "name": "getPlayFabId",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 234,
      "address": "0x1020bbac",
      "name": "getMovementSettings",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 235,
-     "address": "0xf4a0d64"
+     "address": "0xf4a0d64",
+     "name": "getPartyInfo_UNTRUSTED",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 236,
      "address": "0x1020bd8c",
      "name": "requestMissingSubChunk",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 237,
-     "address": "0xf4aa3d8"
+     "address": "0xf4aa3d8",
+     "name": "getMaxChunkBuildRadius",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 238,
      "address": "0x1020c09c",
      "name": "setBehaviorCommandStatus",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 239,
      "address": "0xaf6acac",
      "name": "setRemotePlayerTicked",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 240,
      "address": "0x1020c0a0",
      "name": "createSparseContainerListener",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 241,
-     "address": "0xf4a2b24"
+     "address": "0xf4a2b24",
+     "name": "addChunksToQueue",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 242,
      "address": "0x10200c38",
      "name": "onMovePlayerPacketNormal",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 243,
      "address": "0x101ee598",
      "name": "_createChunkSource",
-     "evidence": "carried"
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 244,
-     "address": "0x101f65c8"
+     "address": "0x101f65c8",
+     "name": "setAbilities",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 245,
-     "address": "0xf4a910c"
+     "address": "0xf4a910c",
+     "name": "getEditorPlayer",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 246,
-     "address": "0xf4a9078"
+     "address": "0xf4a9078",
+     "name": "destroyEditorPlayer",
+     "evidence": "inherited from Player layout"
     },
     {
      "slot": 247,
