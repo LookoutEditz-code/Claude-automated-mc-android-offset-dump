@@ -6359,1683 +6359,2523 @@
    "slots": [
     {
      "slot": 0,
-     "address": "0x9b727d8"
+     "address": "0x9b727d8",
+     "name": "~IClientInstance",
+     "evidence": "header"
     },
     {
      "slot": 1,
-     "address": "0x9b73b84"
+     "address": "0x9b73b84",
+     "name": "~IClientInstance_deleting",
+     "evidence": "header"
     },
     {
      "slot": 2,
-     "address": "0x9b73c48"
+     "address": "0x9b73c48",
+     "name": "onInitMinecraftGame",
+     "evidence": "header"
     },
     {
      "slot": 3,
-     "address": "0x9b73c68"
+     "address": "0x9b73c68",
+     "name": "onDestroyMinecraftGame",
+     "evidence": "header"
     },
     {
      "slot": 4,
-     "address": "0x9b73d68"
+     "address": "0x9b73d68",
+     "name": "init",
+     "evidence": "header"
     },
     {
      "slot": 5,
-     "address": "0x9b77220"
+     "address": "0x9b77220",
+     "name": "initSceneFactory",
+     "evidence": "header"
     },
     {
      "slot": 6,
-     "address": "0x9b7728c"
+     "address": "0x9b7728c",
+     "name": "setUiRouter",
+     "evidence": "header"
     },
     {
      "slot": 7,
-     "address": "0x9b772d0"
+     "address": "0x9b772d0",
+     "name": "initGraphics",
+     "evidence": "header"
     },
     {
      "slot": 8,
-     "address": "0x9b77480"
+     "address": "0x9b77480",
+     "name": "stop",
+     "evidence": "header"
     },
     {
      "slot": 9,
-     "address": "0x9b77484"
+     "address": "0x9b77484",
+     "name": "preShutDown",
+     "evidence": "header"
     },
     {
      "slot": 10,
-     "address": "0x9b77630"
+     "address": "0x9b77630",
+     "name": "setGameConnectionInfo",
+     "evidence": "header"
     },
     {
      "slot": 11,
-     "address": "0x9b7766c"
+     "address": "0x9b7766c",
+     "name": "getGameConnectionInfo",
+     "evidence": "header"
     },
     {
      "slot": 12,
-     "address": "0x9b776c8"
+     "address": "0x9b776c8",
+     "name": "onStartJoinGame",
+     "evidence": "header"
     },
     {
      "slot": 13,
-     "address": "0x9b78674"
+     "address": "0x9b78674",
+     "name": "onCancelJoinGame",
+     "evidence": "header"
     },
     {
      "slot": 14,
-     "address": "0x9b789a4"
+     "address": "0x9b789a4",
+     "name": "requestLeaveGameAsync",
+     "evidence": "string anchor"
     },
     {
      "slot": 15,
-     "address": "0x9b78bf0"
+     "address": "0x9b78bf0",
+     "name": "requestLeaveGame",
+     "evidence": "header"
     },
     {
      "slot": 16,
-     "address": "0x9b79f28"
+     "address": "0x9b79f28",
+     "name": "stopPlayScreen",
+     "evidence": "header"
     },
     {
      "slot": 17,
-     "address": "0x9b7adbc"
+     "address": "0x9b7adbc",
+     "name": "isLeaveGameDone",
+     "evidence": "header"
     },
     {
      "slot": 18,
-     "address": "0x9b7adc4"
+     "address": "0x9b7adc4",
+     "name": "setupPlayScreenForLeaveGame",
+     "evidence": "header"
     },
     {
      "slot": 19,
-     "address": "0x9b7ae1c"
+     "address": "0x9b7ae1c",
+     "name": "preCacheOutOfGameViews",
+     "evidence": "header"
     },
     {
      "slot": 20,
-     "address": "0x9b7ae54"
+     "address": "0x9b7ae54",
+     "name": "resetPrimaryClient",
+     "evidence": "header"
     },
     {
      "slot": 21,
-     "address": "0x9b7ae98"
+     "address": "0x9b7ae98",
+     "name": "resetGameSession",
+     "evidence": "header"
     },
     {
      "slot": 22,
-     "address": "0x9b7b004"
+     "address": "0x9b7b004",
+     "name": "tick",
+     "evidence": "header"
     },
     {
      "slot": 23,
-     "address": "0x9b7b07c"
+     "address": "0x9b7b07c",
+     "name": "frameUpdate",
+     "evidence": "header"
     },
     {
      "slot": 24,
-     "address": "0x9b7b278"
+     "address": "0x9b7b278",
+     "name": "update",
+     "evidence": "header"
     },
     {
      "slot": 25,
-     "address": "0x9b7b008"
+     "address": "0x9b7b008",
+     "name": "preFrameTick",
+     "evidence": "header"
     },
     {
      "slot": 26,
-     "address": "0x9b7f60c"
+     "address": "0x9b7f60c",
+     "name": "endFrame",
+     "evidence": "header"
     },
     {
      "slot": 27,
-     "address": "0x9b7fa70"
+     "address": "0x9b7fa70",
+     "name": "getFrameAlpha",
+     "evidence": "header"
     },
     {
      "slot": 28,
-     "address": "0x9b7be18"
+     "address": "0x9b7be18",
+     "name": "startSubClientLateJoin",
+     "evidence": "header"
     },
     {
      "slot": 29,
-     "address": "0x9b7eb28"
+     "address": "0x9b7eb28",
+     "name": "setupClientGame",
+     "evidence": "header"
     },
     {
      "slot": 30,
-     "address": "0x9b7f57c"
+     "address": "0x9b7f57c",
+     "name": "getRegion",
+     "evidence": "header"
     },
     {
      "slot": 31,
-     "address": "0x9b7f610"
+     "address": "0x9b7f610",
+     "name": "getLocalPlayer",
+     "evidence": "header"
     },
     {
      "slot": 32,
-     "address": "0x9b7f680"
+     "address": "0x9b7f680",
+     "name": "setupPrimaryClientEditorManager",
+     "evidence": "header"
     },
     {
      "slot": 33,
-     "address": "0x9b7f684"
+     "address": "0x9b7f684",
+     "name": "getLocalEditorPlayer",
+     "evidence": "header"
     },
     {
      "slot": 34,
-     "address": "0x9b7f6d0"
+     "address": "0x9b7f6d0",
+     "name": "getEditorManager",
+     "evidence": "header"
     },
     {
      "slot": 35,
-     "address": "0x9b7f860"
+     "address": "0x9b7f860",
+     "name": "isPlayerInEditor",
+     "evidence": "header"
     },
     {
      "slot": 36,
-     "address": "0x9b8a1ac"
+     "address": "0x9b8a1ac",
+     "name": "getLocalPlayerChangedConnector",
+     "evidence": "header"
     },
     {
      "slot": 37,
-     "address": "0x9b7fa88"
+     "address": "0x9b7fa88",
+     "name": "getLocalUser",
+     "evidence": "header"
     },
     {
      "slot": 38,
-     "address": "0x9b8642c"
+     "address": "0x9b8642c",
+     "name": "getCameraActor",
+     "evidence": "header"
     },
     {
      "slot": 39,
-     "address": "0x9b864c4"
+     "address": "0x9b864c4",
+     "name": "setCameraActor",
+     "evidence": "header"
     },
     {
      "slot": 40,
-     "address": "0x9b8657c"
+     "address": "0x9b8657c",
+     "name": "getListenerState",
+     "evidence": "header"
     },
     {
      "slot": 41,
-     "address": "0x9b8659c"
+     "address": "0x9b8659c",
+     "name": "getCameraTargetActor",
+     "evidence": "header"
     },
     {
      "slot": 42,
-     "address": "0x9b8660c"
+     "address": "0x9b8660c",
+     "name": "setCameraTargetActor",
+     "evidence": "header"
     },
     {
      "slot": 43,
-     "address": "0x9b866cc"
+     "address": "0x9b866cc",
+     "name": "getCameraEntity",
+     "evidence": "header"
     },
     {
      "slot": 44,
-     "address": "0x9b86770"
+     "address": "0x9b86770",
+     "name": "getRawCameraEntities",
+     "evidence": "header"
     },
     {
      "slot": 45,
-     "address": "0x9b86804"
+     "address": "0x9b86804",
+     "name": "setRawCameraEntities",
+     "evidence": "header"
     },
     {
      "slot": 46,
-     "address": "0x9b8bce8"
+     "address": "0x9b8bce8",
+     "name": "getLatestHitResult",
+     "evidence": "header"
     },
     {
      "slot": 47,
-     "address": "0x9b86898"
+     "address": "0x9b86898",
+     "name": "isLeavingGame",
+     "evidence": "header"
     },
     {
      "slot": 48,
-     "address": "0x9b868a0"
+     "address": "0x9b868a0",
+     "name": "isDestroyingGame",
+     "evidence": "header"
     },
     {
      "slot": 49,
-     "address": "0x9b868a8"
+     "address": "0x9b868a8",
+     "name": "isShuttingDown",
+     "evidence": "header"
     },
     {
      "slot": 50,
-     "address": "0x9b868b0"
+     "address": "0x9b868b0",
+     "name": "useLowFrequencyUIRender",
+     "evidence": "header"
     },
     {
      "slot": 51,
-     "address": "0x9b868fc"
+     "address": "0x9b868fc",
+     "name": "isSplitScreenActive",
+     "evidence": "header"
     },
     {
      "slot": 52,
-     "address": "0x9b86924"
+     "address": "0x9b86924",
+     "name": "isExitingLevel",
+     "evidence": "header"
     },
     {
      "slot": 53,
-     "address": "0x9b8b2a8"
+     "address": "0x9b8b2a8",
+     "name": "isInBedScreen",
+     "evidence": "header"
     },
     {
      "slot": 54,
-     "address": "0x9b8b55c"
+     "address": "0x9b8b55c",
+     "name": "isInDeathScreen",
+     "evidence": "header"
     },
     {
      "slot": 55,
-     "address": "0x9b8b808"
+     "address": "0x9b8b808",
+     "name": "isKeyboardEnabled",
+     "evidence": "header"
     },
     {
      "slot": 56,
-     "address": "0x9b8b818"
+     "address": "0x9b8b818",
+     "name": "hasCommands",
+     "evidence": "header"
     },
     {
      "slot": 57,
-     "address": "0x9b8694c"
+     "address": "0x9b8694c",
+     "name": "getSplitScreenCount",
+     "evidence": "header"
     },
     {
      "slot": 58,
-     "address": "0x9b8696c"
+     "address": "0x9b8696c",
+     "name": "isShowingLoadingScreen",
+     "evidence": "header"
     },
     {
      "slot": 59,
-     "address": "0x9b8697c"
+     "address": "0x9b8697c",
+     "name": "shouldDisconnectOnAppSuspended",
+     "evidence": "header"
     },
     {
      "slot": 60,
-     "address": "0x9b86984"
+     "address": "0x9b86984",
+     "name": "isGamePlayTipsEnabled",
+     "evidence": "header"
     },
     {
      "slot": 61,
-     "address": "0x9b86c28"
+     "address": "0x9b86c28",
+     "name": "isPlatformNX",
+     "evidence": "header"
     },
     {
      "slot": 62,
-     "address": "0x9b86dc4"
+     "address": "0x9b86dc4",
+     "name": "isLocalSplitscreenWith",
+     "evidence": "header"
     },
     {
      "slot": 63,
-     "address": "0x9b86dd4"
+     "address": "0x9b86dd4",
+     "name": "isValidCrossPlatformSkin",
+     "evidence": "header"
     },
     {
      "slot": 64,
-     "address": "0x9b86e10"
+     "address": "0x9b86e10",
+     "name": "isSelectedSkinInitialized",
+     "evidence": "header"
     },
     {
      "slot": 65,
-     "address": "0x9b86e2c"
+     "address": "0x9b86e2c",
+     "name": "getSplitScreenInfo",
+     "evidence": "header"
     },
     {
      "slot": 66,
-     "address": "0x9b86ebc"
+     "address": "0x9b86ebc",
+     "name": "getHandlingControllerDisconnect",
+     "evidence": "header"
     },
     {
      "slot": 67,
-     "address": "0x9b86ee0"
+     "address": "0x9b86ee0",
+     "name": "setOpenControllerDisconnectScreen",
+     "evidence": "header"
     },
     {
      "slot": 68,
-     "address": "0x9b86eec"
+     "address": "0x9b86eec",
+     "name": "getClientPlayMode",
+     "evidence": "header"
     },
     {
      "slot": 69,
-     "address": "0x9b86ef4"
+     "address": "0x9b86ef4",
+     "name": "setClientPlayMode",
+     "evidence": "header"
     },
     {
      "slot": 70,
-     "address": "0x9b86f00"
+     "address": "0x9b86f00",
+     "name": "void",
+     "evidence": "header"
     },
     {
      "slot": 71,
-     "address": "0x9b86f70"
+     "address": "0x9b86f70",
+     "name": "setCreditsCallback",
+     "evidence": "header"
     },
     {
      "slot": 72,
-     "address": "0x9b8703c"
+     "address": "0x9b8703c",
+     "name": "setupTransitionForCredits",
+     "evidence": "header"
     },
     {
      "slot": 73,
-     "address": "0x9b87bc4"
+     "address": "0x9b87bc4",
+     "name": "refreshScreenSizeData",
+     "evidence": "header"
     },
     {
      "slot": 74,
-     "address": "0x9b88014"
+     "address": "0x9b88014",
+     "name": "onScreenSizeChanged",
+     "evidence": "header"
     },
     {
      "slot": 75,
-     "address": "0x9b88094"
+     "address": "0x9b88094",
+     "name": "onGuiScaleOffsetChanged",
+     "evidence": "header"
     },
     {
      "slot": 76,
-     "address": "0x9b880a0"
+     "address": "0x9b880a0",
+     "name": "onSafeZoneChanged",
+     "evidence": "header"
     },
     {
      "slot": 77,
-     "address": "0x9b88210"
+     "address": "0x9b88210",
+     "name": "hasDismissedNewPlayerFlow",
+     "evidence": "header"
     },
     {
      "slot": 78,
-     "address": "0x9b88340"
+     "address": "0x9b88340",
+     "name": "quit",
+     "evidence": "header"
     },
     {
      "slot": 79,
-     "address": "0x9b88338"
+     "address": "0x9b88338",
+     "name": "getMinecraftGame_DEPRECATED",
+     "evidence": "header"
     },
     {
      "slot": 80,
-     "address": "0x9b88484"
+     "address": "0x9b88484",
+     "name": "getClientInstances",
+     "evidence": "header"
     },
     {
      "slot": 81,
-     "address": "0x9b88490"
+     "address": "0x9b88490",
+     "name": "getWorldSystem",
+     "evidence": "header"
     },
     {
      "slot": 82,
-     "address": "0x9b884a0"
+     "address": "0x9b884a0",
+     "name": "isWorldSystemReady",
+     "evidence": "header"
     },
     {
      "slot": 83,
-     "address": "0x9b884b0"
+     "address": "0x9b884b0",
+     "name": "getAutomationClient",
+     "evidence": "header"
     },
     {
      "slot": 84,
-     "address": "0x9b884c0"
+     "address": "0x9b884c0",
+     "name": "getEduSystems",
+     "evidence": "header"
     },
     {
      "slot": 85,
-     "address": "0x9b884d0"
+     "address": "0x9b884d0",
+     "name": "getEduSystems",
+     "evidence": "header"
     },
     {
      "slot": 86,
-     "address": "0x9b88538"
+     "address": "0x9b88538",
+     "name": "getEventing",
+     "evidence": "header"
     },
     {
      "slot": 87,
-     "address": "0x9b88548"
+     "address": "0x9b88548",
+     "name": "getConnectionEventing",
+     "evidence": "header"
     },
     {
      "slot": 88,
-     "address": "0x9b8856c"
+     "address": "0x9b8856c",
+     "name": "getFontHandle",
+     "evidence": "header"
     },
     {
      "slot": 89,
-     "address": "0x9b887d8"
+     "address": "0x9b887d8",
+     "name": "getRuneFontHandle",
+     "evidence": "header"
     },
     {
      "slot": 90,
-     "address": "0x9b88a44"
+     "address": "0x9b88a44",
+     "name": "getUnicodeFontHandle",
+     "evidence": "header"
     },
     {
      "slot": 91,
-     "address": "0x9b88cb0"
+     "address": "0x9b88cb0",
+     "name": "getGeometryGroup",
+     "evidence": "header"
     },
     {
      "slot": 92,
-     "address": "0x9b88cc0"
+     "address": "0x9b88cc0",
+     "name": "getBlockCullingGroup",
+     "evidence": "header"
     },
     {
      "slot": 93,
-     "address": "0x9b88cd0"
+     "address": "0x9b88cd0",
+     "name": "getMultiplayerServiceManager",
+     "evidence": "header"
     },
     {
      "slot": 94,
-     "address": "0x9b88ce0"
+     "address": "0x9b88ce0",
+     "name": "getResourcePackRepository",
+     "evidence": "header"
     },
     {
      "slot": 95,
-     "address": "0x9b88cf0"
+     "address": "0x9b88cf0",
+     "name": "getResourcePackManager",
+     "evidence": "header"
     },
     {
      "slot": 96,
-     "address": "0x9b88d00"
+     "address": "0x9b88d00",
+     "name": "getPackManifestFactory",
+     "evidence": "header"
     },
     {
      "slot": 97,
-     "address": "0x9b88d10"
+     "address": "0x9b88d10",
+     "name": "getKeyProvider",
+     "evidence": "header"
     },
     {
      "slot": 98,
-     "address": "0x9b88d20"
+     "address": "0x9b88d20",
+     "name": "getHostSpecifiedPacks",
+     "evidence": "header"
     },
     {
      "slot": 99,
-     "address": "0x9b88d40"
+     "address": "0x9b88d40",
+     "name": "getSkinRepository",
+     "evidence": "header"
     },
     {
      "slot": 100,
-     "address": "0x9b88d70"
+     "address": "0x9b88d70",
+     "name": "getPersonaClient",
+     "evidence": "header"
     },
     {
      "slot": 101,
-     "address": "0x9b88d50"
+     "address": "0x9b88d50",
+     "name": "getPersonaRepository",
+     "evidence": "header"
     },
     {
      "slot": 102,
-     "address": "0x9b88d60"
+     "address": "0x9b88d60",
+     "name": "getMarketplaceServicesManager",
+     "evidence": "header"
     },
     {
      "slot": 103,
-     "address": "0x9b88d78"
+     "address": "0x9b88d78",
+     "name": "getStoreCatalogRepository",
+     "evidence": "header"
     },
     {
      "slot": 104,
-     "address": "0x9b88d88"
+     "address": "0x9b88d88",
+     "name": "getTextureGroup",
+     "evidence": "header"
     },
     {
      "slot": 105,
-     "address": "0x9b88d98"
+     "address": "0x9b88d98",
+     "name": "getStoreCacheTextures",
+     "evidence": "header"
     },
     {
      "slot": 106,
-     "address": "0x9b88da8"
+     "address": "0x9b88da8",
+     "name": "getMinecraftGraphics",
+     "evidence": "header"
     },
     {
      "slot": 107,
-     "address": "0x9b88db8"
+     "address": "0x9b88db8",
+     "name": "getUIRepository",
+     "evidence": "header"
     },
     {
      "slot": 108,
-     "address": "0x9b88dc8"
+     "address": "0x9b88dc8",
+     "name": "getUserManager",
+     "evidence": "header"
     },
     {
      "slot": 109,
-     "address": "0x9b88dd8"
+     "address": "0x9b88dd8",
+     "name": "getTrialManager",
+     "evidence": "header"
     },
     {
      "slot": 110,
-     "address": "0x9b88de8"
+     "address": "0x9b88de8",
+     "name": "wantToQuit",
+     "evidence": "header"
     },
     {
      "slot": 111,
-     "address": "0x9b88f24"
+     "address": "0x9b88f24",
+     "name": "isPrimaryLevelCrossPlatformMultiplayer",
+     "evidence": "header"
     },
     {
      "slot": 112,
-     "address": "0x9b88f34"
+     "address": "0x9b88f34",
+     "name": "isPrimaryLevelMultiplayer",
+     "evidence": "header"
     },
     {
      "slot": 113,
-     "address": "0x9b88f44"
+     "address": "0x9b88f44",
+     "name": "isAdhocEnabled",
+     "evidence": "header"
     },
     {
      "slot": 114,
-     "address": "0x9b89098"
+     "address": "0x9b89098",
+     "name": "getActorAnimationGroup",
+     "evidence": "header"
     },
     {
      "slot": 115,
-     "address": "0x9b972b4"
+     "address": "0x9b972b4",
+     "name": "isMarketplaceDisabled",
+     "evidence": "header"
     },
     {
      "slot": 116,
-     "address": "0x9b975e0"
+     "address": "0x9b975e0",
+     "name": "getMarketplaceDisabledReasonWithErrorCode",
+     "evidence": "header"
     },
     {
      "slot": 117,
-     "address": "0x9b978f0"
+     "address": "0x9b978f0",
+     "name": "linkToOffer",
+     "evidence": "header"
     },
     {
      "slot": 118,
-     "address": "0x9b97ae4"
+     "address": "0x9b97ae4",
+     "name": "linkToPage",
+     "evidence": "header"
     },
     {
      "slot": 119,
-     "address": "0x9b96b08"
+     "address": "0x9b96b08",
+     "name": "linkTo3PServerOffers",
+     "evidence": "header"
     },
     {
      "slot": 120,
-     "address": "0x9b91960"
+     "address": "0x9b91960",
+     "name": "navigateToMarketplaceInventoryScreen",
+     "evidence": "header"
     },
     {
      "slot": 121,
-     "address": "0x9b91b3c"
+     "address": "0x9b91b3c",
+     "name": "navigateToStoreHomeScreen",
+     "evidence": "header"
     },
     {
      "slot": 122,
-     "address": "0x9b91f64"
+     "address": "0x9b91f64",
+     "name": "navigateToCoinPurchaseScreen",
+     "evidence": "header"
     },
     {
      "slot": 123,
-     "address": "0x9b92810"
+     "address": "0x9b92810",
+     "name": "navigateToPurchaseOfferScreen",
+     "evidence": "header"
     },
     {
      "slot": 124,
-     "address": "0x9b92de8"
+     "address": "0x9b92de8",
+     "name": "navigateToDressingRoomOfferScreen",
+     "evidence": "header"
     },
     {
      "slot": 125,
-     "address": "0x9b92fac"
+     "address": "0x9b92fac",
+     "name": "navigateToProfileScreen",
+     "evidence": "header"
     },
     {
      "slot": 126,
-     "address": "0x9b93634"
+     "address": "0x9b93634",
+     "name": "navigateToServersScreen",
+     "evidence": "header"
     },
     {
      "slot": 127,
-     "address": "0x9b96da0"
+     "address": "0x9b96da0",
+     "name": "navigateToHowToPlayScreen",
+     "evidence": "header"
     },
     {
      "slot": 128,
-     "address": "0x9b970ac"
+     "address": "0x9b970ac",
+     "name": "navigateToMarketplacePassPDPScreen",
+     "evidence": "header"
     },
     {
      "slot": 129,
-     "address": "0x9b93b28"
+     "address": "0x9b93b28",
+     "name": "navigateToRealmsStoriesTransitionScreen",
+     "evidence": "header"
     },
     {
      "slot": 130,
-     "address": "0x9b93e48"
+     "address": "0x9b93e48",
+     "name": "tryPushLeaveGameScreen",
+     "evidence": "header"
     },
     {
      "slot": 131,
-     "address": "0x9b9418c"
+     "address": "0x9b9418c",
+     "name": "tryStartDayOneExperience",
+     "evidence": "header"
     },
     {
      "slot": 132,
-     "address": "0x9b890a8"
+     "address": "0x9b890a8",
+     "name": "isReadyToRender",
+     "evidence": "header"
     },
     {
      "slot": 133,
-     "address": "0x9b890b8"
+     "address": "0x9b890b8",
+     "name": "onDimensionChangedEvent",
+     "evidence": "header"
     },
     {
      "slot": 134,
-     "address": "0x9b89204"
+     "address": "0x9b89204",
+     "name": "onGameEventNotification",
+     "evidence": "header"
     },
     {
      "slot": 135,
-     "address": "0x9b895a0"
+     "address": "0x9b895a0",
+     "name": "getTopScreenName",
+     "evidence": "header"
     },
     {
      "slot": 136,
-     "address": "0x9b89864"
+     "address": "0x9b89864",
+     "name": "setLeaveGameInProgressAsReadyToContinue",
+     "evidence": "header"
     },
     {
      "slot": 137,
-     "address": "0x9b89874"
+     "address": "0x9b89874",
+     "name": "stopDestroying",
+     "evidence": "header"
     },
     {
      "slot": 138,
-     "address": "0x9b8992c"
+     "address": "0x9b8992c",
+     "name": "onClientCreatedLevel",
+     "evidence": "header"
     },
     {
      "slot": 139,
-     "address": "0x9b8a1e4"
+     "address": "0x9b8a1e4",
+     "name": "getPlayerAuthentication",
+     "evidence": "header"
     },
     {
      "slot": 140,
-     "address": "0x9b8a1ec"
+     "address": "0x9b8a1ec",
+     "name": "createPlayerAuthentication",
+     "evidence": "header"
     },
     {
      "slot": 141,
-     "address": "0x9b8a31c"
+     "address": "0x9b8a31c",
+     "name": "createPlayerAuthentication",
+     "evidence": "header"
     },
     {
      "slot": 142,
-     "address": "0x9b8a86c"
+     "address": "0x9b8a86c",
+     "name": "getPlatformId",
+     "evidence": "header"
     },
     {
      "slot": 143,
-     "address": "0x9b8a8a4"
+     "address": "0x9b8a8a4",
+     "name": "getPlatformOnlineId",
+     "evidence": "header"
     },
     {
      "slot": 144,
-     "address": "0x9b8aa64"
+     "address": "0x9b8aa64",
+     "name": "useController",
+     "evidence": "header"
     },
     {
      "slot": 145,
-     "address": "0x9b8aa88"
+     "address": "0x9b8aa88",
+     "name": "useTouchscreen",
+     "evidence": "header"
     },
     {
      "slot": 146,
-     "address": "0x9b8aab4"
+     "address": "0x9b8aab4",
+     "name": "getMouseGrabbed",
+     "evidence": "header"
     },
     {
      "slot": 147,
-     "address": "0x9b8aafc"
+     "address": "0x9b8aafc",
+     "name": "currentInputModeIsMouseAndKeyboard",
+     "evidence": "header"
     },
     {
      "slot": 148,
-     "address": "0x9b8ab50"
+     "address": "0x9b8ab50",
+     "name": "allowPicking",
+     "evidence": "header"
     },
     {
      "slot": 149,
-     "address": "0x9b8ab6c"
+     "address": "0x9b8ab6c",
+     "name": "isShowingMenu",
+     "evidence": "header"
     },
     {
      "slot": 150,
-     "address": "0x9b8ad98"
+     "address": "0x9b8ad98",
+     "name": "isShowingPauseScreen",
+     "evidence": "header"
     },
     {
      "slot": 151,
-     "address": "0x9b8afe8"
+     "address": "0x9b8afe8",
+     "name": "isShowingProgressScreen",
+     "evidence": "header"
     },
     {
      "slot": 152,
-     "address": "0x9b8aff8"
+     "address": "0x9b8aff8",
+     "name": "isShowingWorldProgressScreen",
+     "evidence": "header"
     },
     {
      "slot": 153,
-     "address": "0x9b8b008"
+     "address": "0x9b8b008",
+     "name": "isShowingRealmsProgressScreen",
+     "evidence": "header"
     },
     {
      "slot": 154,
-     "address": "0x9b8b018"
+     "address": "0x9b8b018",
+     "name": "isShowingDeathScreen",
+     "evidence": "header"
     },
     {
      "slot": 155,
-     "address": "0x9b8b028"
+     "address": "0x9b8b028",
+     "name": "isShowingServerForm",
+     "evidence": "header"
     },
     {
      "slot": 156,
-     "address": "0x9b8b038"
+     "address": "0x9b8b038",
+     "name": "isScreenReplaceable",
+     "evidence": "header"
     },
     {
      "slot": 157,
-     "address": "0x9b8b820"
+     "address": "0x9b8b820",
+     "name": "isInWorldAndNotShowingAnyMenuScreens",
+     "evidence": "header"
     },
     {
      "slot": 158,
-     "address": "0x9b8b984"
+     "address": "0x9b8b984",
+     "name": "isWorldActive",
+     "evidence": "header"
     },
     {
      "slot": 159,
-     "address": "0x9b8b9a8"
+     "address": "0x9b8b9a8",
+     "name": "isInRealm",
+     "evidence": "header"
     },
     {
      "slot": 160,
-     "address": "0x9b8b9b8"
+     "address": "0x9b8b9b8",
+     "name": "readyForShutdown",
+     "evidence": "header"
     },
     {
      "slot": 161,
-     "address": "0x9b8b9c8"
+     "address": "0x9b8b9c8",
+     "name": "isPrimaryClient",
+     "evidence": "header"
     },
     {
      "slot": 162,
-     "address": "0x9b8b9d8"
+     "address": "0x9b8b9d8",
+     "name": "isEduMode",
+     "evidence": "header"
     },
     {
      "slot": 163,
-     "address": "0x9b8b9e8"
+     "address": "0x9b8b9e8",
+     "name": "isGamepadCursorEnabled",
+     "evidence": "header"
     },
     {
      "slot": 164,
-     "address": "0x9b8ba18"
+     "address": "0x9b8ba18",
+     "name": "isInControlCustomization",
+     "evidence": "header"
     },
     {
      "slot": 165,
-     "address": "0x9b8bbf8"
+     "address": "0x9b8bbf8",
+     "name": "getServerData",
+     "evidence": "header"
     },
     {
      "slot": 166,
-     "address": "0x9b8bc58"
+     "address": "0x9b8bc58",
+     "name": "getServerData",
+     "evidence": "header"
     },
     {
      "slot": 167,
-     "address": "0x9b8bcb8"
+     "address": "0x9b8bcb8",
+     "name": "getLevel",
+     "evidence": "header"
     },
     {
      "slot": 168,
-     "address": "0x9b8bce0"
+     "address": "0x9b8bce0",
+     "name": "getLevel",
+     "evidence": "header"
     },
     {
      "slot": 169,
-     "address": "0x9b8bcc0"
+     "address": "0x9b8bcc0",
+     "name": "hasLevel",
+     "evidence": "header"
     },
     {
      "slot": 170,
-     "address": "0x9b8bda8"
+     "address": "0x9b8bda8",
+     "name": "isPreGame",
+     "evidence": "header"
     },
     {
      "slot": 171,
-     "address": "0x9b8bdcc"
+     "address": "0x9b8bdcc",
+     "name": "isInMultiplayerGame",
+     "evidence": "header"
     },
     {
      "slot": 172,
-     "address": "0x9b8be20"
+     "address": "0x9b8be20",
+     "name": "isMultiPlayerClient",
+     "evidence": "header"
     },
     {
      "slot": 173,
-     "address": "0x9b8be9c"
+     "address": "0x9b8be9c",
+     "name": "getOptions",
+     "evidence": "header"
     },
     {
      "slot": 174,
-     "address": "0x9b8bea4"
+     "address": "0x9b8bea4",
+     "name": "getOptions",
+     "evidence": "header"
     },
     {
      "slot": 175,
-     "address": "0x9b8beac"
+     "address": "0x9b8beac",
+     "name": "getReadWriteOptions",
+     "evidence": "header"
     },
     {
      "slot": 176,
-     "address": "0x9b8bf38"
+     "address": "0x9b8bf38",
+     "name": "getOptionsPtr",
+     "evidence": "header"
     },
     {
      "slot": 177,
-     "address": "0x9b8bf64"
+     "address": "0x9b8bf64",
+     "name": "getOptionsPtr",
+     "evidence": "header"
     },
     {
      "slot": 178,
-     "address": "0x9b8bfa4"
+     "address": "0x9b8bfa4",
+     "name": "getUser",
+     "evidence": "header"
     },
     {
      "slot": 179,
-     "address": "0x9b8bfc0"
+     "address": "0x9b8bfc0",
+     "name": "getSettingsRegistry",
+     "evidence": "header"
     },
     {
      "slot": 180,
-     "address": "0x9b8dfe4"
+     "address": "0x9b8dfe4",
+     "name": "getShowLearningPromptsOption",
+     "evidence": "header"
     },
     {
      "slot": 181,
-     "address": "0x9b8e00c"
+     "address": "0x9b8e00c",
+     "name": "getShowControlTipsOption",
+     "evidence": "header"
     },
     {
      "slot": 182,
-     "address": "0x9b8e034"
+     "address": "0x9b8e034",
+     "name": "getShowControlTipsOverrideOption",
+     "evidence": "header"
     },
     {
      "slot": 183,
-     "address": "0x9b8e05c"
+     "address": "0x9b8e05c",
+     "name": "getControlTipsTimeElapsed",
+     "evidence": "header"
     },
     {
      "slot": 184,
-     "address": "0x9b8e098"
+     "address": "0x9b8e098",
+     "name": "setControlTipsTimeElapsedStart",
+     "evidence": "header"
     },
     {
      "slot": 185,
-     "address": "0x9b8cd24"
+     "address": "0x9b8cd24",
+     "name": "getGameRenderer",
+     "evidence": "header"
     },
     {
      "slot": 186,
-     "address": "0x9b8cd34"
+     "address": "0x9b8cd34",
+     "name": "getLevelRenderer",
+     "evidence": "header"
     },
     {
      "slot": 187,
-     "address": "0x9b8cd3c"
+     "address": "0x9b8cd3c",
+     "name": "getLevelRendererCameraProxy",
+     "evidence": "header"
     },
     {
      "slot": 188,
-     "address": "0x9b8cd54"
+     "address": "0x9b8cd54",
+     "name": "getCameraRegistry",
+     "evidence": "header"
     },
     {
      "slot": 189,
-     "address": "0x9b8cda0"
+     "address": "0x9b8cda0",
+     "name": "getCameraRegistry",
+     "evidence": "header"
     },
     {
      "slot": 190,
-     "address": "0x9b8cdec"
+     "address": "0x9b8cdec",
+     "name": "getCameraSystems",
+     "evidence": "header"
     },
     {
      "slot": 191,
-     "address": "0x9b8ce38"
+     "address": "0x9b8ce38",
+     "name": "getLightTexture",
+     "evidence": "header"
     },
     {
      "slot": 192,
-     "address": "0x9b8cfec"
+     "address": "0x9b8cfec",
+     "name": "setupLevelRendering",
+     "evidence": "header"
     },
     {
      "slot": 193,
-     "address": "0x9b8d460"
+     "address": "0x9b8d460",
+     "name": "getViewportInfo",
+     "evidence": "header"
     },
     {
      "slot": 194,
-     "address": "0x9b8d468"
+     "address": "0x9b8d468",
+     "name": "setViewportInfo",
+     "evidence": "header"
     },
     {
      "slot": 195,
-     "address": "0x9b8d494"
+     "address": "0x9b8d494",
+     "name": "getNormalizedViewportSize",
+     "evidence": "header"
     },
     {
      "slot": 196,
-     "address": "0x9b8d5bc"
+     "address": "0x9b8d5bc",
+     "name": "updateChunkRadius",
+     "evidence": "header"
     },
     {
      "slot": 197,
-     "address": "0x9b8d62c"
+     "address": "0x9b8d62c",
+     "name": "setUITexture",
+     "evidence": "header"
     },
     {
      "slot": 198,
-     "address": "0x9b8d634"
+     "address": "0x9b8d634",
+     "name": "getUITexture",
+     "evidence": "header"
     },
     {
      "slot": 199,
-     "address": "0x9b8d650"
+     "address": "0x9b8d650",
+     "name": "setLevelTexture",
+     "evidence": "header"
     },
     {
      "slot": 200,
-     "address": "0x9b8d658"
+     "address": "0x9b8d658",
+     "name": "getLevelTexture",
+     "evidence": "header"
     },
     {
      "slot": 201,
-     "address": "0x9b8d63c"
+     "address": "0x9b8d63c",
+     "name": "setUICursorTexture",
+     "evidence": "header"
     },
     {
      "slot": 202,
-     "address": "0x9b8d644"
+     "address": "0x9b8d644",
+     "name": "getUICursorTexture",
+     "evidence": "header"
     },
     {
      "slot": 203,
-     "address": "0x9b8d660"
+     "address": "0x9b8d660",
+     "name": "getCamera",
+     "evidence": "header"
     },
     {
      "slot": 204,
-     "address": "0x9b8d668"
+     "address": "0x9b8d668",
+     "name": "getShaderColor",
+     "evidence": "header"
     },
     {
      "slot": 205,
-     "address": "0x9b8d670"
+     "address": "0x9b8d670",
+     "name": "getDarkShaderColor",
+     "evidence": "header"
     },
     {
      "slot": 206,
-     "address": "0x9b8d678"
+     "address": "0x9b8d678",
+     "name": "clearGraphicsCache",
+     "evidence": "header"
     },
     {
      "slot": 207,
-     "address": "0x9b8d880"
+     "address": "0x9b8d880",
+     "name": "getNormalizedUICursorTransform",
+     "evidence": "header"
     },
     {
      "slot": 208,
-     "address": "0x9b8daf0"
+     "address": "0x9b8daf0",
+     "name": "shouldRenderUICursor",
+     "evidence": "header"
     },
     {
      "slot": 209,
-     "address": "0x9b8db20"
+     "address": "0x9b8db20",
+     "name": "getRenderPlayerModel",
+     "evidence": "header"
     },
     {
      "slot": 210,
-     "address": "0x9b8dcc8"
+     "address": "0x9b8dcc8",
+     "name": "getDeferredLighting",
+     "evidence": "header"
     },
     {
      "slot": 211,
-     "address": "0x9b8dcd8"
+     "address": "0x9b8dcd8",
+     "name": "getGuiScale",
+     "evidence": "header"
     },
     {
      "slot": 212,
-     "address": "0x9b8ddfc"
+     "address": "0x9b8ddfc",
+     "name": "getGuiScaleOption",
+     "evidence": "header"
     },
     {
      "slot": 213,
-     "address": "0x9b8de4c"
+     "address": "0x9b8de4c",
+     "name": "getGuiScaleOffset",
+     "evidence": "header"
     },
     {
      "slot": 214,
-     "address": "0x9b8df7c"
+     "address": "0x9b8df7c",
+     "name": "setGuiScaleOffset",
+     "evidence": "header"
     },
     {
      "slot": 215,
-     "address": "0x9b8dfe0"
+     "address": "0x9b8dfe0",
+     "name": "renderImGui",
+     "evidence": "header"
     },
     {
      "slot": 216,
-     "address": "0x9b8e0bc"
+     "address": "0x9b8e0bc",
+     "name": "getGuiData",
+     "evidence": "header"
     },
     {
      "slot": 217,
-     "address": "0x9b8e11c"
+     "address": "0x9b8e11c",
+     "name": "getGuiData",
+     "evidence": "header"
     },
     {
      "slot": 218,
-     "address": "0x9b8e17c"
+     "address": "0x9b8e17c",
+     "name": "getGuidedFlowManager",
+     "evidence": "header"
     },
     {
      "slot": 219,
-     "address": "0x9b8e3d0"
+     "address": "0x9b8e3d0",
+     "name": "getDpadScale",
+     "evidence": "header"
     },
     {
      "slot": 220,
-     "address": "0x9b8e184"
+     "address": "0x9b8e184",
+     "name": "getDateManager",
+     "evidence": "header"
     },
     {
      "slot": 221,
-     "address": "0x9b8e27c"
+     "address": "0x9b8e27c",
+     "name": "addOverrideHoursToDateTime",
+     "evidence": "header"
     },
     {
      "slot": 222,
-     "address": "0x9b8e3e0"
+     "address": "0x9b8e3e0",
+     "name": "getToastManager",
+     "evidence": "header"
     },
     {
      "slot": 223,
-     "address": "0x9b8e3e8"
+     "address": "0x9b8e3e8",
+     "name": "getClipboardManager",
+     "evidence": "header"
     },
     {
      "slot": 224,
-     "address": "0x9b8e3f0"
+     "address": "0x9b8e3f0",
+     "name": "getTopScene",
+     "evidence": "header"
     },
     {
      "slot": 225,
-     "address": "0x9b8e660"
+     "address": "0x9b8e660",
+     "name": "getTopScene",
+     "evidence": "header"
     },
     {
      "slot": 226,
-     "address": "0x9b8e8c8"
+     "address": "0x9b8e8c8",
+     "name": "getActiveScene",
+     "evidence": "header"
     },
     {
      "slot": 227,
-     "address": "0x9b8ead0"
+     "address": "0x9b8ead0",
+     "name": "getActiveScene",
+     "evidence": "header"
     },
     {
      "slot": 228,
-     "address": "0x9b8ece4"
+     "address": "0x9b8ece4",
+     "name": "getSceneFactory",
+     "evidence": "header"
     },
     {
      "slot": 229,
-     "address": "0x9b8ecec"
+     "address": "0x9b8ecec",
+     "name": "getSceneProvider",
+     "evidence": "header"
     },
     {
      "slot": 230,
-     "address": "0x9b8ecf4"
+     "address": "0x9b8ecf4",
+     "name": "getScreenTechStackSelector",
+     "evidence": "header"
     },
     {
      "slot": 231,
-     "address": "0x9b8ecfc"
+     "address": "0x9b8ecfc",
+     "name": "getClientSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 232,
-     "address": "0x9b8ed5c"
+     "address": "0x9b8ed5c",
+     "name": "getClientSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 233,
-     "address": "0x9b8edbc"
+     "address": "0x9b8edbc",
+     "name": "getClientUIRouter",
+     "evidence": "header"
     },
     {
      "slot": 234,
-     "address": "0x9b8edc4"
+     "address": "0x9b8edc4",
+     "name": "getMainSceneStackInterface",
+     "evidence": "header"
     },
     {
      "slot": 235,
-     "address": "0x9b8eed0"
+     "address": "0x9b8eed0",
+     "name": "getMainSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 236,
-     "address": "0x9b8eee0"
+     "address": "0x9b8eee0",
+     "name": "getMainSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 237,
-     "address": "0x9b8efd8"
+     "address": "0x9b8efd8",
+     "name": "getCurrentSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 238,
-     "address": "0x9b8f11c"
+     "address": "0x9b8f11c",
+     "name": "getCurrentSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 239,
-     "address": "0x9b8f17c"
+     "address": "0x9b8f17c",
+     "name": "getCurrentUIRouter",
+     "evidence": "header"
     },
     {
      "slot": 240,
-     "address": "0x9b8f1dc"
+     "address": "0x9b8f1dc",
+     "name": "getCurrentUIRouter",
+     "evidence": "header"
     },
     {
      "slot": 241,
-     "address": "0x9b8f23c"
+     "address": "0x9b8f23c",
+     "name": "getOreUITelemetry",
+     "evidence": "header"
     },
     {
      "slot": 242,
-     "address": "0x9b8f244"
+     "address": "0x9b8f244",
+     "name": "prepareSceneFor",
+     "evidence": "header"
     },
     {
      "slot": 243,
-     "address": "0x9b8f3cc"
+     "address": "0x9b8f3cc",
+     "name": "getCachedScenes",
+     "evidence": "header"
     },
     {
      "slot": 244,
-     "address": "0x9b8f3d4"
+     "address": "0x9b8f3d4",
+     "name": "getScreenName",
+     "evidence": "header"
     },
     {
      "slot": 245,
-     "address": "0x9b8f504"
+     "address": "0x9b8f504",
+     "name": "getScreenTelemetry",
+     "evidence": "header"
     },
     {
      "slot": 246,
-     "address": "0x9b8f634"
+     "address": "0x9b8f634",
+     "name": "getTopSceneType",
+     "evidence": "header"
     },
     {
      "slot": 247,
-     "address": "0x9b8f798"
+     "address": "0x9b8f798",
+     "name": "getMobEffectsLayout",
+     "evidence": "header"
     },
     {
      "slot": 248,
-     "address": "0x9b8f7a0"
+     "address": "0x9b8f7a0",
+     "name": "emoticonifyText",
+     "evidence": "header"
     },
     {
      "slot": 249,
-     "address": "0x9b8f984"
+     "address": "0x9b8f984",
+     "name": "onMobEffectsChange",
+     "evidence": "header"
     },
     {
      "slot": 250,
-     "address": "0x9b8f9c0"
+     "address": "0x9b8f9c0",
+     "name": "setUISize",
+     "evidence": "header"
     },
     {
      "slot": 251,
-     "address": "0x9b8fb04"
+     "address": "0x9b8fb04",
+     "name": "forEachVisibleScreen",
+     "evidence": "header"
     },
     {
      "slot": 252,
-     "address": "0x9b8ff4c"
+     "address": "0x9b8ff4c",
+     "name": "forEachScreen",
+     "evidence": "header"
     },
     {
      "slot": 253,
-     "address": "0x9b901e0"
+     "address": "0x9b901e0",
+     "name": "forEachScreenConst",
+     "evidence": "header"
     },
     {
      "slot": 254,
-     "address": "0x9b913a8"
+     "address": "0x9b913a8",
+     "name": "updateSceneStack",
+     "evidence": "header"
     },
     {
      "slot": 255,
-     "address": "0x9b904a0"
+     "address": "0x9b904a0",
+     "name": "forEachAlwaysAcceptInputScreen",
+     "evidence": "header"
     },
     {
      "slot": 256,
-     "address": "0x9b9099c"
+     "address": "0x9b9099c",
+     "name": "forEachAlwaysAcceptInputScreenWithTop",
+     "evidence": "header"
     },
     {
      "slot": 257,
-     "address": "0x9b90e80"
+     "address": "0x9b90e80",
+     "name": "showPlayerProfile",
+     "evidence": "header"
     },
     {
      "slot": 258,
-     "address": "0x9b90f38"
+     "address": "0x9b90f38",
+     "name": "emoticonifyText",
+     "evidence": "header"
     },
     {
      "slot": 259,
-     "address": "0x9b91398"
+     "address": "0x9b91398",
+     "name": "isInGameInputEnabled",
+     "evidence": "header"
     },
     {
      "slot": 260,
-     "address": "0x9b913a0"
+     "address": "0x9b913a0",
+     "name": "setInGameInputEnabled",
+     "evidence": "header"
     },
     {
      "slot": 261,
-     "address": "0x9b8715c"
+     "address": "0x9b8715c",
+     "name": "getSafeZoneScale",
+     "evidence": "header"
     },
     {
      "slot": 262,
-     "address": "0x9b871d8"
+     "address": "0x9b871d8",
+     "name": "verifySkinApproval",
+     "evidence": "header"
     },
     {
      "slot": 263,
-     "address": "0x9b942f8"
+     "address": "0x9b942f8",
+     "name": "getCurrentInputMode",
+     "evidence": "header"
     },
     {
      "slot": 264,
-     "address": "0x9b94314"
+     "address": "0x9b94314",
+     "name": "isTouchGameplayAllowed",
+     "evidence": "header"
     },
     {
      "slot": 265,
-     "address": "0x9b94330"
+     "address": "0x9b94330",
+     "name": "getMinecraftInput",
+     "evidence": "header"
     },
     {
      "slot": 266,
-     "address": "0x9b94340"
+     "address": "0x9b94340",
+     "name": "getKeyboardManager",
+     "evidence": "header"
     },
     {
      "slot": 267,
-     "address": "0x9b94514"
+     "address": "0x9b94514",
+     "name": "setLastPointerLocation",
+     "evidence": "header"
     },
     {
      "slot": 268,
-     "address": "0x9b94bd0"
+     "address": "0x9b94bd0",
+     "name": "getLastPointerLocation",
+     "evidence": "header"
     },
     {
      "slot": 269,
-     "address": "0x9b94524"
+     "address": "0x9b94524",
+     "name": "clearTouchPointerLocations",
+     "evidence": "header"
     },
     {
      "slot": 270,
-     "address": "0x9b94558"
+     "address": "0x9b94558",
+     "name": "clearTouchPointerLocation",
+     "evidence": "header"
     },
     {
      "slot": 271,
-     "address": "0x9b9463c"
+     "address": "0x9b9463c",
+     "name": "updateControlOptionState",
+     "evidence": "header"
     },
     {
      "slot": 272,
-     "address": "0x9b94794"
+     "address": "0x9b94794",
+     "name": "clearActiveControlOptions",
+     "evidence": "header"
     },
     {
      "slot": 273,
-     "address": "0x9b947dc"
+     "address": "0x9b947dc",
+     "name": "getActiveControlOptions",
+     "evidence": "header"
     },
     {
      "slot": 274,
-     "address": "0x9b947e4"
+     "address": "0x9b947e4",
+     "name": "getActiveOptionIDs",
+     "evidence": "header"
     },
     {
      "slot": 275,
-     "address": "0x9b94a6c"
+     "address": "0x9b94a6c",
+     "name": "setNumberOfActiveConfigs",
+     "evidence": "header"
     },
     {
      "slot": 276,
-     "address": "0x9b94a74"
+     "address": "0x9b94a74",
+     "name": "getNumberOfActiveConfigs",
+     "evidence": "header"
     },
     {
      "slot": 277,
-     "address": "0x9b94a7c"
+     "address": "0x9b94a7c",
+     "name": "isNoConfigSelected",
+     "evidence": "header"
     },
     {
      "slot": 278,
-     "address": "0x9b94a8c"
+     "address": "0x9b94a8c",
+     "name": "setNumberOfEnabledConfigs",
+     "evidence": "header"
     },
     {
      "slot": 279,
-     "address": "0x9b94a94"
+     "address": "0x9b94a94",
+     "name": "getNumberOfEnabledConfigs",
+     "evidence": "header"
     },
     {
      "slot": 280,
-     "address": "0x9b94a9c"
+     "address": "0x9b94a9c",
+     "name": "setWYSIWYGState",
+     "evidence": "header"
     },
     {
      "slot": 281,
-     "address": "0x9b94aa4"
+     "address": "0x9b94aa4",
+     "name": "getWYSIWYGState",
+     "evidence": "header"
     },
     {
      "slot": 282,
-     "address": "0x9b94aac"
+     "address": "0x9b94aac",
+     "name": "setOtherConfigsExistInThisCategory",
+     "evidence": "header"
     },
     {
      "slot": 283,
-     "address": "0x9b94ab4"
+     "address": "0x9b94ab4",
+     "name": "getOtherConfigsExistInThisCategory",
+     "evidence": "header"
     },
     {
      "slot": 284,
-     "address": "0x9b94abc"
+     "address": "0x9b94abc",
+     "name": "updateTouchPointerLocation",
+     "evidence": "header"
     },
     {
      "slot": 285,
-     "address": "0x9b94be0"
+     "address": "0x9b94be0",
+     "name": "getTouchPointerLocation",
+     "evidence": "header"
     },
     {
      "slot": 286,
-     "address": "0x9b94c50"
+     "address": "0x9b94c50",
+     "name": "updateActionPointerId",
+     "evidence": "header"
     },
     {
      "slot": 287,
-     "address": "0x9b94c58"
+     "address": "0x9b94c58",
+     "name": "getActionPointerId",
+     "evidence": "header"
     },
     {
      "slot": 288,
-     "address": "0x9b91620"
+     "address": "0x9b91620",
+     "name": "shouldUseLastPointerLocationOnFocusChange",
+     "evidence": "header"
     },
     {
      "slot": 289,
-     "address": "0x9b94c60"
+     "address": "0x9b94c60",
+     "name": "currentScreenShouldStealMouse",
+     "evidence": "header"
     },
     {
      "slot": 290,
-     "address": "0x9b94c90"
+     "address": "0x9b94c90",
+     "name": "getInProgressBAI",
+     "evidence": "header"
     },
     {
      "slot": 291,
-     "address": "0x9b94ec4"
+     "address": "0x9b94ec4",
+     "name": "getPacketSender",
+     "evidence": "header"
     },
     {
      "slot": 292,
-     "address": "0x9b94ecc"
+     "address": "0x9b94ecc",
+     "name": "getClientNetworkSystem",
+     "evidence": "header"
     },
     {
      "slot": 293,
-     "address": "0x9b94edc"
+     "address": "0x9b94edc",
+     "name": "getClientNetworkSystem",
+     "evidence": "header"
     },
     {
      "slot": 294,
-     "address": "0x9b94f28"
+     "address": "0x9b94f28",
+     "name": "setMoveTurnInput",
+     "evidence": "header"
     },
     {
      "slot": 295,
-     "address": "0x9b94f50"
+     "address": "0x9b94f50",
+     "name": "setupPersistentControls",
+     "evidence": "header"
     },
     {
      "slot": 296,
-     "address": "0x9b94f84"
+     "address": "0x9b94f84",
+     "name": "resetPlayerMovement",
+     "evidence": "header"
     },
     {
      "slot": 297,
-     "address": "0x9b94ff0"
+     "address": "0x9b94ff0",
+     "name": "onClientInputInitComplete",
+     "evidence": "header"
     },
     {
      "slot": 298,
-     "address": "0x9b94eec"
+     "address": "0x9b94eec",
+     "name": "getGamepadCursorPosition",
+     "evidence": "header"
     },
     {
      "slot": 299,
-     "address": "0x9b94fa4"
+     "address": "0x9b94fa4",
+     "name": "setClientInputHandler",
+     "evidence": "header"
     },
     {
      "slot": 300,
-     "address": "0x9b94fe8"
+     "address": "0x9b94fe8",
+     "name": "getInput",
+     "evidence": "header"
     },
     {
      "slot": 301,
-     "address": "0x9b95450"
+     "address": "0x9b95450",
+     "name": "getControllerId",
+     "evidence": "header"
     },
     {
      "slot": 302,
-     "address": "0x9b95590"
+     "address": "0x9b95590",
+     "name": "hasConnectedController",
+     "evidence": "header"
     },
     {
      "slot": 303,
-     "address": "0x9b8a1dc"
+     "address": "0x9b8a1dc",
+     "name": "getClientSubId",
+     "evidence": "header"
     },
     {
      "slot": 304,
-     "address": "0x9b94348"
+     "address": "0x9b94348",
+     "name": "setSuspendInput",
+     "evidence": "header"
     },
     {
      "slot": 305,
-     "address": "0x9b94374"
+     "address": "0x9b94374",
+     "name": "setSuspendDirectionalInput",
+     "evidence": "header"
     },
     {
      "slot": 306,
-     "address": "0x9b943a0"
+     "address": "0x9b943a0",
+     "name": "setDisableInput",
+     "evidence": "header"
     },
     {
      "slot": 307,
-     "address": "0x9b943f4"
+     "address": "0x9b943f4",
+     "name": "grabMouse",
+     "evidence": "header"
     },
     {
      "slot": 308,
-     "address": "0x9b94438"
+     "address": "0x9b94438",
+     "name": "releaseMouse",
+     "evidence": "header"
     },
     {
      "slot": 309,
-     "address": "0x9b9447c"
+     "address": "0x9b9447c",
+     "name": "refocusMouse",
+     "evidence": "header"
     },
     {
      "slot": 310,
-     "address": "0x9b944c8"
+     "address": "0x9b944c8",
+     "name": "setMouseType",
+     "evidence": "header"
     },
     {
      "slot": 311,
-     "address": "0x9b94cb0"
+     "address": "0x9b94cb0",
+     "name": "resetBai",
+     "evidence": "header"
     },
     {
      "slot": 312,
-     "address": "0x9b94c98"
+     "address": "0x9b94c98",
+     "name": "clearInProgressBAI",
+     "evidence": "header"
     },
     {
      "slot": 313,
-     "address": "0x9b955b8"
+     "address": "0x9b955b8",
+     "name": "getSoundEngine",
+     "evidence": "header"
     },
     {
      "slot": 314,
-     "address": "0x9b956b0"
+     "address": "0x9b956b0",
+     "name": "getMusicManager",
+     "evidence": "header"
     },
     {
      "slot": 315,
-     "address": "0x9b956c0"
+     "address": "0x9b956c0",
+     "name": "getMusicManagerNonConst",
+     "evidence": "header"
     },
     {
      "slot": 316,
-     "address": "0x9b956d0"
+     "address": "0x9b956d0",
+     "name": "play",
+     "evidence": "header"
     },
     {
      "slot": 317,
-     "address": "0x9b956e0"
+     "address": "0x9b956e0",
+     "name": "playUI",
+     "evidence": "header"
     },
     {
      "slot": 318,
-     "address": "0x9b956f0"
+     "address": "0x9b956f0",
+     "name": "muteAudio",
+     "evidence": "header"
     },
     {
      "slot": 319,
-     "address": "0x9b9581c"
+     "address": "0x9b9581c",
+     "name": "unMuteAudio",
+     "evidence": "header"
     },
     {
      "slot": 320,
-     "address": "0x9b95948"
+     "address": "0x9b95948",
+     "name": "fadeOutMusic",
+     "evidence": "header"
     },
     {
      "slot": 321,
-     "address": "0x9bac2e0"
+     "address": "0x9bac2e0",
+     "name": "getTaskGroup",
+     "evidence": "header"
     },
     {
      "slot": 322,
-     "address": "0x9b95958"
+     "address": "0x9b95958",
+     "name": "onFullVanillaPackOnStack",
+     "evidence": "header"
     },
     {
      "slot": 323,
-     "address": "0x9b95964"
+     "address": "0x9b95964",
+     "name": "isFullVanillaPackOnStack",
+     "evidence": "header"
     },
     {
      "slot": 324,
-     "address": "0x9b9596c"
+     "address": "0x9b9596c",
+     "name": "onPlayerLoaded",
+     "evidence": "header"
     },
     {
      "slot": 325,
-     "address": "0x9b95984"
+     "address": "0x9b95984",
+     "name": "setClientGameMode",
+     "evidence": "header"
     },
     {
      "slot": 326,
-     "address": "0x9b95aac"
+     "address": "0x9b95aac",
+     "name": "resetToDefaultGameMode",
+     "evidence": "header"
     },
     {
      "slot": 327,
-     "address": "0x9b81ef0"
+     "address": "0x9b81ef0",
+     "name": "getGameConnectionListener",
+     "evidence": "header"
     },
     {
      "slot": 328,
-     "address": "0x9b81ef8"
+     "address": "0x9b81ef8",
+     "name": "connectToThirdPartyServer",
+     "evidence": "header"
     },
     {
      "slot": 329,
-     "address": "0x9b815a4"
+     "address": "0x9b815a4",
+     "name": "startExternalNetworkWorld",
+     "evidence": "header"
     },
     {
      "slot": 330,
-     "address": "0x9b81ec8"
+     "address": "0x9b81ec8",
+     "name": "isReadyToReconnect",
+     "evidence": "header"
     },
     {
      "slot": 331,
-     "address": "0x9b95bd0"
+     "address": "0x9b95bd0",
+     "name": "checkForPiracy",
+     "evidence": "header"
     },
     {
      "slot": 332,
-     "address": "0x9b95be0"
+     "address": "0x9b95be0",
+     "name": "updateChatFilterStatus",
+     "evidence": "header"
     },
     {
      "slot": 333,
-     "address": "0x9b96014"
+     "address": "0x9b96014",
+     "name": "updateControllerHandling",
+     "evidence": "header"
     },
     {
      "slot": 334,
-     "address": "0x9b96430"
+     "address": "0x9b96430",
+     "name": "setBehaviorCommandCallback",
+     "evidence": "header"
     },
     {
      "slot": 335,
-     "address": "0x9b96650"
+     "address": "0x9b96650",
+     "name": "setBehaviorCommandStatus",
+     "evidence": "header"
     },
     {
      "slot": 336,
-     "address": "0x9bac2e8"
+     "address": "0x9bac2e8",
+     "name": "setConnectGamepadScreenActive",
+     "evidence": "header"
     },
     {
      "slot": 337,
-     "address": "0x9b966c0"
+     "address": "0x9b966c0",
+     "name": "requestScreenshot",
+     "evidence": "header"
     },
     {
      "slot": 338,
-     "address": "0x9b966d0"
+     "address": "0x9b966d0",
+     "name": "getDevConsoleLogger",
+     "evidence": "header"
     },
     {
      "slot": 339,
-     "address": "0x9b966e0"
+     "address": "0x9b966e0",
+     "name": "requestImageFromUrl",
+     "evidence": "header"
     },
     {
      "slot": 340,
-     "address": "0x9b84a5c"
+     "address": "0x9b84a5c",
+     "name": "initializeRenderResources",
+     "evidence": "header"
     },
     {
      "slot": 341,
-     "address": "0x9b84c60"
+     "address": "0x9b84c60",
+     "name": "postInitRenderResources",
+     "evidence": "header"
     },
     {
      "slot": 342,
-     "address": "0x9b85004"
+     "address": "0x9b85004",
+     "name": "onAppSuspended",
+     "evidence": "header"
     },
     {
      "slot": 343,
-     "address": "0x9b850b4"
+     "address": "0x9b850b4",
+     "name": "onAppResumed",
+     "evidence": "header"
     },
     {
      "slot": 344,
-     "address": "0x9b850b8"
+     "address": "0x9b850b8",
+     "name": "onActiveResourcePacksChanged",
+     "evidence": "header"
     },
     {
      "slot": 345,
-     "address": "0x9b856d4"
+     "address": "0x9b856d4",
+     "name": "reloadEntityRenderers",
+     "evidence": "header"
     },
     {
      "slot": 346,
-     "address": "0x9b85c30"
+     "address": "0x9b85c30",
+     "name": "getBlockTessellator",
+     "evidence": "header"
     },
     {
      "slot": 347,
-     "address": "0x9b85c38"
+     "address": "0x9b85c38",
+     "name": "getBlockEntityRenderDispatcher",
+     "evidence": "header"
     },
     {
      "slot": 348,
-     "address": "0x9b85c40"
+     "address": "0x9b85c40",
+     "name": "getEntityRenderDispatcher",
+     "evidence": "header"
     },
     {
      "slot": 349,
-     "address": "0x9b85c6c"
+     "address": "0x9b85c6c",
+     "name": "getEntityBlockRenderer",
+     "evidence": "header"
     },
     {
      "slot": 350,
-     "address": "0x9b85c74"
+     "address": "0x9b85c74",
+     "name": "getItemInHandRenderer",
+     "evidence": "header"
     },
     {
      "slot": 351,
-     "address": "0x9b85c7c"
+     "address": "0x9b85c7c",
+     "name": "getItemRenderer",
+     "evidence": "header"
     },
     {
      "slot": 352,
-     "address": "0x9b85c84"
+     "address": "0x9b85c84",
+     "name": "getHudIconActorRenderer",
+     "evidence": "header"
     },
     {
      "slot": 353,
-     "address": "0x9b85c8c"
+     "address": "0x9b85c8c",
+     "name": "getSentMessageHistory",
+     "evidence": "header"
     },
     {
      "slot": 354,
-     "address": "0x9b85c94"
+     "address": "0x9b85c94",
+     "name": "getDevConsoleMessageHistory",
+     "evidence": "header"
     },
     {
      "slot": 355,
-     "address": "0x9b85c9c"
+     "address": "0x9b85c9c",
+     "name": "getProfanityContext",
+     "evidence": "header"
     },
     {
      "slot": 356,
-     "address": "0x9b85cac"
+     "address": "0x9b85cac",
+     "name": "initTTSClient",
+     "evidence": "header"
     },
     {
      "slot": 357,
-     "address": "0x9b861ac"
+     "address": "0x9b861ac",
+     "name": "getTTSClient",
+     "evidence": "header"
     },
     {
      "slot": 358,
-     "address": "0x9b861d8"
+     "address": "0x9b861d8",
+     "name": "getTTSClient",
+     "evidence": "header"
     },
     {
      "slot": 359,
-     "address": "0x9b86204"
+     "address": "0x9b86204",
+     "name": "getTTSEventManager",
+     "evidence": "header"
     },
     {
      "slot": 360,
-     "address": "0x9b86230"
+     "address": "0x9b86230",
+     "name": "addTTSMessage",
+     "evidence": "header"
     },
     {
      "slot": 361,
-     "address": "0x9b86258"
+     "address": "0x9b86258",
+     "name": "initCommands",
+     "evidence": "header"
     },
     {
      "slot": 362,
-     "address": "0x9b9688c"
+     "address": "0x9b9688c",
+     "name": "getUserId",
+     "evidence": "header"
     },
     {
      "slot": 363,
-     "address": "0x9b968b4"
+     "address": "0x9b968b4",
+     "name": "isPrimaryUser",
+     "evidence": "header"
     },
     {
      "slot": 364,
-     "address": "0x9b96abc"
+     "address": "0x9b96abc",
+     "name": "getServerConnectionTime",
+     "evidence": "header"
     },
     {
      "slot": 365,
-     "address": "0x9b96af8"
+     "address": "0x9b96af8",
+     "name": "setServerPingTime",
+     "evidence": "header"
     },
     {
      "slot": 366,
-     "address": "0x9b96b00"
+     "address": "0x9b96b00",
+     "name": "getServerPingTime",
+     "evidence": "header"
     },
     {
      "slot": 367,
-     "address": "0x9b968dc"
+     "address": "0x9b968dc",
+     "name": "setDefaultPlayscreenTab",
+     "evidence": "header"
     },
     {
      "slot": 368,
-     "address": "0x9b968e4"
+     "address": "0x9b968e4",
+     "name": "setClientInstanceState",
+     "evidence": "header"
     },
     {
      "slot": 369,
-     "address": "0x9b968f0"
+     "address": "0x9b968f0",
+     "name": "setUIEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 370,
-     "address": "0x9b96958"
+     "address": "0x9b96958",
+     "name": "getUIEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 371,
-     "address": "0x9b969c4"
+     "address": "0x9b969c4",
+     "name": "getEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 372,
-     "address": "0x9b96a20"
+     "address": "0x9b96a20",
+     "name": "getClientNetworkEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 373,
-     "address": "0x9b96a28"
+     "address": "0x9b96a28",
+     "name": "getClientScriptEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 374,
-     "address": "0x9b97ccc"
+     "address": "0x9b97ccc",
+     "name": "getNoBlockBreakUntil",
+     "evidence": "header"
     },
     {
      "slot": 375,
-     "address": "0x9b97cd4"
+     "address": "0x9b97cd4",
+     "name": "setNoBlockBreakUntil",
+     "evidence": "header"
     },
     {
      "slot": 376,
-     "address": "0x9b96a30"
+     "address": "0x9b96a30",
+     "name": "getGameModule",
+     "evidence": "header"
     },
     {
      "slot": 377,
-     "address": "0x9b96a38"
+     "address": "0x9b96a38",
+     "name": "setupStandardCommands",
+     "evidence": "header"
     },
     {
      "slot": 378,
-     "address": "0x9b96ab4"
+     "address": "0x9b96ab4",
+     "name": "getHitEventCoordinator",
+     "evidence": "header"
     },
     {
      "slot": 379,
-     "address": "0x9b97cdc"
+     "address": "0x9b97cdc",
+     "name": "getGameCallbacks",
+     "evidence": "header"
     },
     {
      "slot": 380,
-     "address": "0x9b836b4"
+     "address": "0x9b836b4",
+     "name": "setActiveFileStorageArea",
+     "evidence": "header"
     },
     {
      "slot": 381,
-     "address": "0x9b97ce4"
+     "address": "0x9b97ce4",
+     "name": "sendClientEnteredLevel",
+     "evidence": "header"
     },
     {
      "slot": 382,
-     "address": "0x9b980b8"
+     "address": "0x9b980b8",
+     "name": "getHitDetectSystem",
+     "evidence": "header"
     },
     {
      "slot": 383,
-     "address": "0x9b980c0"
+     "address": "0x9b980c0",
+     "name": "isPlaying",
+     "evidence": "header"
     },
     {
      "slot": 384,
-     "address": "0x9b98134"
+     "address": "0x9b98134",
+     "name": "getClientInstanceState",
+     "evidence": "header"
     },
     {
      "slot": 385,
-     "address": "0x9b9813c"
+     "address": "0x9b9813c",
+     "name": "getLatencyGraphDisplay",
+     "evidence": "header"
     },
     {
      "slot": 386,
-     "address": "0x9b99070"
+     "address": "0x9b99070",
+     "name": "getClientCapabilities",
+     "evidence": "header"
     },
     {
      "slot": 387,
-     "address": "0x9b96810"
+     "address": "0x9b96810",
+     "name": "calculateViewPortModifiers",
+     "evidence": "header"
     },
     {
      "slot": 388,
-     "address": "0x9bac2f4"
+     "address": "0x9bac2f4",
+     "name": "getWeakPtrToThis",
+     "evidence": "header"
     },
     {
      "slot": 389,
-     "address": "0x9b98144"
+     "address": "0x9b98144",
+     "name": "getClientRequirementVerifier",
+     "evidence": "header"
     },
     {
      "slot": 390,
-     "address": "0x9b9814c"
+     "address": "0x9b9814c",
+     "name": "getFogDefinitionRegistry",
+     "evidence": "header"
     },
     {
      "slot": 391,
-     "address": "0x9b981ac"
+     "address": "0x9b981ac",
+     "name": "getFogDefinitionRegistry",
+     "evidence": "header"
     },
     {
      "slot": 392,
-     "address": "0x9b9820c"
+     "address": "0x9b9820c",
+     "name": "getFogManager",
+     "evidence": "header"
     },
     {
      "slot": 393,
-     "address": "0x9b9826c"
+     "address": "0x9b9826c",
+     "name": "getFogManager",
+     "evidence": "header"
     },
     {
      "slot": 394,
-     "address": "0x9b982cc"
+     "address": "0x9b982cc",
+     "name": "getScreenLoadTimeTracker",
+     "evidence": "header"
     },
     {
      "slot": 395,
-     "address": "0x9b9832c"
+     "address": "0x9b9832c",
+     "name": "getItemRegistry",
+     "evidence": "header"
     },
     {
      "slot": 396,
-     "address": "0x9b9833c"
+     "address": "0x9b9833c",
+     "name": "getDisconnectionRequestHandler",
+     "evidence": "header"
     },
     {
      "slot": 397,
-     "address": "0x9b984d0"
+     "address": "0x9b984d0",
+     "name": "getRemoteServerTimeMs",
+     "evidence": "header"
     },
     {
      "slot": 398,
-     "address": "0x9b984d8"
+     "address": "0x9b984d8",
+     "name": "setRemoteServerTimeMs",
+     "evidence": "header"
     },
     {
      "slot": 399,
-     "address": "0x9b984e0"
+     "address": "0x9b984e0",
+     "name": "getRemoteServerNetworkTimeMs",
+     "evidence": "header"
     },
     {
      "slot": 400,
-     "address": "0x9b984e8"
+     "address": "0x9b984e8",
+     "name": "setRemoteServerNetworkTimeMs",
+     "evidence": "header"
     },
     {
      "slot": 401,
-     "address": "0x9b984f0"
+     "address": "0x9b984f0",
+     "name": "getGameClientScriptManager",
+     "evidence": "header"
     },
     {
      "slot": 402,
-     "address": "0x9b98548"
+     "address": "0x9b98548",
+     "name": "getScriptingEngine",
+     "evidence": "header"
     },
     {
      "slot": 403,
-     "address": "0x9b98558"
+     "address": "0x9b98558",
+     "name": "getWorldTransferAgent",
+     "evidence": "header"
     },
     {
      "slot": 404,
-     "address": "0x9b98568"
+     "address": "0x9b98568",
+     "name": "getPlayerReportHandler",
+     "evidence": "header"
     },
     {
      "slot": 405,
-     "address": "0x9b991a4"
+     "address": "0x9b991a4",
+     "name": "flagDisconnectionAndNotify",
+     "evidence": "header"
     },
     {
      "slot": 406,
-     "address": "0x9b992c4"
+     "address": "0x9b992c4",
+     "name": "flagDisconnectionAndNotifyWithParams",
+     "evidence": "header"
     },
     {
      "slot": 407,
-     "address": "0x9b99570"
+     "address": "0x9b99570",
+     "name": "disconnectSubClient",
+     "evidence": "header"
     },
     {
      "slot": 408,
-     "address": "0x9b985d8"
+     "address": "0x9b985d8",
+     "name": "setClientUpdateAndRenderThrottling",
+     "evidence": "header"
     },
     {
      "slot": 409,
-     "address": "0x9b985e8"
+     "address": "0x9b985e8",
+     "name": "isClientUpdateAndRenderThrottlingEnabled",
+     "evidence": "header"
     },
     {
      "slot": 410,
-     "address": "0x9b98638"
+     "address": "0x9b98638",
+     "name": "getClientUpdateAndRenderThrottlingThreshold",
+     "evidence": "header"
     },
     {
      "slot": 411,
-     "address": "0x9b98640"
+     "address": "0x9b98640",
+     "name": "getClientUpdateAndRenderThrottlingScalar",
+     "evidence": "header"
     },
     {
      "slot": 412,
-     "address": "0x9b98648"
+     "address": "0x9b98648",
+     "name": "isUserBanned",
+     "evidence": "header"
     },
     {
      "slot": 413,
-     "address": "0x9b98850"
+     "address": "0x9b98850",
+     "name": "setupPauseManagers",
+     "evidence": "header"
     },
     {
      "slot": 414,
-     "address": "0x9b98808"
+     "address": "0x9b98808",
+     "name": "isEligibleForPauseFeature",
+     "evidence": "header"
     },
     {
      "slot": 415,
-     "address": "0x9b98ce0"
+     "address": "0x9b98ce0",
+     "name": "requestInGamePause",
+     "evidence": "header"
     },
     {
      "slot": 416,
-     "address": "0x9b98d5c"
+     "address": "0x9b98d5c",
+     "name": "openContentLogHistory",
+     "evidence": "header"
     },
     {
      "slot": 417,
-     "address": "0x9b99078"
+     "address": "0x9b99078",
+     "name": "getGameUpdateDurationInSeconds",
+     "evidence": "header"
     },
     {
      "slot": 418,
-     "address": "0x9b99088"
+     "address": "0x9b99088",
+     "name": "getConnectionContextInfo",
+     "evidence": "header"
     },
     {
      "slot": 419,
-     "address": "0x9b985c8"
+     "address": "0x9b985c8",
+     "name": "getLinkedAssetValidator",
+     "evidence": "header"
     },
     {
      "slot": 420,
