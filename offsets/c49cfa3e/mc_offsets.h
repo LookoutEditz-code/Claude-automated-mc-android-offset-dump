@@ -268,8 +268,8 @@ constexpr int getExitTipSlot = 30; constexpr uintptr_t getExitTip = 0xf56fdfc; /
 constexpr int loadSlot = 82; constexpr uintptr_t load = 0xf57c88c; // string
 constexpr int getDebugTextSlot = 112; constexpr uintptr_t getDebugText = 0xf58b34c; // likely
 constexpr int getInteractionSlot = 117; constexpr uintptr_t getInteraction = 0xf58d1f4; // likely
-constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xf5669b4; // string
-constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0xf5675d0; // string
+// WRONG (see player_android_names.json): constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xf5669b4; // string
+// WRONG (see player_android_names.json): constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0xf5675d0; // string
 }
 
 namespace LocalPlayer {
@@ -277,8 +277,8 @@ constexpr uintptr_t vtable = 0x13ba10b8;
 constexpr int normalTickSlot = 25; constexpr uintptr_t normalTick = 0xa4d327c; // aligned
 constexpr int startRidingSlot = 28; constexpr uintptr_t startRiding = 0xa4dbae8; // aligned
 constexpr int getExitTipSlot = 30; constexpr uintptr_t getExitTip = 0xf56fdfc; // string
-constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xa4d541c; // string
-constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0xa4d5368; // string
+// WRONG (see player_android_names.json): constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xa4d541c; // string
+// WRONG (see player_android_names.json): constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0xa4d5368; // string
 constexpr int prepareRegionSlot = 175; constexpr uintptr_t prepareRegion = 0xa4d623c; // aligned
 constexpr int destroyRegionSlot = 176; constexpr uintptr_t destroyRegion = 0xa4d632c; // aligned
 constexpr int suspendRegionSlot = 177; constexpr uintptr_t suspendRegion = 0xa4d6304; // aligned

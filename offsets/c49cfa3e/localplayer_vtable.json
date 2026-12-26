@@ -2,1864 +2,1730 @@
  {
   "slot": 0,
   "address": "0xf2b10a0",
-  "guesses": [
-   "Actor::reloadHardcoded"
-  ]
+  "name": "outOfWorld",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 1,
   "address": "0xfbfd474",
-  "guesses": [
-   "Actor::reloadHardcoded",
-   "Actor::reloadHardcodedClient"
-  ]
+  "name": "reloadHardcoded",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 2,
   "address": "0xa4d1844",
-  "guesses": [
-   "Actor::reloadHardcodedClient",
-   "Actor::initializeComponents"
-  ]
+  "name": "reloadHardcodedClient",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 3,
   "address": "0xfbfcf64",
-  "guesses": [
-   "Actor::initializeComponents",
-   "Actor::reloadComponents"
-  ]
+  "name": "initializeComponents",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 4,
   "address": "0xf564680",
-  "guesses": [
-   "Actor::reloadComponents",
-   "Actor::_serverInitItemStackIds"
-  ]
+  "name": "reloadComponents",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 5,
   "address": "0xfc1adb4",
-  "guesses": [
-   "Actor::_serverInitItemStackIds",
-   "Actor::_doInitialMove"
-  ]
+  "name": "_serverInitItemStackIds",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 6,
   "address": "0xf2b8c48",
-  "guesses": [
-   "Actor::_doInitialMove",
-   "Actor::hasComponent"
-  ]
+  "name": "_doInitialMove",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 7,
   "address": "0xf2a9944",
-  "guesses": [
-   "Actor::hasComponent",
-   "Actor::~Actor"
-  ]
+  "name": "hasComponent",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 8,
   "address": "0xa4d1b6c",
-  "guesses": [
-   "Actor::~Actor",
-   "Actor::~Actor_deleting"
-  ]
+  "name": "~Actor",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 9,
   "address": "0xa4d1fd4",
-  "guesses": [
-   "Actor::~Actor_deleting",
-   "Actor::resetUserPos"
-  ]
+  "name": "~Actor_deleting",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 10,
   "address": "0xa4d5cc8",
-  "guesses": [
-   "Actor::resetUserPos",
-   "Actor::getOwnerEntityType"
-  ]
+  "name": "resetUserPos",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 11,
   "address": "0xf581a10",
-  "guesses": [
-   "Actor::getOwnerEntityType",
-   "Actor::remove"
-  ]
+  "name": "getOwnerEntityType",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 12,
   "address": "0xfc11730",
-  "guesses": [
-   "Actor::remove",
-   "Actor::getFiringPos"
-  ]
+  "name": "remove",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 13,
   "address": "0xf56ac98",
-  "guesses": [
-   "Actor::getFiringPos",
-   "Actor::getInterpolatedBodyRot"
-  ]
+  "name": "getFiringPos",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 14,
   "address": "0xf2b87fc",
-  "guesses": [
-   "Actor::getInterpolatedBodyRot",
-   "Actor::getInterpolatedHeadRot"
-  ]
+  "name": "getInterpolatedBodyRot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 15,
   "address": "0xf2b88d0",
-  "guesses": [
-   "Actor::getInterpolatedHeadRot",
-   "Actor::getInterpolatedBodyYaw"
-  ]
+  "name": "getInterpolatedHeadRot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 16,
   "address": "0xf2b8900",
-  "guesses": [
-   "Actor::getInterpolatedBodyYaw",
-   "Actor::getYawSpeedInDegreesPerSecond"
-  ]
+  "name": "getInterpolatedBodyYaw",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 17,
   "address": "0xf2b22e8",
-  "guesses": [
-   "Actor::getYawSpeedInDegreesPerSecond",
-   "Actor::getInterpolatedRidingOffset"
-  ]
+  "name": "getYawSpeedInDegreesPerSecond",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 18,
   "address": "0xfc14f34",
-  "guesses": [
-   "Actor::getInterpolatedRidingOffset"
-  ]
+  "name": "getInterpolatedRidingOffset",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 19,
   "address": "0xfc05298",
-  "guesses": [
-   "Actor::getInterpolatedRidingOffset",
-   "Actor::isFireImmune"
-  ]
+  "name": "isFireImmune",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 20,
   "address": "0xf2b7074",
-  "guesses": [
-   "Actor::isFireImmune",
-   "Actor::blockedByShield"
-  ]
+  "name": "blockedByShield",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 21,
   "address": "0xf58ea44",
-  "guesses": [
-   "Actor::blockedByShield",
-   "Actor::canDisableShield"
-  ]
+  "name": "canDisableShield",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 22,
   "address": "0xa4d5cec",
-  "guesses": [
-   "Actor::canDisableShield",
-   "Actor::teleportTo"
-  ]
+  "name": "teleportTo",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 23,
   "address": "0xf577b9c",
-  "guesses": [
-   "Actor::teleportTo",
-   "Actor::lerpMotion"
-  ]
+  "name": "lerpMotion",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 24,
   "address": "0xfc173ec",
-  "guesses": [
-   "Actor::lerpMotion",
-   "Actor::tryCreateAddActorPacket"
-  ]
+  "name": "tryCreateAddActorPacket",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 25,
   "address": "0xa4d327c",
   "name": "normalTick",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Actor"
  },
  {
   "slot": 26,
   "address": "0xf2aa654",
   "name": "baseTick",
   "declaredIn": "Actor",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 27,
   "address": "0xfc14f64",
   "name": "passengerTick",
   "declaredIn": "Actor",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 28,
   "address": "0xa4dbae8",
   "name": "startRiding",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Actor"
  },
  {
   "slot": 29,
   "address": "0xf2b0b8c",
   "name": "addPassenger",
   "declaredIn": "Actor",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 30,
   "address": "0xf56fdfc",
   "name": "getExitTip",
-  "evidence": "string"
+  "evidence": "android header order",
+  "declaredIn": "Actor"
  },
  {
   "slot": 31,
   "address": "0xf5703e4",
-  "guesses": [
-   "Actor::getEntityLocNameString",
-   "Actor::isInvisible"
-  ]
+  "name": "getEntityLocNameString",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 32,
   "address": "0xf5813c0",
-  "guesses": [
-   "Actor::isInvisible",
-   "Actor::canShowNameTag"
-  ]
+  "name": "isInvisible",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 33,
   "address": "0xf58153c",
-  "guesses": [
-   "Actor::canShowNameTag",
-   "Actor::getNameTagTextColor"
-  ]
+  "name": "canShowNameTag",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 34,
   "address": "0xfc197a8",
-  "guesses": [
-   "Actor::getNameTagTextColor",
-   "Actor::getShadowRadius"
-  ]
+  "name": "getNameTagTextColor",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 35,
   "address": "0xfc0b0e4",
-  "guesses": [
-   "Actor::getShadowRadius",
-   "Actor::getHeadLookVector"
-  ]
+  "name": "getShadowRadius",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 36,
   "address": "0xa4e1d70",
-  "guesses": [
-   "Actor::getHeadLookVector",
-   "Actor::canInteractWithOtherEntitiesInGame"
-  ]
+  "name": "getHeadLookVector",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 37,
   "address": "0xfc1b0f8",
-  "guesses": [
-   "Actor::canInteractWithOtherEntitiesInGame",
-   "Actor::getBrightness"
-  ]
+  "name": "canInteractWithOtherEntitiesInGame",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 38,
   "address": "0xf56ae14",
-  "guesses": [
-   "Actor::getBrightness",
-   "Actor::playerTouch"
-  ]
+  "name": "getBrightness",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 39,
   "address": "0xf573fc4",
-  "guesses": [
-   "Actor::playerTouch",
-   "Actor::isImmobile"
-  ]
+  "name": "playerTouch",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 40,
   "address": "0xfc05580",
-  "guesses": [
-   "Actor::isImmobile",
-   "Actor::isSilentObserver"
-  ]
+  "name": "isImmobile",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 41,
   "address": "0xfc12424",
-  "guesses": [
-   "Actor::isSilentObserver",
-   "Actor::isSleeping"
-  ]
+  "name": "isSilentObserver",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 42,
   "address": "0xfbfeb18",
-  "guesses": [
-   "Actor::isSleeping",
-   "Actor::setSleeping"
-  ]
+  "name": "isSleeping",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 43,
   "address": "0xfbfebbc",
-  "guesses": [
-   "Actor::setSleeping",
-   "Actor::setSneaking"
-  ]
+  "name": "setSleeping",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 44,
   "address": "0xa4d5ecc",
-  "guesses": [
-   "Actor::setSneaking",
-   "Actor::isBlocking"
-  ]
+  "name": "setSneaking",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 45,
   "address": "0xfc04e0c",
-  "guesses": [
-   "Actor::isBlocking",
-   "Actor::isDamageBlocked"
-  ]
+  "name": "isBlocking",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 46,
   "address": "0xfc0501c",
-  "guesses": [
-   "Actor::isDamageBlocked",
-   "Actor::isAlive"
-  ]
+  "name": "isDamageBlocked",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 47,
   "address": "0xf2b0348",
-  "guesses": [
-   "Actor::isAlive",
-   "Actor::isOnFire"
-  ]
+  "name": "isAlive",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 48,
   "address": "0xf58131c",
-  "guesses": [
-   "Actor::isOnFire",
-   "Actor::isSurfaceMob"
-  ]
+  "name": "isOnFire",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 49,
   "address": "0xf2b8498",
-  "guesses": [
-   "Actor::isSurfaceMob",
-   "Actor::isTargetable"
-  ]
+  "name": "isSurfaceMob",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 50,
   "address": "0xf5773e4",
-  "guesses": [
-   "Actor::isTargetable",
-   "Actor::setTarget"
-  ]
+  "name": "isTargetable",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 51,
   "address": "0xf2b7158",
-  "guesses": [
-   "Actor::setTarget",
-   "Actor::isValidTarget"
-  ]
+  "name": "setTarget",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 52,
   "address": "0xf5688d8",
-  "guesses": [
-   "Actor::isValidTarget",
-   "Actor::attack"
-  ]
+  "name": "isValidTarget",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 53,
   "address": "0xfc0c2ac",
-  "guesses": [
-   "Actor::attack",
-   "Actor::performRangedAttack"
-  ]
+  "name": "attack",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 54,
   "address": "0xf568a74",
-  "guesses": [
-   "Actor::performRangedAttack",
-   "Actor::setOwner"
-  ]
+  "name": "performRangedAttack",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 55,
   "address": "0xf568fdc",
-  "guesses": [
-   "Actor::setOwner"
-  ]
+  "name": "setOwner",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 56,
   "address": "0xf569094",
-  "guesses": [
-   "Actor::setOwner",
-   "Actor::setSitting"
-  ]
+  "name": "setSitting",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 57,
   "address": "0xf574b50",
-  "guesses": [
-   "Actor::setSitting",
-   "Actor::onTame"
-  ]
+  "name": "onTame",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 58,
   "address": "0xf574b54",
-  "guesses": [
-   "Actor::onTame",
-   "Actor::onFailedTame"
-  ]
+  "name": "onFailedTame",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 59,
   "address": "0xf57505c",
-  "guesses": [
-   "Actor::onFailedTame",
-   "Actor::setStanding"
-  ]
+  "name": "setStanding",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 60,
   "address": "0xf2b8bd8",
-  "guesses": [
-   "Actor::setStanding",
-   "Actor::canPowerJump"
-  ]
+  "name": "canPowerJump",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 61,
   "address": "0xf575250",
-  "guesses": [
-   "Actor::canPowerJump",
-   "Actor::isEnchanted"
-  ]
+  "name": "isEnchanted",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 62,
   "address": "0xf577174",
-  "guesses": [
-   "Actor::isEnchanted",
-   "Actor::playAmbientSound"
-  ]
+  "name": "playAmbientSound",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 63,
   "address": "0xf577250",
-  "guesses": [
-   "Actor::playAmbientSound",
-   "Actor::getAmbientSound"
-  ]
+  "name": "getAmbientSound",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 64,
   "address": "0xfc169a4",
-  "guesses": [
-   "Actor::getAmbientSound",
-   "Actor::isInvulnerableTo"
-  ]
+  "name": "isInvulnerableTo",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 65,
   "address": "0xf2b7544",
-  "guesses": [
-   "Actor::isInvulnerableTo",
-   "Actor::getBlockDamageCause"
-  ]
+  "name": "getBlockDamageCause",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 66,
   "address": "0xf2ab374",
-  "guesses": [
-   "Actor::getBlockDamageCause",
-   "Actor::doFireHurt"
-  ]
+  "name": "doFireHurt",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 67,
   "address": "0xf5749e8",
-  "guesses": [
-   "Actor::doFireHurt",
-   "Actor::onLightningHit"
-  ]
+  "name": "onLightningHit",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 68,
   "address": "0xfc04290",
-  "guesses": [
-   "Actor::onLightningHit",
-   "Actor::feed"
-  ]
+  "name": "feed",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 69,
   "address": "0xa4dce1c",
-  "guesses": [
-   "Actor::feed",
-   "Actor::handleEntityEvent"
-  ]
+  "name": "handleEntityEvent",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 70,
   "address": "0xfc1ae90",
-  "guesses": [
-   "Actor::handleEntityEvent",
-   "Actor::getActorRendererId"
-  ]
+  "name": "getActorRendererId",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 71,
   "address": "0xf580c8c",
-  "guesses": [
-   "Actor::getActorRendererId",
-   "Actor::despawn"
-  ]
+  "name": "despawn",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 72,
   "address": "0xa4db8e8",
-  "guesses": [
-   "Actor::despawn",
-   "Actor::setArmor"
-  ]
+  "name": "setArmor",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 73,
   "address": "0xf2b48f8",
-  "guesses": [
-   "Actor::setArmor",
-   "Actor::getArmorMaterialTypeInSlot"
-  ]
+  "name": "getArmorMaterialTypeInSlot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 74,
   "address": "0xf2b49b8",
-  "guesses": [
-   "Actor::getArmorMaterialTypeInSlot",
-   "Actor::getArmorTextureIndexInSlot"
-  ]
+  "name": "getArmorTextureIndexInSlot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 75,
   "address": "0xf2b4a9c",
-  "guesses": [
-   "Actor::getArmorTextureIndexInSlot",
-   "Actor::getArmorColorInSlot"
-  ]
+  "name": "getArmorColorInSlot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 76,
   "address": "0xf2b3e04",
-  "guesses": [
-   "Actor::getArmorColorInSlot",
-   "Actor::setEquippedSlot"
-  ]
+  "name": "setEquippedSlot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 77,
   "address": "0xfc11354",
-  "guesses": [
-   "Actor::setEquippedSlot",
-   "Actor::setCarriedItem"
-  ]
+  "name": "setCarriedItem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 78,
   "address": "0xfc1134c",
-  "guesses": [
-   "Actor::setCarriedItem",
-   "Actor::getCarriedItem"
-  ]
+  "name": "getCarriedItem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 79,
   "address": "0xa4db80c",
-  "guesses": [
-   "Actor::getCarriedItem",
-   "Actor::setOffhandSlot"
-  ]
+  "name": "setOffhandSlot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 80,
   "address": "0xfc17d54",
-  "guesses": [
-   "Actor::setOffhandSlot",
-   "Actor::getEquippedTotem"
-  ]
+  "name": "getEquippedTotem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 81,
   "address": "0xfc17e08",
-  "guesses": [
-   "Actor::getEquippedTotem",
-   "Actor::consumeTotem"
-  ]
+  "name": "consumeTotem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 82,
   "address": "0xf57c88c",
-  "guesses": [
-   "Actor::consumeTotem",
-   "Actor::load"
-  ]
+  "name": "load",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 83,
   "address": "0xf580b70",
-  "guesses": [
-   "Actor::load",
-   "Actor::queryEntityRenderer"
-  ]
+  "name": "queryEntityRenderer",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 84,
   "address": "0xf581a08",
-  "guesses": [
-   "Actor::queryEntityRenderer",
-   "Actor::getSourceUniqueID"
-  ]
+  "name": "getSourceUniqueID",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 85,
   "address": "0xf583b44",
-  "guesses": [
-   "Actor::getSourceUniqueID",
-   "Actor::getLiquidAABB"
-  ]
+  "name": "getLiquidAABB",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 86,
   "address": "0xa4d7f80",
-  "guesses": [
-   "Actor::getLiquidAABB"
-  ]
+  "name": "handleInsidePortal",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 87,
   "address": "0xfbfeab8",
-  "guesses": [
-   "Actor::getLiquidAABB",
-   "Actor::handleInsidePortal"
-  ]
+  "name": "canChangeDimensionsUsingPortal",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 88,
   "address": "0xa4dac1c",
-  "guesses": [
-   "Actor::handleInsidePortal",
-   "Actor::canChangeDimensionsUsingPortal"
-  ]
+  "name": "changeDimension",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 89,
   "address": "0xa4dac20",
   "name": "changeDimension",
-  "evidence": "BedrockTools signature"
+  "evidence": "android header order",
+  "declaredIn": "Actor"
  },
  {
   "slot": 90,
   "address": "0xa4db5d0",
-  "guesses": [
-   "Actor::changeDimension",
-   "Actor::getControllingPlayer"
-  ]
+  "name": "getControllingPlayer",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 91,
   "address": "0xfc1b6c8",
-  "guesses": [
-   "Actor::getControllingPlayer",
-   "Actor::causeFallDamageToActor"
-  ]
+  "name": "causeFallDamageToActor",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 92,
   "address": "0xfc00a94",
-  "guesses": [
-   "Actor::causeFallDamageToActor",
-   "Actor::onSynchedDataUpdate"
-  ]
+  "name": "onSynchedDataUpdate",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 93,
   "address": "0xfc19b40",
-  "guesses": [
-   "Actor::onSynchedDataUpdate",
-   "Actor::canAddPassenger"
-  ]
+  "name": "canAddPassenger",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 94,
   "address": "0xf582f8c",
-  "guesses": [
-   "Actor::canAddPassenger",
-   "Actor::canPickupItem"
-  ]
+  "name": "canPickupItem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 95,
   "address": "0xfc188fc",
-  "guesses": [
-   "Actor::canPickupItem",
-   "Actor::canBePulledIntoVehicle"
-  ]
+  "name": "canBePulledIntoVehicle",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 96,
   "address": "0xf2b7030",
-  "guesses": [
-   "Actor::canBePulledIntoVehicle",
-   "Actor::inCaravan"
-  ]
+  "name": "inCaravan",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 97,
   "address": "0xa4e1d74",
-  "guesses": [
-   "Actor::inCaravan",
-   "Actor::sendMotionPacketIfNeeded"
-  ]
+  "name": "sendMotionPacketIfNeeded",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 98,
   "address": "0xf5833d8",
-  "guesses": [
-   "Actor::sendMotionPacketIfNeeded",
-   "Actor::canSynchronizeNewEntity"
-  ]
+  "name": "canSynchronizeNewEntity",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 99,
   "address": "0xfc182fc",
-  "guesses": [
-   "Actor::canSynchronizeNewEntity",
-   "Actor::startSwimming"
-  ]
+  "name": "startSwimming",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 100,
   "address": "0xfc18328",
-  "guesses": [
-   "Actor::startSwimming",
-   "Actor::stopSwimming"
-  ]
+  "name": "stopSwimming",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 101,
   "address": "0xf2b8144",
-  "guesses": [
-   "Actor::stopSwimming",
-   "Actor::buildDebugInfo"
-  ]
+  "name": "buildDebugInfo",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 102,
   "address": "0xfc07018",
-  "guesses": [
-   "Actor::buildDebugInfo",
-   "Actor::getCommandPermissionLevel"
-  ]
+  "name": "getCommandPermissionLevel",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 103,
   "address": "0xf2b4b6c",
-  "guesses": [
-   "Actor::getCommandPermissionLevel",
-   "Actor::getDeathTime"
-  ]
+  "name": "getDeathTime",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 104,
   "address": "0xf589c48",
-  "guesses": [
-   "Actor::getDeathTime",
-   "Actor::canBeAffected"
-  ]
+  "name": "canBeAffected",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 105,
   "address": "0xf589ec4",
-  "guesses": [
-   "Actor::canBeAffected",
-   "Actor::canBeAffectedByArrow"
-  ]
+  "name": "canBeAffectedByArrow",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 106,
   "address": "0xa4dca18",
-  "guesses": [
-   "Actor::canBeAffectedByArrow",
-   "Actor::onEffectRemoved"
-  ]
+  "name": "onEffectRemoved",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 107,
   "address": "0xfc1b114",
-  "guesses": [
-   "Actor::onEffectRemoved",
-   "Actor::canObstructSpawningAndBlockPlacement"
-  ]
+  "name": "canObstructSpawningAndBlockPlacement",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 108,
   "address": "0xfc1adc0",
-  "guesses": [
-   "Actor::canObstructSpawningAndBlockPlacement",
-   "Actor::getAnimationComponent"
-  ]
+  "name": "getAnimationComponent",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 109,
   "address": "0xf58b154",
-  "guesses": [
-   "Actor::getAnimationComponent",
-   "Actor::openContainerComponent"
-  ]
+  "name": "openContainerComponent",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 110,
   "address": "0xa4d5d64",
   "name": "swing",
-  "evidence": "BedrockTools signature"
+  "evidence": "android header order",
+  "declaredIn": "Actor"
  },
  {
   "slot": 111,
   "address": "0xfc0493c",
-  "guesses": [
-   "Actor::useItem",
-   "Actor::getAnimationComponent"
-  ]
+  "name": "useItem",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 112,
   "address": "0xf58b34c",
-  "guesses": [
-   "Actor::getDebugText",
-   "Actor::openContainerComponent"
-  ]
+  "name": "getDebugText",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 113,
   "address": "0xfbfdc6c",
-  "guesses": [
-   "Actor::getMapDecorationRotation",
-   "Actor::swing"
-  ]
+  "name": "getMapDecorationRotation",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 114,
   "address": "0xf58c1cc",
-  "guesses": [
-   "Actor::getPassengerYRotation",
-   "Actor::useItem"
-  ]
+  "name": "getPassengerYRotation",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 115,
   "address": "0xfc06f28",
-  "guesses": [
-   "Actor::add",
-   "Actor::getDebugText"
-  ]
+  "name": "add",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 116,
   "address": "0xfc10da4",
-  "guesses": [
-   "Actor::drop",
-   "Actor::getMapDecorationRotation"
-  ]
+  "name": "drop",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 117,
   "address": "0xf58d1f4",
-  "guesses": [
-   "Actor::drop",
-   "Actor::getPassengerYRotation"
-  ]
+  "name": "getInteraction",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 118,
   "address": "0xf569c84",
-  "guesses": [
-   "Actor::getInteraction",
-   "Actor::add"
-  ]
+  "name": "canDestroyBlock",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 119,
   "address": "0xa4e1d78",
-  "guesses": [
-   "Actor::canDestroyBlock",
-   "Actor::drop"
-  ]
+  "name": "setAuxValue",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 120,
   "address": "0xf2b8c3c",
-  "guesses": [
-   "Actor::setAuxValue",
-   "Actor::drop"
-  ]
+  "name": "renderDebugServerState",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 121,
   "address": "0xf2aca94",
-  "guesses": [
-   "Actor::renderDebugServerState",
-   "Actor::getInteraction"
-  ]
+  "name": "kill",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 122,
   "address": "0xa4db718",
-  "guesses": [
-   "Actor::kill",
-   "Actor::canDestroyBlock"
-  ]
+  "name": "die",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 123,
   "address": "0xfc112a0",
-  "guesses": [
-   "Actor::die",
-   "Actor::setAuxValue"
-  ]
+  "name": "shouldDropDeathLoot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 124,
   "address": "0xa4dd5bc",
-  "guesses": [
-   "Actor::shouldDropDeathLoot",
-   "Actor::renderDebugServerState"
-  ]
+  "name": "applySnapshot",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 125,
   "address": "0xf584350",
-  "guesses": [
-   "Actor::applySnapshot",
-   "Actor::kill"
-  ]
+  "name": "onPush",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 126,
   "address": "0xfc1b4f0",
-  "guesses": [
-   "Actor::onPush",
-   "Actor::die"
-  ]
+  "name": "getLastDeathPos",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 127,
   "address": "0xfc1b548",
-  "guesses": [
-   "Actor::getLastDeathPos",
-   "Actor::shouldDropDeathLoot"
-  ]
+  "name": "getLastDeathDimension",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 128,
   "address": "0xfc1b598",
-  "guesses": [
-   "Actor::getLastDeathDimension",
-   "Actor::applySnapshot"
-  ]
+  "name": "hasDiedBefore",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 129,
   "address": "0xfc1b5c0",
-  "guesses": [
-   "Actor::hasDiedBefore",
-   "Actor::onPush"
-  ]
+  "name": "doEnterWaterSplashEffect",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 130,
   "address": "0xfc1b630",
-  "guesses": [
-   "Actor::doEnterWaterSplashEffect",
-   "Actor::getLastDeathPos"
-  ]
+  "name": "doExitWaterSplashEffect",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 131,
   "address": "0xf583cc4",
-  "guesses": [
-   "Actor::doExitWaterSplashEffect",
-   "Actor::getLastDeathDimension"
-  ]
+  "name": "doWaterSplashEffect",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 132,
   "address": "0xf569870",
-  "guesses": [
-   "Actor::doWaterSplashEffect",
-   "Actor::hasDiedBefore"
-  ]
+  "name": "_shouldProvideFeedbackOnHandContainerItemSet",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 133,
   "address": "0xf569b3c",
-  "guesses": [
-   "Actor::_shouldProvideFeedbackOnHandContainerItemSet",
-   "Actor::doEnterWaterSplashEffect"
-  ]
+  "name": "_shouldProvideFeedbackOnArmorSet",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 134,
   "address": "0xf569c78",
-  "guesses": [
-   "Actor::_shouldProvideFeedbackOnArmorSet",
-   "Actor::doExitWaterSplashEffect"
-  ]
+  "name": "_hurt",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 135,
   "address": "0xf569c80",
-  "guesses": [
-   "Actor::_hurt",
-   "Actor::doWaterSplashEffect"
-  ]
+  "name": "readAdditionalSaveData",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 136,
   "address": "0xfc18010",
-  "guesses": [
-   "Actor::readAdditionalSaveData",
-   "Actor::_shouldProvideFeedbackOnHandContainerItemSet"
-  ]
+  "name": "addAdditionalSaveData",
+  "declaredIn": "Actor",
+  "evidence": "android header order"
  },
  {
   "slot": 137,
   "address": "0xfc18024",
-  "guesses": [
-   "Actor::addAdditionalSaveData",
-   "Actor::_shouldProvideFeedbackOnArmorSet"
-  ]
+  "name": "knockback",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 138,
   "address": "0xa4d5458",
-  "guesses": [
-   "Mob::knockback",
-   "Actor::_hurt"
-  ]
+  "name": "spawnAnim",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 139,
   "address": "0xa4d541c",
-  "name": "readAdditionalSaveData",
-  "evidence": "string"
+  "name": "setSprinting",
+  "evidence": "android header order",
+  "declaredIn": "Mob"
  },
  {
   "slot": 140,
   "address": "0xa4d5368",
-  "name": "addAdditionalSaveData",
-  "evidence": "string"
+  "name": "getSpeed",
+  "evidence": "android header order",
+  "declaredIn": "Mob"
  },
  {
   "slot": 141,
   "address": "0xf570640",
-  "guesses": [
-   "Mob::knockback",
-   "Mob::aiStep"
-  ]
+  "name": "setSpeed",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 142,
   "address": "0xf2ac5d0",
-  "guesses": [
-   "Mob::spawnAnim",
-   "Mob::pushActors"
-  ]
+  "name": "hurtEffects",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 143,
   "address": "0xa4d5fec",
-  "guesses": [
-   "Mob::setSprinting",
-   "Mob::checkSpawnRules"
-  ]
+  "name": "damageCarriedItemOnAttack",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 144,
   "address": "0xfbfe050",
-  "guesses": [
-   "Mob::getSpeed",
-   "Mob::checkSpawnObstruction"
-  ]
+  "name": "aiStep",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 145,
   "address": "0xfc11768",
-  "guesses": [
-   "Mob::setSpeed",
-   "Mob::getItemUseDuration"
-  ]
+  "name": "pushActors",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 146,
   "address": "0xf2abfd8",
-  "guesses": [
-   "Mob::hurtEffects",
-   "Mob::getItemUseStartupProgress"
-  ]
+  "name": "checkSpawnRules",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 147,
   "address": "0xfc11548",
-  "guesses": [
-   "Mob::damageCarriedItemOnAttack",
-   "Mob::getItemUseIntervalProgress"
-  ]
+  "name": "checkSpawnObstruction",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 148,
   "address": "0xa4d4558",
-  "guesses": [
-   "Mob::aiStep",
-   "Mob::getMaxHeadXRot"
-  ]
+  "name": "getItemUseDuration",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 149,
   "address": "0xf2b7668",
-  "guesses": [
-   "Mob::pushActors",
-   "Mob::isAlliedTo"
-  ]
+  "name": "getItemUseStartupProgress",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 150,
   "address": "0xfc04d04",
-  "guesses": [
-   "Mob::checkSpawnRules",
-   "Mob::doHurtTarget"
-  ]
+  "name": "getItemUseIntervalProgress",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 151,
   "address": "0xfc04d14",
-  "guesses": [
-   "Mob::checkSpawnObstruction",
-   "Mob::getArmorValue"
-  ]
+  "name": "getMaxHeadXRot",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 152,
   "address": "0xfc04d88",
-  "guesses": [
-   "Mob::getItemUseDuration",
-   "Mob::hurtArmorSlots"
-  ]
+  "name": "isAlliedTo",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 153,
   "address": "0xf2b0f18",
-  "guesses": [
-   "Mob::getItemUseStartupProgress",
-   "Mob::hurtArmorSlots"
-  ]
+  "name": "doHurtTarget",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 154,
   "address": "0xf2b7324",
-  "guesses": [
-   "Mob::getItemUseIntervalProgress",
-   "Mob::setDamagedArmor"
-  ]
+  "name": "getArmorValue",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 155,
   "address": "0xf2b732c",
-  "guesses": [
-   "Mob::getMaxHeadXRot",
-   "Mob::sendArmorDamage"
-  ]
+  "name": "hurtArmorSlots",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 156,
   "address": "0xf2b3540",
-  "guesses": [
-   "Mob::isAlliedTo",
-   "Mob::sendArmorDamage"
-  ]
+  "name": "setDamagedArmor",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 157,
   "address": "0xf2b4294",
-  "guesses": [
-   "Mob::doHurtTarget",
-   "Mob::sendArmor"
-  ]
+  "name": "sendArmorDamage",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 158,
   "address": "0xf2b4720",
-  "guesses": [
-   "Mob::getArmorValue",
-   "Mob::sendArmor"
-  ]
+  "name": "sendArmor",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 159,
   "address": "0xf2b4784",
-  "guesses": [
-   "Mob::hurtArmorSlots",
-   "Mob::getAllHandEquipment"
-  ]
+  "name": "getAllHandEquipment",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 160,
   "address": "0xf2b47b8",
-  "guesses": [
-   "Mob::hurtArmorSlots",
-   "Mob::getAllEquipment"
-  ]
+  "name": "getAllEquipment",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 161,
   "address": "0xfc06904",
-  "guesses": [
-   "Mob::setDamagedArmor",
-   "Mob::dropEquipmentOnDeath"
-  ]
+  "name": "dropEquipmentOnDeath",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 162,
   "address": "0xfc06b18",
-  "guesses": [
-   "Mob::sendArmorDamage",
-   "Mob::dropEquipmentOnDeath"
-  ]
+  "name": "dropEquipmentOnDeath",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 163,
   "address": "0xfc112fc",
-  "guesses": [
-   "Mob::sendArmorDamage",
-   "Mob::clearVanishEnchantedItemsOnDeath"
-  ]
+  "name": "clearVanishEnchantedItemsOnDeath",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 164,
   "address": "0xfc11254",
-  "guesses": [
-   "Mob::sendArmor",
-   "Mob::sendInventory"
-  ]
+  "name": "sendInventory",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 165,
   "address": "0xfc1129c",
-  "guesses": [
-   "Mob::sendArmor",
-   "Mob::getDamageAfterEnchantReduction"
-  ]
+  "name": "getDamageAfterEnchantReduction",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 166,
   "address": "0xfc11ed8",
-  "guesses": [
-   "Mob::getAllHandEquipment",
-   "Mob::createAIGoals"
-  ]
+  "name": "createAIGoals",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 167,
   "address": "0xf2b2f90",
-  "guesses": [
-   "Mob::getAllEquipment",
-   "Mob::onBorn"
-  ]
+  "name": "onBorn",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 168,
   "address": "0xf2a9a48",
-  "guesses": [
-   "Mob::dropEquipmentOnDeath",
-   "Mob::setItemSlot"
-  ]
+  "name": "setItemSlot",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 169,
   "address": "0xf2ae8d4",
-  "guesses": [
-   "Mob::dropEquipmentOnDeath",
-   "Mob::setTransitioningSitting"
-  ]
+  "name": "setTransitioningSitting",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 170,
   "address": "0xa4db808",
-  "guesses": [
-   "Mob::clearVanishEnchantedItemsOnDeath",
-   "Mob::_getWalkTargetValue"
-  ]
+  "name": "_getWalkTargetValue",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 171,
   "address": "0xf2b20cc",
-  "guesses": [
-   "Mob::sendInventory",
-   "Mob::canExistWhenDisallowMob"
-  ]
+  "name": "canExistWhenDisallowMob",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 172,
   "address": "0xfc19790",
-  "guesses": [
-   "Mob::getDamageAfterEnchantReduction",
-   "Mob::initBodyControl"
-  ]
+  "name": "initBodyControl",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 173,
   "address": "0xfbfcf20",
-  "guesses": [
-   "Mob::createAIGoals",
-   "Mob::newServerAiStep"
-  ]
+  "name": "newServerAiStep",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 174,
   "address": "0xf2b0634",
-  "guesses": [
-   "Mob::onBorn",
-   "Mob::_getAdjustedAABBForSpawnCheck"
-  ]
+  "name": "_getAdjustedAABBForSpawnCheck",
+  "declaredIn": "Mob",
+  "evidence": "android header order"
  },
  {
   "slot": 175,
   "address": "0xa4d623c",
   "name": "prepareRegion",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 176,
   "address": "0xa4d632c",
   "name": "destroyRegion",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 177,
   "address": "0xa4d6304",
   "name": "suspendRegion",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 178,
   "address": "0xa4db5e8",
   "name": "_fireDimensionChanged",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 179,
   "address": "0xfbfeafc",
   "name": "changeDimensionWithCredits",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 180,
   "address": "0xa4d226c",
   "name": "tickWorld",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 181,
   "address": "0xa4d3250",
   "name": "frameUpdate",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 182,
   "address": "0xa4d3260",
   "name": "getTickingOffsets",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 183,
   "address": "0xfc00d64",
   "name": "moveView",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 184,
   "address": "0xfc00eb8",
   "name": "moveSpawnView",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 185,
   "address": "0xa4db624",
   "name": "checkMovementStats",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 186,
   "address": "0xa4db654",
   "name": "getCurrentStructureFeature",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 187,
   "address": "0xa4db61c",
   "name": "isAutoJumpEnabled",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 188,
   "address": "0xa4d57cc",
   "name": "respawn",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 189,
   "address": "0xa4d58c4",
   "name": "resetRot",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 190,
   "address": "0xa4dc078",
   "name": "isInTrialMode",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 191,
   "address": "0xa4d639c",
   "name": "openPortfolio",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 192,
   "address": "0xa4d6540",
   "name": "openBook",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 193,
   "address": "0xa4d6778",
   "name": "openTrading",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 194,
   "address": "0xa4d6a34",
   "name": "openChalkboard",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 195,
   "address": "0xa4d6c00",
   "name": "openNpcInteractScreen",
-  "evidence": "string"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 196,
   "address": "0xa4d756c",
   "name": "openInventory",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 197,
   "address": "0xa4e1d7c",
-  "guesses": [
-   "Player::displayChatMessage",
-   "Player::displayClientMessage"
-  ]
+  "name": "displayChatMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 198,
   "address": "0xa4d7854",
-  "guesses": [
-   "Player::displayChatMessage",
-   "Player::displayTextObjectMessage"
-  ]
+  "name": "displayClientMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 199,
   "address": "0xa4d79a0",
-  "guesses": [
-   "Player::displayClientMessage",
-   "Player::displayTextObjectWhisperMessage"
-  ]
+  "name": "displayTextObjectMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 200,
   "address": "0xa4e1d80",
-  "guesses": [
-   "Player::displayClientMessage",
-   "Player::displayTextObjectWhisperMessage"
-  ]
+  "name": "displayTextObjectWhisperMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 201,
   "address": "0xa4e1d84",
-  "guesses": [
-   "Player::displayTextObjectMessage",
-   "Player::displayWhisperMessage"
-  ]
+  "name": "displayTextObjectWhisperMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 202,
   "address": "0xa4d7aec",
-  "guesses": [
-   "Player::displayTextObjectWhisperMessage",
-   "Player::displayWhisperMessage"
-  ]
+  "name": "displayWhisperMessage",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 203,
   "address": "0xa4d7c50",
   "name": "startSleepInBed",
-  "evidence": "string"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 204,
   "address": "0xa4d7dec",
   "name": "stopSleepInBed",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 205,
   "address": "0xa4d7f40",
   "name": "canStartSleepInBed",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 206,
   "address": "0xfc12184",
   "name": "openSign",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 207,
   "address": "0xa4d8068",
   "name": "playEmote",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 208,
   "address": "0xa4d95e4",
   "name": "isLoading",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 209,
   "address": "0xfbfde54",
   "name": "isPlayerInitialized",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 210,
   "address": "0xa4dbf34",
   "name": "stopLoading",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 211,
   "address": "0xa4db4a8",
   "name": "setPlayerGameType",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 212,
   "address": "0xfc159fc",
   "name": "initHUDContainerManager",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 213,
   "address": "0xa4ddad0",
   "name": "emitCriticalHitParticles",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 214,
   "address": "0xa4dc058",
   "name": "getEventing",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 215,
   "address": "0xa4dc068",
   "name": "getUserId",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 216,
   "address": "0xa4dce14",
   "name": "addExperience",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 217,
   "address": "0xa4dce18",
   "name": "addLevels",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 218,
   "address": "0xa4d960c",
   "name": "setContainerData",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 219,
   "address": "0xa4d9610",
   "name": "slotChanged",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 220,
   "address": "0xa4d9748",
   "name": "refreshContainer",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 221,
   "address": "0xa4d483c",
   "name": "deleteContainerManager",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 222,
   "address": "0xa4dd280",
   "name": "isActorRelevant",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 223,
   "address": "0xa4db668",
   "name": "isTeacher",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 224,
   "address": "0xa4db670",
   "name": "isExternalCommunicationAllowed",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 225,
   "address": "0xfc18730",
   "name": "onSuspension",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 226,
   "address": "0xfc18734",
   "name": "onLinkedSlotsChanged",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 227,
   "address": "0xa4da4e0",
   "name": "sendInventoryTransaction",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 228,
   "address": "0xa4daaf4",
   "name": "sendComplexInventoryTransaction",
   "declaredIn": "Player",
-  "evidence": "header order"
+  "evidence": "android header order"
  },
  {
   "slot": 229,
   "address": "0xa4dac0c",
   "name": "sendNetworkPacket",
-  "evidence": "aligned"
+  "evidence": "android header order",
+  "declaredIn": "Player"
  },
  {
   "slot": 230,
   "address": "0xa4dd288",
-  "guesses": [
-   "Player::getPlayerEventCoordinator"
-  ]
+  "name": "getPlayerEventCoordinator",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 231,
   "address": "0xfc1b4e8",
-  "guesses": [
-   "Player::isSimulated"
-  ]
+  "name": "isSimulated",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 232,
   "address": "0xfc1b2e4",
-  "guesses": [
-   "Player::getXuid"
-  ]
+  "name": "getXuid",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 233,
   "address": "0xfc1b3b4",
-  "guesses": [
-   "Player::getPlayFabId"
-  ]
+  "name": "getPlayFabId",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 234,
   "address": "0xfc1b4cc",
-  "guesses": [
-   "Player::getMovementSettings"
-  ]
+  "name": "getMovementSettings",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 235,
   "address": "0xfc1b6a0",
-  "guesses": [
-   "Player::getPartyInfo_UNTRUSTED"
-  ]
+  "name": "getPartyInfo_UNTRUSTED",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 236,
   "address": "0xa4dd8d4",
-  "guesses": [
-   "Player::requestMissingSubChunk"
-  ]
+  "name": "requestMissingSubChunk",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 237,
   "address": "0xa4dd94c",
-  "guesses": [
-   "Player::getMaxChunkBuildRadius"
-  ]
+  "name": "getMaxChunkBuildRadius",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 238,
   "address": "0xa4dda78",
-  "guesses": [
-   "Player::setBehaviorCommandStatus"
-  ]
+  "name": "setBehaviorCommandStatus",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 239,
   "address": "0xa4e1d88",
-  "guesses": [
-   "Player::setRemotePlayerTicked"
-  ]
+  "name": "setRemotePlayerTicked",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 240,
   "address": "0xa4dda88",
-  "guesses": [
-   "Player::createSparseContainerListener"
-  ]
+  "name": "createSparseContainerListener",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 241,
   "address": "0xa4e1d8c",
-  "guesses": [
-   "Player::addChunksToQueue"
-  ]
+  "name": "addChunksToQueue",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 242,
   "address": "0xfc0fdf0",
-  "guesses": [
-   "Player::onMovePlayerPacketNormal"
-  ]
+  "name": "onMovePlayerPacketNormal",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 243,
   "address": "0xfbfe830",
-  "guesses": [
-   "Player::_createChunkSource"
-  ]
+  "name": "_createChunkSource",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 244,
   "address": "0xa4dc094",
-  "guesses": [
-   "Player::setAbilities"
-  ]
+  "name": "setAbilities",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 245,
   "address": "0xa4dd55c",
-  "guesses": [
-   "Player::getEditorPlayer"
-  ]
+  "name": "getEditorPlayer",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  },
  {
   "slot": 246,
   "address": "0xa4dd420",
-  "guesses": [
-   "Player::destroyEditorPlayer"
-  ]
+  "name": "destroyEditorPlayer",
+  "declaredIn": "Player",
+  "evidence": "android header order"
  }
 ]

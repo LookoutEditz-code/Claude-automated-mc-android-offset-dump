@@ -60,3 +60,9 @@ Member fields and most non-virtual functions.
 
 ## Contributing names
 Say which slot, what you did and what you saw. Do not upload the game binary or other Mojang files.
+
+## Android header names (newest)
+`player_android_names.json` names all 247 player vtable slots using LeviLamina's Android headers.
+It replaces the older `LocalPlayer` guesses. Slots 139 and 140 were previously mislabelled as the
+save-data functions; they are `setSprinting` and `getSpeed`. Older `Player` and `mc_offsets` files may
+still carry the old labels.

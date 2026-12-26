@@ -1,248 +1,248 @@
-slot  address  name  ( ? = untested guess, do not hook )
-0  0xf2b10a0  Actor::reloadHardcoded ?
-1  0xfbfd474  Actor::reloadHardcoded | Actor::reloadHardcodedClient ?
-2  0xa4d1844  Actor::reloadHardcodedClient | Actor::initializeComponents ?
-3  0xfbfcf64  Actor::initializeComponents | Actor::reloadComponents ?
-4  0xf564680  Actor::reloadComponents | Actor::_serverInitItemStackIds ?
-5  0xfc1adb4  Actor::_serverInitItemStackIds | Actor::_doInitialMove ?
-6  0xf2b8c48  Actor::_doInitialMove | Actor::hasComponent ?
-7  0xf2a9944  Actor::hasComponent | Actor::~Actor ?
-8  0xa4d1b6c  Actor::~Actor | Actor::~Actor_deleting ?
-9  0xa4d1fd4  Actor::~Actor_deleting | Actor::resetUserPos ?
-10  0xa4d5cc8  Actor::resetUserPos | Actor::getOwnerEntityType ?
-11  0xf581a10  Actor::getOwnerEntityType | Actor::remove ?
-12  0xfc11730  Actor::remove | Actor::getFiringPos ?
-13  0xf56ac98  Actor::getFiringPos | Actor::getInterpolatedBodyRot ?
-14  0xf2b87fc  Actor::getInterpolatedBodyRot | Actor::getInterpolatedHeadRot ?
-15  0xf2b88d0  Actor::getInterpolatedHeadRot | Actor::getInterpolatedBodyYaw ?
-16  0xf2b8900  Actor::getInterpolatedBodyYaw | Actor::getYawSpeedInDegreesPerSecond ?
-17  0xf2b22e8  Actor::getYawSpeedInDegreesPerSecond | Actor::getInterpolatedRidingOffset ?
-18  0xfc14f34  Actor::getInterpolatedRidingOffset ?
-19  0xfc05298  Actor::getInterpolatedRidingOffset | Actor::isFireImmune ?
-20  0xf2b7074  Actor::isFireImmune | Actor::blockedByShield ?
-21  0xf58ea44  Actor::blockedByShield | Actor::canDisableShield ?
-22  0xa4d5cec  Actor::canDisableShield | Actor::teleportTo ?
-23  0xf577b9c  Actor::teleportTo | Actor::lerpMotion ?
-24  0xfc173ec  Actor::lerpMotion | Actor::tryCreateAddActorPacket ?
-25  0xa4d327c  normalTick
-26  0xf2aa654  baseTick
-27  0xfc14f64  passengerTick
-28  0xa4dbae8  startRiding
-29  0xf2b0b8c  addPassenger
-30  0xf56fdfc  getExitTip
-31  0xf5703e4  Actor::getEntityLocNameString | Actor::isInvisible ?
-32  0xf5813c0  Actor::isInvisible | Actor::canShowNameTag ?
-33  0xf58153c  Actor::canShowNameTag | Actor::getNameTagTextColor ?
-34  0xfc197a8  Actor::getNameTagTextColor | Actor::getShadowRadius ?
-35  0xfc0b0e4  Actor::getShadowRadius | Actor::getHeadLookVector ?
-36  0xa4e1d70  Actor::getHeadLookVector | Actor::canInteractWithOtherEntitiesInGame ?
-37  0xfc1b0f8  Actor::canInteractWithOtherEntitiesInGame | Actor::getBrightness ?
-38  0xf56ae14  Actor::getBrightness | Actor::playerTouch ?
-39  0xf573fc4  Actor::playerTouch | Actor::isImmobile ?
-40  0xfc05580  Actor::isImmobile | Actor::isSilentObserver ?
-41  0xfc12424  Actor::isSilentObserver | Actor::isSleeping ?
-42  0xfbfeb18  Actor::isSleeping | Actor::setSleeping ?
-43  0xfbfebbc  Actor::setSleeping | Actor::setSneaking ?
-44  0xa4d5ecc  Actor::setSneaking | Actor::isBlocking ?
-45  0xfc04e0c  Actor::isBlocking | Actor::isDamageBlocked ?
-46  0xfc0501c  Actor::isDamageBlocked | Actor::isAlive ?
-47  0xf2b0348  Actor::isAlive | Actor::isOnFire ?
-48  0xf58131c  Actor::isOnFire | Actor::isSurfaceMob ?
-49  0xf2b8498  Actor::isSurfaceMob | Actor::isTargetable ?
-50  0xf5773e4  Actor::isTargetable | Actor::setTarget ?
-51  0xf2b7158  Actor::setTarget | Actor::isValidTarget ?
-52  0xf5688d8  Actor::isValidTarget | Actor::attack ?
-53  0xfc0c2ac  Actor::attack | Actor::performRangedAttack ?
-54  0xf568a74  Actor::performRangedAttack | Actor::setOwner ?
-55  0xf568fdc  Actor::setOwner ?
-56  0xf569094  Actor::setOwner | Actor::setSitting ?
-57  0xf574b50  Actor::setSitting | Actor::onTame ?
-58  0xf574b54  Actor::onTame | Actor::onFailedTame ?
-59  0xf57505c  Actor::onFailedTame | Actor::setStanding ?
-60  0xf2b8bd8  Actor::setStanding | Actor::canPowerJump ?
-61  0xf575250  Actor::canPowerJump | Actor::isEnchanted ?
-62  0xf577174  Actor::isEnchanted | Actor::playAmbientSound ?
-63  0xf577250  Actor::playAmbientSound | Actor::getAmbientSound ?
-64  0xfc169a4  Actor::getAmbientSound | Actor::isInvulnerableTo ?
-65  0xf2b7544  Actor::isInvulnerableTo | Actor::getBlockDamageCause ?
-66  0xf2ab374  Actor::getBlockDamageCause | Actor::doFireHurt ?
-67  0xf5749e8  Actor::doFireHurt | Actor::onLightningHit ?
-68  0xfc04290  Actor::onLightningHit | Actor::feed ?
-69  0xa4dce1c  Actor::feed | Actor::handleEntityEvent ?
-70  0xfc1ae90  Actor::handleEntityEvent | Actor::getActorRendererId ?
-71  0xf580c8c  Actor::getActorRendererId | Actor::despawn ?
-72  0xa4db8e8  Actor::despawn | Actor::setArmor ?
-73  0xf2b48f8  Actor::setArmor | Actor::getArmorMaterialTypeInSlot ?
-74  0xf2b49b8  Actor::getArmorMaterialTypeInSlot | Actor::getArmorTextureIndexInSlot ?
-75  0xf2b4a9c  Actor::getArmorTextureIndexInSlot | Actor::getArmorColorInSlot ?
-76  0xf2b3e04  Actor::getArmorColorInSlot | Actor::setEquippedSlot ?
-77  0xfc11354  Actor::setEquippedSlot | Actor::setCarriedItem ?
-78  0xfc1134c  Actor::setCarriedItem | Actor::getCarriedItem ?
-79  0xa4db80c  Actor::getCarriedItem | Actor::setOffhandSlot ?
-80  0xfc17d54  Actor::setOffhandSlot | Actor::getEquippedTotem ?
-81  0xfc17e08  Actor::getEquippedTotem | Actor::consumeTotem ?
-82  0xf57c88c  Actor::consumeTotem | Actor::load ?
-83  0xf580b70  Actor::load | Actor::queryEntityRenderer ?
-84  0xf581a08  Actor::queryEntityRenderer | Actor::getSourceUniqueID ?
-85  0xf583b44  Actor::getSourceUniqueID | Actor::getLiquidAABB ?
-86  0xa4d7f80  Actor::getLiquidAABB ?
-87  0xfbfeab8  Actor::getLiquidAABB | Actor::handleInsidePortal ?
-88  0xa4dac1c  Actor::handleInsidePortal | Actor::canChangeDimensionsUsingPortal ?
-89  0xa4dac20  changeDimension
-90  0xa4db5d0  Actor::changeDimension | Actor::getControllingPlayer ?
-91  0xfc1b6c8  Actor::getControllingPlayer | Actor::causeFallDamageToActor ?
-92  0xfc00a94  Actor::causeFallDamageToActor | Actor::onSynchedDataUpdate ?
-93  0xfc19b40  Actor::onSynchedDataUpdate | Actor::canAddPassenger ?
-94  0xf582f8c  Actor::canAddPassenger | Actor::canPickupItem ?
-95  0xfc188fc  Actor::canPickupItem | Actor::canBePulledIntoVehicle ?
-96  0xf2b7030  Actor::canBePulledIntoVehicle | Actor::inCaravan ?
-97  0xa4e1d74  Actor::inCaravan | Actor::sendMotionPacketIfNeeded ?
-98  0xf5833d8  Actor::sendMotionPacketIfNeeded | Actor::canSynchronizeNewEntity ?
-99  0xfc182fc  Actor::canSynchronizeNewEntity | Actor::startSwimming ?
-100  0xfc18328  Actor::startSwimming | Actor::stopSwimming ?
-101  0xf2b8144  Actor::stopSwimming | Actor::buildDebugInfo ?
-102  0xfc07018  Actor::buildDebugInfo | Actor::getCommandPermissionLevel ?
-103  0xf2b4b6c  Actor::getCommandPermissionLevel | Actor::getDeathTime ?
-104  0xf589c48  Actor::getDeathTime | Actor::canBeAffected ?
-105  0xf589ec4  Actor::canBeAffected | Actor::canBeAffectedByArrow ?
-106  0xa4dca18  Actor::canBeAffectedByArrow | Actor::onEffectRemoved ?
-107  0xfc1b114  Actor::onEffectRemoved | Actor::canObstructSpawningAndBlockPlacement ?
-108  0xfc1adc0  Actor::canObstructSpawningAndBlockPlacement | Actor::getAnimationComponent ?
-109  0xf58b154  Actor::getAnimationComponent | Actor::openContainerComponent ?
-110  0xa4d5d64  swing
-111  0xfc0493c  Actor::useItem | Actor::getAnimationComponent ?
-112  0xf58b34c  Actor::getDebugText | Actor::openContainerComponent ?
-113  0xfbfdc6c  Actor::getMapDecorationRotation | Actor::swing ?
-114  0xf58c1cc  Actor::getPassengerYRotation | Actor::useItem ?
-115  0xfc06f28  Actor::add | Actor::getDebugText ?
-116  0xfc10da4  Actor::drop | Actor::getMapDecorationRotation ?
-117  0xf58d1f4  Actor::drop | Actor::getPassengerYRotation ?
-118  0xf569c84  Actor::getInteraction | Actor::add ?
-119  0xa4e1d78  Actor::canDestroyBlock | Actor::drop ?
-120  0xf2b8c3c  Actor::setAuxValue | Actor::drop ?
-121  0xf2aca94  Actor::renderDebugServerState | Actor::getInteraction ?
-122  0xa4db718  Actor::kill | Actor::canDestroyBlock ?
-123  0xfc112a0  Actor::die | Actor::setAuxValue ?
-124  0xa4dd5bc  Actor::shouldDropDeathLoot | Actor::renderDebugServerState ?
-125  0xf584350  Actor::applySnapshot | Actor::kill ?
-126  0xfc1b4f0  Actor::onPush | Actor::die ?
-127  0xfc1b548  Actor::getLastDeathPos | Actor::shouldDropDeathLoot ?
-128  0xfc1b598  Actor::getLastDeathDimension | Actor::applySnapshot ?
-129  0xfc1b5c0  Actor::hasDiedBefore | Actor::onPush ?
-130  0xfc1b630  Actor::doEnterWaterSplashEffect | Actor::getLastDeathPos ?
-131  0xf583cc4  Actor::doExitWaterSplashEffect | Actor::getLastDeathDimension ?
-132  0xf569870  Actor::doWaterSplashEffect | Actor::hasDiedBefore ?
-133  0xf569b3c  Actor::_shouldProvideFeedbackOnHandContainerItemSet | Actor::doEnterWaterSplashEffect ?
-134  0xf569c78  Actor::_shouldProvideFeedbackOnArmorSet | Actor::doExitWaterSplashEffect ?
-135  0xf569c80  Actor::_hurt | Actor::doWaterSplashEffect ?
-136  0xfc18010  Actor::readAdditionalSaveData | Actor::_shouldProvideFeedbackOnHandContainerItemSet ?
-137  0xfc18024  Actor::addAdditionalSaveData | Actor::_shouldProvideFeedbackOnArmorSet ?
-138  0xa4d5458  Mob::knockback | Actor::_hurt ?
-139  0xa4d541c  readAdditionalSaveData
-140  0xa4d5368  addAdditionalSaveData
-141  0xf570640  Mob::knockback | Mob::aiStep ?
-142  0xf2ac5d0  Mob::spawnAnim | Mob::pushActors ?
-143  0xa4d5fec  Mob::setSprinting | Mob::checkSpawnRules ?
-144  0xfbfe050  Mob::getSpeed | Mob::checkSpawnObstruction ?
-145  0xfc11768  Mob::setSpeed | Mob::getItemUseDuration ?
-146  0xf2abfd8  Mob::hurtEffects | Mob::getItemUseStartupProgress ?
-147  0xfc11548  Mob::damageCarriedItemOnAttack | Mob::getItemUseIntervalProgress ?
-148  0xa4d4558  Mob::aiStep | Mob::getMaxHeadXRot ?
-149  0xf2b7668  Mob::pushActors | Mob::isAlliedTo ?
-150  0xfc04d04  Mob::checkSpawnRules | Mob::doHurtTarget ?
-151  0xfc04d14  Mob::checkSpawnObstruction | Mob::getArmorValue ?
-152  0xfc04d88  Mob::getItemUseDuration | Mob::hurtArmorSlots ?
-153  0xf2b0f18  Mob::getItemUseStartupProgress | Mob::hurtArmorSlots ?
-154  0xf2b7324  Mob::getItemUseIntervalProgress | Mob::setDamagedArmor ?
-155  0xf2b732c  Mob::getMaxHeadXRot | Mob::sendArmorDamage ?
-156  0xf2b3540  Mob::isAlliedTo | Mob::sendArmorDamage ?
-157  0xf2b4294  Mob::doHurtTarget | Mob::sendArmor ?
-158  0xf2b4720  Mob::getArmorValue | Mob::sendArmor ?
-159  0xf2b4784  Mob::hurtArmorSlots | Mob::getAllHandEquipment ?
-160  0xf2b47b8  Mob::hurtArmorSlots | Mob::getAllEquipment ?
-161  0xfc06904  Mob::setDamagedArmor | Mob::dropEquipmentOnDeath ?
-162  0xfc06b18  Mob::sendArmorDamage | Mob::dropEquipmentOnDeath ?
-163  0xfc112fc  Mob::sendArmorDamage | Mob::clearVanishEnchantedItemsOnDeath ?
-164  0xfc11254  Mob::sendArmor | Mob::sendInventory ?
-165  0xfc1129c  Mob::sendArmor | Mob::getDamageAfterEnchantReduction ?
-166  0xfc11ed8  Mob::getAllHandEquipment | Mob::createAIGoals ?
-167  0xf2b2f90  Mob::getAllEquipment | Mob::onBorn ?
-168  0xf2a9a48  Mob::dropEquipmentOnDeath | Mob::setItemSlot ?
-169  0xf2ae8d4  Mob::dropEquipmentOnDeath | Mob::setTransitioningSitting ?
-170  0xa4db808  Mob::clearVanishEnchantedItemsOnDeath | Mob::_getWalkTargetValue ?
-171  0xf2b20cc  Mob::sendInventory | Mob::canExistWhenDisallowMob ?
-172  0xfc19790  Mob::getDamageAfterEnchantReduction | Mob::initBodyControl ?
-173  0xfbfcf20  Mob::createAIGoals | Mob::newServerAiStep ?
-174  0xf2b0634  Mob::onBorn | Mob::_getAdjustedAABBForSpawnCheck ?
-175  0xa4d623c  prepareRegion
-176  0xa4d632c  destroyRegion
-177  0xa4d6304  suspendRegion
-178  0xa4db5e8  _fireDimensionChanged
-179  0xfbfeafc  changeDimensionWithCredits
-180  0xa4d226c  tickWorld
-181  0xa4d3250  frameUpdate
-182  0xa4d3260  getTickingOffsets
-183  0xfc00d64  moveView
-184  0xfc00eb8  moveSpawnView
-185  0xa4db624  checkMovementStats
-186  0xa4db654  getCurrentStructureFeature
-187  0xa4db61c  isAutoJumpEnabled
-188  0xa4d57cc  respawn
-189  0xa4d58c4  resetRot
-190  0xa4dc078  isInTrialMode
-191  0xa4d639c  openPortfolio
-192  0xa4d6540  openBook
-193  0xa4d6778  openTrading
-194  0xa4d6a34  openChalkboard
-195  0xa4d6c00  openNpcInteractScreen
-196  0xa4d756c  openInventory
-197  0xa4e1d7c  Player::displayChatMessage | Player::displayClientMessage ?
-198  0xa4d7854  Player::displayChatMessage | Player::displayTextObjectMessage ?
-199  0xa4d79a0  Player::displayClientMessage | Player::displayTextObjectWhisperMessage ?
-200  0xa4e1d80  Player::displayClientMessage | Player::displayTextObjectWhisperMessage ?
-201  0xa4e1d84  Player::displayTextObjectMessage | Player::displayWhisperMessage ?
-202  0xa4d7aec  Player::displayTextObjectWhisperMessage | Player::displayWhisperMessage ?
-203  0xa4d7c50  startSleepInBed
-204  0xa4d7dec  stopSleepInBed
-205  0xa4d7f40  canStartSleepInBed
-206  0xfc12184  openSign
-207  0xa4d8068  playEmote
-208  0xa4d95e4  isLoading
-209  0xfbfde54  isPlayerInitialized
-210  0xa4dbf34  stopLoading
-211  0xa4db4a8  setPlayerGameType
-212  0xfc159fc  initHUDContainerManager
-213  0xa4ddad0  emitCriticalHitParticles
-214  0xa4dc058  getEventing
-215  0xa4dc068  getUserId
-216  0xa4dce14  addExperience
-217  0xa4dce18  addLevels
-218  0xa4d960c  setContainerData
-219  0xa4d9610  slotChanged
-220  0xa4d9748  refreshContainer
-221  0xa4d483c  deleteContainerManager
-222  0xa4dd280  isActorRelevant
-223  0xa4db668  isTeacher
-224  0xa4db670  isExternalCommunicationAllowed
-225  0xfc18730  onSuspension
-226  0xfc18734  onLinkedSlotsChanged
-227  0xa4da4e0  sendInventoryTransaction
-228  0xa4daaf4  sendComplexInventoryTransaction
-229  0xa4dac0c  sendNetworkPacket
-230  0xa4dd288  Player::getPlayerEventCoordinator ?
-231  0xfc1b4e8  Player::isSimulated ?
-232  0xfc1b2e4  Player::getXuid ?
-233  0xfc1b3b4  Player::getPlayFabId ?
-234  0xfc1b4cc  Player::getMovementSettings ?
-235  0xfc1b6a0  Player::getPartyInfo_UNTRUSTED ?
-236  0xa4dd8d4  Player::requestMissingSubChunk ?
-237  0xa4dd94c  Player::getMaxChunkBuildRadius ?
-238  0xa4dda78  Player::setBehaviorCommandStatus ?
-239  0xa4e1d88  Player::setRemotePlayerTicked ?
-240  0xa4dda88  Player::createSparseContainerListener ?
-241  0xa4e1d8c  Player::addChunksToQueue ?
-242  0xfc0fdf0  Player::onMovePlayerPacketNormal ?
-243  0xfbfe830  Player::_createChunkSource ?
-244  0xa4dc094  Player::setAbilities ?
-245  0xa4dd55c  Player::getEditorPlayer ?
-246  0xa4dd420  Player::destroyEditorPlayer ?
+slot  address  name (Android headers, mostly untested)
+0  0xf2b10a0  Actor::outOfWorld
+1  0xfbfd474  Actor::reloadHardcoded
+2  0xa4d1844  Actor::reloadHardcodedClient
+3  0xfbfcf64  Actor::initializeComponents
+4  0xf564680  Actor::reloadComponents
+5  0xfc1adb4  Actor::_serverInitItemStackIds
+6  0xf2b8c48  Actor::_doInitialMove
+7  0xf2a9944  Actor::hasComponent
+8  0xa4d1b6c  Actor::~Actor
+9  0xa4d1fd4  Actor::~Actor_deleting
+10  0xa4d5cc8  Actor::resetUserPos
+11  0xf581a10  Actor::getOwnerEntityType
+12  0xfc11730  Actor::remove
+13  0xf56ac98  Actor::getFiringPos
+14  0xf2b87fc  Actor::getInterpolatedBodyRot
+15  0xf2b88d0  Actor::getInterpolatedHeadRot
+16  0xf2b8900  Actor::getInterpolatedBodyYaw
+17  0xf2b22e8  Actor::getYawSpeedInDegreesPerSecond
+18  0xfc14f34  Actor::getInterpolatedRidingOffset
+19  0xfc05298  Actor::isFireImmune
+20  0xf2b7074  Actor::blockedByShield
+21  0xf58ea44  Actor::canDisableShield
+22  0xa4d5cec  Actor::teleportTo
+23  0xf577b9c  Actor::lerpMotion
+24  0xfc173ec  Actor::tryCreateAddActorPacket
+25  0xa4d327c  Actor::normalTick
+26  0xf2aa654  Actor::baseTick
+27  0xfc14f64  Actor::passengerTick
+28  0xa4dbae8  Actor::startRiding
+29  0xf2b0b8c  Actor::addPassenger
+30  0xf56fdfc  Actor::getExitTip
+31  0xf5703e4  Actor::getEntityLocNameString
+32  0xf5813c0  Actor::isInvisible
+33  0xf58153c  Actor::canShowNameTag
+34  0xfc197a8  Actor::getNameTagTextColor
+35  0xfc0b0e4  Actor::getShadowRadius
+36  0xa4e1d70  Actor::getHeadLookVector
+37  0xfc1b0f8  Actor::canInteractWithOtherEntitiesInGame
+38  0xf56ae14  Actor::getBrightness
+39  0xf573fc4  Actor::playerTouch
+40  0xfc05580  Actor::isImmobile
+41  0xfc12424  Actor::isSilentObserver
+42  0xfbfeb18  Actor::isSleeping
+43  0xfbfebbc  Actor::setSleeping
+44  0xa4d5ecc  Actor::setSneaking
+45  0xfc04e0c  Actor::isBlocking
+46  0xfc0501c  Actor::isDamageBlocked
+47  0xf2b0348  Actor::isAlive
+48  0xf58131c  Actor::isOnFire
+49  0xf2b8498  Actor::isSurfaceMob
+50  0xf5773e4  Actor::isTargetable
+51  0xf2b7158  Actor::setTarget
+52  0xf5688d8  Actor::isValidTarget
+53  0xfc0c2ac  Actor::attack
+54  0xf568a74  Actor::performRangedAttack
+55  0xf568fdc  Actor::setOwner
+56  0xf569094  Actor::setSitting
+57  0xf574b50  Actor::onTame
+58  0xf574b54  Actor::onFailedTame
+59  0xf57505c  Actor::setStanding
+60  0xf2b8bd8  Actor::canPowerJump
+61  0xf575250  Actor::isEnchanted
+62  0xf577174  Actor::playAmbientSound
+63  0xf577250  Actor::getAmbientSound
+64  0xfc169a4  Actor::isInvulnerableTo
+65  0xf2b7544  Actor::getBlockDamageCause
+66  0xf2ab374  Actor::doFireHurt
+67  0xf5749e8  Actor::onLightningHit
+68  0xfc04290  Actor::feed
+69  0xa4dce1c  Actor::handleEntityEvent
+70  0xfc1ae90  Actor::getActorRendererId
+71  0xf580c8c  Actor::despawn
+72  0xa4db8e8  Actor::setArmor
+73  0xf2b48f8  Actor::getArmorMaterialTypeInSlot
+74  0xf2b49b8  Actor::getArmorTextureIndexInSlot
+75  0xf2b4a9c  Actor::getArmorColorInSlot
+76  0xf2b3e04  Actor::setEquippedSlot
+77  0xfc11354  Actor::setCarriedItem
+78  0xfc1134c  Actor::getCarriedItem
+79  0xa4db80c  Actor::setOffhandSlot
+80  0xfc17d54  Actor::getEquippedTotem
+81  0xfc17e08  Actor::consumeTotem
+82  0xf57c88c  Actor::load
+83  0xf580b70  Actor::queryEntityRenderer
+84  0xf581a08  Actor::getSourceUniqueID
+85  0xf583b44  Actor::getLiquidAABB
+86  0xa4d7f80  Actor::handleInsidePortal
+87  0xfbfeab8  Actor::canChangeDimensionsUsingPortal
+88  0xa4dac1c  Actor::changeDimension
+89  0xa4dac20  Actor::changeDimension
+90  0xa4db5d0  Actor::getControllingPlayer
+91  0xfc1b6c8  Actor::causeFallDamageToActor
+92  0xfc00a94  Actor::onSynchedDataUpdate
+93  0xfc19b40  Actor::canAddPassenger
+94  0xf582f8c  Actor::canPickupItem
+95  0xfc188fc  Actor::canBePulledIntoVehicle
+96  0xf2b7030  Actor::inCaravan
+97  0xa4e1d74  Actor::sendMotionPacketIfNeeded
+98  0xf5833d8  Actor::canSynchronizeNewEntity
+99  0xfc182fc  Actor::startSwimming
+100  0xfc18328  Actor::stopSwimming
+101  0xf2b8144  Actor::buildDebugInfo
+102  0xfc07018  Actor::getCommandPermissionLevel
+103  0xf2b4b6c  Actor::getDeathTime
+104  0xf589c48  Actor::canBeAffected
+105  0xf589ec4  Actor::canBeAffectedByArrow
+106  0xa4dca18  Actor::onEffectRemoved
+107  0xfc1b114  Actor::canObstructSpawningAndBlockPlacement
+108  0xfc1adc0  Actor::getAnimationComponent
+109  0xf58b154  Actor::openContainerComponent
+110  0xa4d5d64  Actor::swing
+111  0xfc0493c  Actor::useItem
+112  0xf58b34c  Actor::getDebugText
+113  0xfbfdc6c  Actor::getMapDecorationRotation
+114  0xf58c1cc  Actor::getPassengerYRotation
+115  0xfc06f28  Actor::add
+116  0xfc10da4  Actor::drop
+117  0xf58d1f4  Actor::getInteraction
+118  0xf569c84  Actor::canDestroyBlock
+119  0xa4e1d78  Actor::setAuxValue
+120  0xf2b8c3c  Actor::renderDebugServerState
+121  0xf2aca94  Actor::kill
+122  0xa4db718  Actor::die
+123  0xfc112a0  Actor::shouldDropDeathLoot
+124  0xa4dd5bc  Actor::applySnapshot
+125  0xf584350  Actor::onPush
+126  0xfc1b4f0  Actor::getLastDeathPos
+127  0xfc1b548  Actor::getLastDeathDimension
+128  0xfc1b598  Actor::hasDiedBefore
+129  0xfc1b5c0  Actor::doEnterWaterSplashEffect
+130  0xfc1b630  Actor::doExitWaterSplashEffect
+131  0xf583cc4  Actor::doWaterSplashEffect
+132  0xf569870  Actor::_shouldProvideFeedbackOnHandContainerItemSet
+133  0xf569b3c  Actor::_shouldProvideFeedbackOnArmorSet
+134  0xf569c78  Actor::_hurt
+135  0xf569c80  Actor::readAdditionalSaveData
+136  0xfc18010  Actor::addAdditionalSaveData
+137  0xfc18024  Mob::knockback
+138  0xa4d5458  Mob::spawnAnim
+139  0xa4d541c  Mob::setSprinting
+140  0xa4d5368  Mob::getSpeed
+141  0xf570640  Mob::setSpeed
+142  0xf2ac5d0  Mob::hurtEffects
+143  0xa4d5fec  Mob::damageCarriedItemOnAttack
+144  0xfbfe050  Mob::aiStep
+145  0xfc11768  Mob::pushActors
+146  0xf2abfd8  Mob::checkSpawnRules
+147  0xfc11548  Mob::checkSpawnObstruction
+148  0xa4d4558  Mob::getItemUseDuration
+149  0xf2b7668  Mob::getItemUseStartupProgress
+150  0xfc04d04  Mob::getItemUseIntervalProgress
+151  0xfc04d14  Mob::getMaxHeadXRot
+152  0xfc04d88  Mob::isAlliedTo
+153  0xf2b0f18  Mob::doHurtTarget
+154  0xf2b7324  Mob::getArmorValue
+155  0xf2b732c  Mob::hurtArmorSlots
+156  0xf2b3540  Mob::setDamagedArmor
+157  0xf2b4294  Mob::sendArmorDamage
+158  0xf2b4720  Mob::sendArmor
+159  0xf2b4784  Mob::getAllHandEquipment
+160  0xf2b47b8  Mob::getAllEquipment
+161  0xfc06904  Mob::dropEquipmentOnDeath
+162  0xfc06b18  Mob::dropEquipmentOnDeath
+163  0xfc112fc  Mob::clearVanishEnchantedItemsOnDeath
+164  0xfc11254  Mob::sendInventory
+165  0xfc1129c  Mob::getDamageAfterEnchantReduction
+166  0xfc11ed8  Mob::createAIGoals
+167  0xf2b2f90  Mob::onBorn
+168  0xf2a9a48  Mob::setItemSlot
+169  0xf2ae8d4  Mob::setTransitioningSitting
+170  0xa4db808  Mob::_getWalkTargetValue
+171  0xf2b20cc  Mob::canExistWhenDisallowMob
+172  0xfc19790  Mob::initBodyControl
+173  0xfbfcf20  Mob::newServerAiStep
+174  0xf2b0634  Mob::_getAdjustedAABBForSpawnCheck
+175  0xa4d623c  Player::prepareRegion
+176  0xa4d632c  Player::destroyRegion
+177  0xa4d6304  Player::suspendRegion
+178  0xa4db5e8  Player::_fireDimensionChanged
+179  0xfbfeafc  Player::changeDimensionWithCredits
+180  0xa4d226c  Player::tickWorld
+181  0xa4d3250  Player::frameUpdate
+182  0xa4d3260  Player::getTickingOffsets
+183  0xfc00d64  Player::moveView
+184  0xfc00eb8  Player::moveSpawnView
+185  0xa4db624  Player::checkMovementStats
+186  0xa4db654  Player::getCurrentStructureFeature
+187  0xa4db61c  Player::isAutoJumpEnabled
+188  0xa4d57cc  Player::respawn
+189  0xa4d58c4  Player::resetRot
+190  0xa4dc078  Player::isInTrialMode
+191  0xa4d639c  Player::openPortfolio
+192  0xa4d6540  Player::openBook
+193  0xa4d6778  Player::openTrading
+194  0xa4d6a34  Player::openChalkboard
+195  0xa4d6c00  Player::openNpcInteractScreen
+196  0xa4d756c  Player::openInventory
+197  0xa4e1d7c  Player::displayChatMessage
+198  0xa4d7854  Player::displayClientMessage
+199  0xa4d79a0  Player::displayTextObjectMessage
+200  0xa4e1d80  Player::displayTextObjectWhisperMessage
+201  0xa4e1d84  Player::displayTextObjectWhisperMessage
+202  0xa4d7aec  Player::displayWhisperMessage
+203  0xa4d7c50  Player::startSleepInBed
+204  0xa4d7dec  Player::stopSleepInBed
+205  0xa4d7f40  Player::canStartSleepInBed
+206  0xfc12184  Player::openSign
+207  0xa4d8068  Player::playEmote
+208  0xa4d95e4  Player::isLoading
+209  0xfbfde54  Player::isPlayerInitialized
+210  0xa4dbf34  Player::stopLoading
+211  0xa4db4a8  Player::setPlayerGameType
+212  0xfc159fc  Player::initHUDContainerManager
+213  0xa4ddad0  Player::emitCriticalHitParticles
+214  0xa4dc058  Player::getEventing
+215  0xa4dc068  Player::getUserId
+216  0xa4dce14  Player::addExperience
+217  0xa4dce18  Player::addLevels
+218  0xa4d960c  Player::setContainerData
+219  0xa4d9610  Player::slotChanged
+220  0xa4d9748  Player::refreshContainer
+221  0xa4d483c  Player::deleteContainerManager
+222  0xa4dd280  Player::isActorRelevant
+223  0xa4db668  Player::isTeacher
+224  0xa4db670  Player::isExternalCommunicationAllowed
+225  0xfc18730  Player::onSuspension
+226  0xfc18734  Player::onLinkedSlotsChanged
+227  0xa4da4e0  Player::sendInventoryTransaction
+228  0xa4daaf4  Player::sendComplexInventoryTransaction
+229  0xa4dac0c  Player::sendNetworkPacket
+230  0xa4dd288  Player::getPlayerEventCoordinator
+231  0xfc1b4e8  Player::isSimulated
+232  0xfc1b2e4  Player::getXuid
+233  0xfc1b3b4  Player::getPlayFabId
+234  0xfc1b4cc  Player::getMovementSettings
+235  0xfc1b6a0  Player::getPartyInfo_UNTRUSTED
+236  0xa4dd8d4  Player::requestMissingSubChunk
+237  0xa4dd94c  Player::getMaxChunkBuildRadius
+238  0xa4dda78  Player::setBehaviorCommandStatus
+239  0xa4e1d88  Player::setRemotePlayerTicked
+240  0xa4dda88  Player::createSparseContainerListener
+241  0xa4e1d8c  Player::addChunksToQueue
+242  0xfc0fdf0  Player::onMovePlayerPacketNormal
+243  0xfbfe830  Player::_createChunkSource
+244  0xa4dc094  Player::setAbilities
+245  0xa4dd55c  Player::getEditorPlayer
+246  0xa4dd420  Player::destroyEditorPlayer
