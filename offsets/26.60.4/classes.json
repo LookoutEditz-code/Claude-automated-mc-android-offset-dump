@@ -6780,7 +6780,7 @@
     {
      "slot": 70,
      "address": "0x9b86f00",
-     "name": "void",
+     "name": "getCreditsCallback",
      "evidence": "header"
     },
     {

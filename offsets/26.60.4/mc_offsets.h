@@ -258,47 +258,5 @@ constexpr uintptr_t ClientboundPlayAudioContentPacket = 0x13b13bc0; // id 359
 constexpr uintptr_t ServerboundRegisterAudioContentPacket = 0x13b81bf0; // id 360
 }
 
-namespace Actor {
-constexpr int getExitTipSlot = 30; constexpr uintptr_t getExitTip = 0xfd937cc; // string
-constexpr int loadSlot = 82; constexpr uintptr_t load = 0xfda052c; // string
-constexpr int getDebugTextSlot = 112; constexpr uintptr_t getDebugText = 0xfdaeaec; // likely
-constexpr int getInteractionSlot = 117; constexpr uintptr_t getInteraction = 0xfa78410; // likely
-constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xfa781b0; // string
-constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0xfa73e70; // string
-}
 
-namespace LocalPlayer {
-constexpr uintptr_t vtable = 0x139f6ea0;
-constexpr int normalTickSlot = 25; constexpr uintptr_t normalTick = 0xaf5e460; // aligned
-constexpr int startRidingSlot = 28; constexpr uintptr_t startRiding = 0xaf66694; // aligned
-constexpr int getExitTipSlot = 30; constexpr uintptr_t getExitTip = 0xfd937cc; // string
-constexpr int readAdditionalSaveDataSlot = 139; constexpr uintptr_t readAdditionalSaveData = 0xaf61000; // string
-constexpr int addAdditionalSaveDataSlot = 140; constexpr uintptr_t addAdditionalSaveData = 0x101eddbc; // string
-constexpr int prepareRegionSlot = 175; constexpr uintptr_t prepareRegion = 0xaf61120; // aligned
-constexpr int destroyRegionSlot = 176; constexpr uintptr_t destroyRegion = 0xaf61210; // aligned
-constexpr int suspendRegionSlot = 177; constexpr uintptr_t suspendRegion = 0xaf611e8; // aligned
-constexpr int tickWorldSlot = 180; constexpr uintptr_t tickWorld = 0xaf5d4ac; // aligned
-constexpr int frameUpdateSlot = 181; constexpr uintptr_t frameUpdate = 0xaf5e440; // aligned
-constexpr int getTickingOffsetsSlot = 182; constexpr uintptr_t getTickingOffsets = 0xaf5e444; // aligned
-constexpr int respawnSlot = 188; constexpr uintptr_t respawn = 0xaf607e0; // aligned
-constexpr int resetRotSlot = 189; constexpr uintptr_t resetRot = 0xaf608d8; // aligned
-constexpr int openPortfolioSlot = 191; constexpr uintptr_t openPortfolio = 0xaf61280; // aligned
-constexpr int openBookSlot = 192; constexpr uintptr_t openBook = 0xaf6141c; // aligned
-constexpr int openTradingSlot = 193; constexpr uintptr_t openTrading = 0xaf6164c; // aligned
-constexpr int openChalkboardSlot = 194; constexpr uintptr_t openChalkboard = 0xaf618f8; // aligned
-constexpr int openNpcInteractScreenSlot = 195; constexpr uintptr_t openNpcInteractScreen = 0xaf61abc; // string
-constexpr int openInventorySlot = 196; constexpr uintptr_t openInventory = 0xaf623fc; // aligned
-constexpr int startSleepInBedSlot = 203; constexpr uintptr_t startSleepInBed = 0xaf62abc; // string
-constexpr int stopSleepInBedSlot = 204; constexpr uintptr_t stopSleepInBed = 0xaf62c58; // aligned
-constexpr int canStartSleepInBedSlot = 205; constexpr uintptr_t canStartSleepInBed = 0xaf62dac; // aligned
-constexpr int playEmoteSlot = 207; constexpr uintptr_t playEmote = 0xaf62ed4; // aligned
-constexpr int isLoadingSlot = 208; constexpr uintptr_t isLoading = 0xaf64230; // aligned
-constexpr int stopLoadingSlot = 210; constexpr uintptr_t stopLoading = 0xaf66ac4; // aligned
-constexpr int setPlayerGameTypeSlot = 211; constexpr uintptr_t setPlayerGameType = 0xaf660d0; // aligned
-constexpr int slotChangedSlot = 219; constexpr uintptr_t slotChanged = 0xaf6425c; // aligned
-constexpr int deleteContainerManagerSlot = 221; constexpr uintptr_t deleteContainerManager = 0xaf5fa08; // aligned
-constexpr int isTeacherSlot = 223; constexpr uintptr_t isTeacher = 0xaf66290; // aligned
-constexpr int isExternalCommunicationAllowedSlot = 224; constexpr uintptr_t isExternalCommunicationAllowed = 0xaf66298; // aligned
-constexpr int sendNetworkPacketSlot = 229; constexpr uintptr_t sendNetworkPacket = 0xaf65854; // aligned
-}
 }
