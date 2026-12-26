@@ -21,12 +21,15 @@
 
 namespace {
 
-// From offsets/26.70/minecraft.h
-constexpr char      BuildId[]       = "c49cfa3e05869104c8915406b8865945b9d9c8a7";
-constexpr uintptr_t Vtable          = 0x13dd85c8;
-constexpr uintptr_t SetSimTimeScale = 0xf3c816c;
-constexpr uintptr_t GetSimPaused    = 0xf3c81b8; // slot 6
-constexpr uintptr_t IsOnlineClient  = 0xf3c81c8; // slot 7
+// From offsets/<version>. getSimPaused is vtable slot 6, isOnlineClient slot 7.
+struct Build { const char* id; uintptr_t vtable, setScale, paused, online, timer; };
+constexpr Build Builds[] = {
+    // 26.60.4
+    {"eb291b883dfdfaff70c4999c2eabd61885ae3e15", 0x13d07060, 0xfef7ba8, 0xfef7bf4, 0xfef7c04, 0xe0},
+    // 26.70
+    {"c49cfa3e05869104c8915406b8865945b9d9c8a7", 0x13dd85c8, 0xf3c816c, 0xf3c81b8, 0xf3c81c8, 0xf0},
+};
+const Build* build = nullptr;
 
 constexpr char ModuleId[] = "slowmo";
 
@@ -77,10 +80,10 @@ void show(const std::string& text) {
 void apply(void* minecraft) {
     unsigned n = ++calls;
     std::lock_guard<std::mutex> guard(applyLock);
-    auto timer = *reinterpret_cast<uintptr_t*>(reinterpret_cast<uintptr_t>(minecraft) + 0xf0);
+    auto timer = *reinterpret_cast<uintptr_t*>(reinterpret_cast<uintptr_t>(minecraft) + build->timer);
     if (!timer) return;
     float current = *reinterpret_cast<float*>(timer + 0xc); // the timer's time scale
-    auto  set     = reinterpret_cast<void (*)(void*, float)>(base + SetSimTimeScale);
+    auto  set     = reinterpret_cast<void (*)(void*, float)>(base + build->setScale);
     if (wanted) {
         float target = speed;
         if (std::fabs(current - target) > 0.001f) {
@@ -105,7 +108,7 @@ bool  pausedHook(void* self) { apply(self); return originalPaused(self); }
 bool  onlineHook(void* self) { apply(self); return originalOnline(self); }
 
 bool writeSlot(int slot, uintptr_t value) {
-    auto*     entry = reinterpret_cast<uintptr_t*>(base + Vtable) + slot;
+    auto*     entry = reinterpret_cast<uintptr_t*>(base + build->vtable) + slot;
     uintptr_t size  = sysconf(_SC_PAGESIZE);
     void*     page  = reinterpret_cast<void*>(reinterpret_cast<uintptr_t>(entry) & ~(size - 1));
     if (mprotect(page, size, PROT_READ | PROT_WRITE) != 0) return false;
@@ -118,10 +121,12 @@ std::string install() {
     Game game;
     dl_iterate_phdr(findGame, &game);
     if (!game.base) return "FAIL game library not loaded";
-    if (game.id != BuildId) return "FAIL wrong game build";
+    for (auto& b : Builds)
+        if (game.id == b.id) build = &b;
+    if (!build) return "FAIL unsupported build " + game.id;
     base        = game.base;
-    auto* table = reinterpret_cast<const uintptr_t*>(base + Vtable);
-    if (table[6] != base + GetSimPaused || table[7] != base + IsOnlineClient) return "FAIL vtable differs";
+    auto* table = reinterpret_cast<const uintptr_t*>(base + build->vtable);
+    if (table[6] != base + build->paused || table[7] != base + build->online) return "FAIL vtable differs";
     originalPaused = reinterpret_cast<Query>(table[6]);
     originalOnline = reinterpret_cast<Query>(table[7]);
     if (!writeSlot(6, reinterpret_cast<uintptr_t>(&pausedHook)) || !writeSlot(7, reinterpret_cast<uintptr_t>(&onlineHook)))
