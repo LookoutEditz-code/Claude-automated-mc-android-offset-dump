@@ -13,6 +13,9 @@
 #include "pl/Mod.hpp"
 #include "pl/ModMenu.hpp"
 #include <sys/mman.h>
+#include <sys/syscall.h>
+#include <sys/uio.h>
+#include <cstdlib>
 #include <unistd.h>
 #include "pl/memory/Signature.hpp"
 
@@ -138,6 +141,70 @@ void draw() {
     pl::modmenu::submitDrawCommands(ModuleId, out);
 }
 
+// ---- Read-only memory viewer ----
+constexpr char ViewId[] = "memview";
+std::atomic<bool>     viewOn{false};
+std::atomic<int>      viewTarget{0};   // 0 player, 1 position, 2 bounding box, 3 rotation
+std::atomic<unsigned> viewOffset{0};
+std::atomic<uintptr_t> player{0};
+
+// The kernel checks the address for us, so a bad pointer fails instead of crashing.
+bool safeRead(uintptr_t from, void* to, size_t size) {
+    iovec local{to, size}, remote{reinterpret_cast<void*>(from), size};
+    return from && syscall(__NR_process_vm_readv, getpid(), &local, 1, &remote, 1, 0) == static_cast<long>(size);
+}
+
+void drawViewer() {
+    std::vector<pl::modmenu::DrawCommand> out;
+    auto add = [&](const std::string& text, uint32_t color = 0xFF00FFFF) {
+        pl::modmenu::DrawCommand cmd;
+        cmd.type = pl::modmenu::DrawCommandType::Text;
+        cmd.x = 620; cmd.y = 130 + 26.0f * out.size(); cmd.size = 22; cmd.color = color; cmd.text = text;
+        out.push_back(std::move(cmd));
+    };
+    if (viewOn) {
+        static const char* const Names[] = {"player", "position", "box", "rotation"};
+        static const uintptr_t Ptr[] = {0, 0x228, 0x230, 0x238};   // component pointers inside Actor
+        static uint32_t previous[12];
+        uintptr_t self = player, addr = self;
+        int t = viewTarget;
+        if (t > 0 && !safeRead(self + Ptr[t], &addr, sizeof addr)) addr = 0;
+        uintptr_t state = 0, rot = 0; float pos[3], angle[2]; char line[128];
+        if (safeRead(self + 0x228, &state, 8) && safeRead(state, pos, sizeof pos)) {
+            snprintf(line, sizeof line, "XYZ %.2f %.2f %.2f", pos[0], pos[1], pos[2]); add(line);
+        }
+        if (safeRead(self + 0x238, &rot, 8) && safeRead(rot, angle, sizeof angle)) {
+            snprintf(line, sizeof line, "pitch %.1f  yaw %.1f", angle[0], angle[1]); add(line);
+        }
+        snprintf(line, sizeof line, "%s + 0x%X  (hex, float, int)", Names[t], viewOffset.load()); add(line);
+        for (int i = 0; i < 12; ++i) {
+            unsigned off = viewOffset + 4 * i; uint32_t raw = 0;
+            if (!addr || !safeRead(addr + off, &raw, 4)) { add("unreadable"); continue; }
+            float f; memcpy(&f, &raw, 4);
+            snprintf(line, sizeof line, "%03X: %08X  %.3g  %d", off, raw, f, static_cast<int>(raw));
+            add(line, raw != previous[i] ? 0xFFFF6060 : 0xFF00FFFF);   // red = changed
+            previous[i] = raw;
+        }
+    }
+    pl::modmenu::submitDrawCommands(ViewId, out);
+}
+
+void registerViewer(const std::string& modId) {
+    bool ok = pl::modmenu::ModuleBuilder(ViewId, "Memory Viewer").modId(modId)
+        .description("Read-only view of the local player's memory")
+        .defaultEnabled(false)
+        .config("target", "Target (0 player 1 pos 2 box 3 rot)", pl::modmenu::ConfigType::SliderInt, "0", "0", "3")
+        .config("offset", "Offset (hex)", pl::modmenu::ConfigType::Text, "0", "", "")
+        .onToggle([](std::string_view, bool on) { viewOn = on; })
+        .onConfigChanged([](std::string_view, std::string_view key, std::string_view value) {
+            std::string v(value);
+            if (key == "target") { int t = std::atoi(v.c_str()); if (t >= 0 && t <= 3) viewTarget = t; }
+            if (key == "offset") viewOffset = static_cast<unsigned>(std::strtoul(v.c_str(), nullptr, 16)) & 0xFFFCu;
+        })
+        .registerModule();
+    if (!ok) report("FAIL could not register the memory viewer");
+}
+
 // Runs on the game tick: log first-time calls, refresh the screen and save all counts.
 void tick(unsigned n) {
     for (int i = 0; i < Count; ++i)
@@ -146,6 +213,7 @@ void tick(unsigned n) {
             report("first call: slot %d %s", i, slots[i].name);
         }
     draw();
+    drawViewer();
     if (n % 100) return;
     if (FILE* f = fopen(resultPath.c_str(), "w")) {
         for (int i = 0; i < Count; ++i) fprintf(f, "%d\t%s\t%u\n", i, slots[i].name, hits[i].load());
@@ -197,6 +265,7 @@ public:
         pl::modmenu::ModuleBuilder(ModuleId, "LocalPlayer Test").modId(ctx.id())
             .description("Counts calls to every LocalPlayer virtual").defaultEnabled(true).registerModule();
         pl::modmenu::setModuleEnabled(ModuleId, true);
+        registerViewer(ctx.id());
         status = install();
         report("%s", status.c_str());
         draw();
@@ -227,7 +296,8 @@ private:
 };
 }  // namespace
 
-void lpHit(int slot, void*) {
+void lpHit(int slot, void* self) {
+    if (slot == 25) player = reinterpret_cast<uintptr_t>(self);
     unsigned n = ++hits[slot];
     if (slot == 25 && (n == 1 || n % 10 == 0)) tick(n);
 }
