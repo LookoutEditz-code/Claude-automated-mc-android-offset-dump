@@ -37,6 +37,10 @@ From `classes.json`. Android headers (`LL_PLAT_A`). Tested on a device: `Minecra
 Also: `registerCommand` `0xf45bf98`, `registerAlias` `0xf45d900`,
 and 239 packet vtables in `mc_offsets.h`. `Level` slots 361-412 are still unnamed.
 
+Many names are also confirmed against symbols from Linux BDS 1.21.3 (`bds` field in `classes.json`):
+`Actor` 137/137, `Mob` 171/175, `Player` 225/247, `GameMode` 20/21, `Level` 300/413.
+Also `executeCommand` `0xf3fe928`. An agreeing name is not a device test, and signatures may be older.
+
 ## 26.70
 Packets (244), the actor class chain, `ClientInstance`, `ServerInstance`, `Minecraft`, `Level`,
 `GameMode`, `Dimension`, `Item` and command functions. Use `player_android_names.json` for player names;
