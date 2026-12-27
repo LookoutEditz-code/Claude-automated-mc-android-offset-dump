@@ -24,6 +24,8 @@ namespace {
 // From offsets/<version>. getSimPaused is vtable slot 6, isOnlineClient slot 7.
 struct Build { const char* id; uintptr_t vtable, setScale, paused, online, timer; };
 constexpr Build Builds[] = {
+    // 26.71
+    {"fe42af0577971740c92ff18cd32978ef4287d824", 0x13dff750, 0xf3ee39c, 0xf3ee3e8, 0xf3ee3f8, 0xf0},
     // 26.60.4
     {"eb291b883dfdfaff70c4999c2eabd61885ae3e15", 0x13d07060, 0xfef7ba8, 0xfef7bf4, 0xfef7c04, 0xe0},
     // 26.70
